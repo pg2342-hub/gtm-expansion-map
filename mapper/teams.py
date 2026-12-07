@@ -63,19 +63,19 @@ WORKFLOWS = {
     "outbound": ("Outbound and prospecting",
                  r"\boutbound\b|\bprospect(ing|s)?\b|list[- ]build|pipeline generation|generate pipeline|cold (email|outreach|call)|"
                  r"book(ing)? meetings|sequences?\b"),
-    "targeting": ("TAM, territories and ABM",
-                  r"\bABM\b|account[- ]based|target accounts?|\bTAM\b|total addressable|territor(y|ies)|\bICP\b|"
-                  r"ideal customer profile|whitespace|white space|account (tiering|segmentation)|segmentation"),
+    "targeting": ("TAM, ICP and ABM",
+                  r"\bABM\b|account[- ]based|\bTAM\b|total addressable|\bICP\b|ideal customer profile|whitespace|white space|"
+                  r"territor(y|ies) (planning|design|carving|carve)|account (tiering|segmentation|scoring|prioritization)"),
     "expansion": ("Expansion and renewals",
                   r"\bexpansion\b|\bexpand\b|upsell|cross[- ]sell|net (revenue|dollar) retention|\bNRR\b|\bNDR\b|\bchurn\b|"
                   r"renewals?|health scor"),
     "research": ("Account research",
-                 r"account research|research (accounts|prospects|companies|customers)|account plans?|"
-                 r"pre[- ]call research|stakeholder map"),
+                 r"account research|research (target )?(accounts|prospects|companies|buyers)|pre[- ]call research|"
+                 r"stakeholder mapping|account intelligence"),
     "automation": ("GTM automation",
-                   r"automat(e|ing|ion) (of )?(our )?(gtm|go-to-market|workflows?|outreach|processes|manual)|"
-                   r"(ai|llm) (agents?|workflows?|tools?) (for|in|across) (sales|marketing|gtm|go-to-market|revenue)|"
-                   r"workflow automation|build(ing)? (internal )?(tools|automations)|n8n|zapier|make\.com"),
+                   r"automat(e|ing|ion) (of )?(our )?(gtm|go-to-market|outreach|outbound|prospecting|lead|sales|revenue)\b|"
+                   r"(ai|llm) (agents?|workflows?) (for|in|across) (sales|marketing|gtm|go-to-market|revenue)|"
+                   r"\bgtm engineer|\bn8n\b|make\.com"),
 }
 _WF_RX = {k: re.compile(rx, re.I) for k, (_, rx) in WORKFLOWS.items()}
 
