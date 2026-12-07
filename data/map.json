@@ -16,7 +16,7 @@
    "Superhuman",
    "dbt Labs"
   ],
-  "gtm_roles": 1909,
+  "gtm_roles": 1884,
   "open_roles": 4995,
   "name_clay": 9,
   "with_fit_team": 44,
@@ -24,29 +24,29 @@
   "briefs_dropped": 0,
   "by_team": {
    "sales": {
-    "clay": 3,
-    "fit": 43,
-    "hiring": 0
+    "clay": 1,
+    "fit": 40,
+    "hiring": 5
    },
    "gtm_ops": {
     "clay": 5,
-    "fit": 20,
-    "hiring": 3
-   },
-   "marketing": {
-    "clay": 5,
-    "fit": 28,
+    "fit": 18,
     "hiring": 5
    },
+   "marketing": {
+    "clay": 3,
+    "fit": 25,
+    "hiring": 10
+   },
    "cs": {
-    "clay": 2,
-    "fit": 33,
-    "hiring": 1
+    "clay": 0,
+    "fit": 22,
+    "hiring": 13
    },
    "partnerships": {
-    "clay": 2,
-    "fit": 26,
-    "hiring": 3
+    "clay": 0,
+    "fit": 16,
+    "hiring": 13
    }
   }
  },
@@ -561,12 +561,6 @@
       }
      ],
      "workflows": {
-      "expansion": {
-       "quote": "We\u2019re builders at heart, and we\u2019re looking for builders who want to expand what\u2019s possible in Airtable and what the world can build with it.",
-       "role": "Business Development Representative",
-       "url": "https://job-boards.greenhouse.io/airtable/jobs/8425211002",
-       "posted": "2026-12-03"
-      },
       "outbound": {
        "quote": "We need someone who finds that energizing\u2014someone curious enough to understand how a business works, persistent enough to earn a prospect\u2019s attention, and thoughtful enough to make every interaction relevant.",
        "role": "Business Development Representative",
@@ -578,6 +572,12 @@
        "role": "Business Development Representative",
        "url": "https://job-boards.greenhouse.io/airtable/jobs/8425211002",
        "posted": "2026-12-03"
+      },
+      "expansion": {
+       "quote": "Our expansion includes a move to our fabulous new EMEA HQ at Borough Yards in London, alongside launching on-the-ground teams in France and Germany.",
+       "role": "Senior Account Executive, Strategic Accounts  UK&I + Northern Europe ",
+       "url": "https://job-boards.greenhouse.io/airtable/jobs/8579474002",
+       "posted": "2026-11-20"
       }
      },
      "clay": null,
@@ -623,12 +623,12 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 8,
    "open_roles": 9,
-   "evidence_key": "810ab7bfbdc9",
+   "evidence_key": "711cd18bcc5a",
    "brief": null
   },
   {
@@ -773,7 +773,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 10,
@@ -903,12 +903,7 @@
        "posted": "2026-11-16"
       }
      },
-     "clay": {
-      "quote": "Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer.",
-      "role": "Account Executive - AI Native",
-      "url": "https://jobs.ashbyhq.com/baseten/df2f0ebb-a84a-45c2-bc74-dc9589fcc1ae",
-      "posted": "2025-08-25"
-     },
+     "clay": null,
      "tools": [
       "Outreach",
       "Salesloft",
@@ -916,7 +911,7 @@
       "Snowflake",
       "Salesforce"
      ],
-     "status": "clay"
+     "status": "fit"
     },
     "marketing": {
      "roles": [
@@ -959,83 +954,12 @@
        "posted": "2026-11-20"
       }
      },
-     "clay": {
-      "quote": "Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer.",
-      "role": "Field Marketing Manager",
-      "url": "https://jobs.ashbyhq.com/baseten/c6e86fec-9412-4d47-b23c-19da03003364",
-      "posted": "2026-07-16"
-     },
+     "clay": null,
      "tools": [
       "Salesforce",
       "HubSpot"
      ],
-     "status": "clay"
-    },
-    "partnerships": {
-     "roles": [
-      {
-       "title": "Senior People Business Partner",
-       "url": "https://jobs.ashbyhq.com/baseten/ddbd38d0-1914-4bac-9381-75a72f5023ca",
-       "posted": "2026-07-17"
-      },
-      {
-       "title": "Partner Enablement Manager",
-       "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
-       "posted": "2026-10-15"
-      },
-      {
-       "title": "Partner Solutions Architect",
-       "url": "https://jobs.ashbyhq.com/baseten/54aab67c-f5c5-492a-be4f-cbc27115eac8",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Legal, Partnerships",
-       "url": "https://jobs.ashbyhq.com/baseten/c29d0cad-d4e4-4f96-b5f3-57b33150fcab",
-       "posted": "2026-11-16"
-      }
-     ],
-     "workflows": {
-      "research": {
-       "quote": "Plan and run activations by region and segment: field briefings, account planning sessions, joint office hours, and events alongside our partnerships team.",
-       "role": "Partner Enablement Manager",
-       "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
-       "posted": "2026-10-15"
-      },
-      "expansion": {
-       "quote": "Own the full lifecycle of partnership agreements as a trusted partner to Partnerships and GTM teams, structuring deals that expand our reach and shape the future of our business",
-       "role": "Legal, Partnerships",
-       "url": "https://jobs.ashbyhq.com/baseten/c29d0cad-d4e4-4f96-b5f3-57b33150fcab",
-       "posted": "2026-11-16"
-      }
-     },
-     "clay": {
-      "quote": "Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer.",
-      "role": "Senior People Business Partner",
-      "url": "https://jobs.ashbyhq.com/baseten/ddbd38d0-1914-4bac-9381-75a72f5023ca",
-      "posted": "2026-07-17"
-     },
-     "tools": [
-      "Snowflake"
-     ],
-     "status": "clay"
-    },
-    "cs": {
-     "roles": [
-      {
-       "title": "IT Support / Operations Engineer",
-       "url": "https://jobs.ashbyhq.com/baseten/c07eb44f-b5fa-4808-90b7-03b265d97836",
-       "posted": "2026-07-30"
-      }
-     ],
-     "workflows": {},
-     "clay": {
-      "quote": "Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer.",
-      "role": "IT Support / Operations Engineer",
-      "url": "https://jobs.ashbyhq.com/baseten/c07eb44f-b5fa-4808-90b7-03b265d97836",
-      "posted": "2026-07-30"
-     },
-     "tools": [],
-     "status": "clay"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -1082,7 +1006,7 @@
       }
      },
      "clay": {
-      "quote": "Baseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer.",
+      "quote": "Hands-on experience with Clay as a primary enrichment and workflow tool \u2014 you have opinions about how to use it well and you've pushed it to its limits",
       "role": "GTM Engineer",
       "url": "https://jobs.ashbyhq.com/baseten/5cd2f489-b9ee-428b-b252-94e83d55f107",
       "posted": "2026-08-25"
@@ -1094,11 +1018,49 @@
       "Segment"
      ],
      "status": "clay"
+    },
+    "partnerships": {
+     "roles": [
+      {
+       "title": "Partner Enablement Manager",
+       "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
+       "posted": "2026-10-15"
+      },
+      {
+       "title": "Partner Solutions Architect",
+       "url": "https://jobs.ashbyhq.com/baseten/54aab67c-f5c5-492a-be4f-cbc27115eac8",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Legal, Partnerships",
+       "url": "https://jobs.ashbyhq.com/baseten/c29d0cad-d4e4-4f96-b5f3-57b33150fcab",
+       "posted": "2026-11-16"
+      }
+     ],
+     "workflows": {
+      "research": {
+       "quote": "Plan and run activations by region and segment: field briefings, account planning sessions, joint office hours, and events alongside our partnerships team.",
+       "role": "Partner Enablement Manager",
+       "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
+       "posted": "2026-10-15"
+      },
+      "expansion": {
+       "quote": "Own the full lifecycle of partnership agreements as a trusted partner to Partnerships and GTM teams, structuring deals that expand our reach and shape the future of our business",
+       "role": "Legal, Partnerships",
+       "url": "https://jobs.ashbyhq.com/baseten/c29d0cad-d4e4-4f96-b5f3-57b33150fcab",
+       "posted": "2026-11-16"
+      }
+     },
+     "clay": null,
+     "tools": [
+      "Snowflake"
+     ],
+     "status": "fit"
     }
    },
-   "gtm_roles": 28,
+   "gtm_roles": 26,
    "open_roles": 114,
-   "evidence_key": "746828c2901e",
+   "evidence_key": "e33abc4a435f",
    "brief": null
   },
   {
@@ -1350,16 +1312,6 @@
        "title": "Senior Lifecycle Marketing Manager, Customer",
        "url": "https://www.brex.com/careers/8959174002?gh_jid=8959174002",
        "posted": "2026-12-01"
-      },
-      {
-       "title": "Talent Brand Manager",
-       "url": "https://www.brex.com/careers/8965434002?gh_jid=8965434002",
-       "posted": "2026-12-03"
-      },
-      {
-       "title": "Talent Brand Manager",
-       "url": "https://www.brex.com/careers/8970830002?gh_jid=8970830002",
-       "posted": "2026-12-03"
       }
      ],
      "workflows": {
@@ -1695,9 +1647,9 @@
      "status": "hiring"
     }
    },
-   "gtm_roles": 90,
+   "gtm_roles": 88,
    "open_roles": 258,
-   "evidence_key": "037f5fb44f36",
+   "evidence_key": "5b18b20a8fb3",
    "brief": null
   },
   {
@@ -1725,20 +1677,8 @@
       }
      ],
      "workflows": {
-      "inbound": {
-       "quote": "Chili Piper is a B2B SaaS company that helps GTM teams turn inbound leads into qualified meetings - instantly.",
-       "role": "Sr. Customer Success Manager - EMEA",
-       "url": "https://jobs.ashbyhq.com/chilipiper/9caf9cb4-b51d-4f20-b269-dadca1c1f2a9",
-       "posted": "2026-10-26"
-      },
       "expansion": {
        "quote": "Identify upsell and cross sell opportunities which are shared with the Account Management team who will then drive commercial negotiations",
-       "role": "Sr. Customer Success Manager - EMEA",
-       "url": "https://jobs.ashbyhq.com/chilipiper/9caf9cb4-b51d-4f20-b269-dadca1c1f2a9",
-       "posted": "2026-10-26"
-      },
-      "outbound": {
-       "quote": "Help our prospects get the right information and make the right decision whether or not it includes our products.",
        "role": "Sr. Customer Success Manager - EMEA",
        "url": "https://jobs.ashbyhq.com/chilipiper/9caf9cb4-b51d-4f20-b269-dadca1c1f2a9",
        "posted": "2026-10-26"
@@ -1750,7 +1690,7 @@
       "Salesforce",
       "Marketo"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "sales": {
      "roles": [
@@ -1761,12 +1701,6 @@
       }
      ],
      "workflows": {
-      "inbound": {
-       "quote": "Chili Piper is a B2B SaaS company that helps GTM teams turn inbound leads into qualified meetings - instantly.",
-       "role": "Enterprise Sales Director",
-       "url": "https://jobs.ashbyhq.com/chilipiper/707d5a3b-0895-4080-96a0-7069683e4716",
-       "posted": "2026-11-17"
-      },
       "targeting": {
        "quote": "Partner with Marketing and the SDR team on account-based plays for target accounts.",
        "role": "Enterprise Sales Director",
@@ -1775,12 +1709,6 @@
       },
       "expansion": {
        "quote": "Experience in a land-and-expand model, working alongside an expansion or account management team.",
-       "role": "Enterprise Sales Director",
-       "url": "https://jobs.ashbyhq.com/chilipiper/707d5a3b-0895-4080-96a0-7069683e4716",
-       "posted": "2026-11-17"
-      },
-      "outbound": {
-       "quote": "Help our prospects get the right information and make the right decision whether or not it includes our products.",
        "role": "Enterprise Sales Director",
        "url": "https://jobs.ashbyhq.com/chilipiper/707d5a3b-0895-4080-96a0-7069683e4716",
        "posted": "2026-11-17"
@@ -1795,7 +1723,7 @@
    },
    "gtm_roles": 3,
    "open_roles": 4,
-   "evidence_key": "4ad7c17911cb",
+   "evidence_key": "e1d325e834f1",
    "brief": null
   },
   {
@@ -2242,7 +2170,7 @@
      "tools": [
       "Gainsight"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "partnerships": {
      "roles": [
@@ -2267,7 +2195,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -3249,11 +3177,6 @@
        "title": "Staff Partner Engineer, Azure ",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8508943002",
        "posted": "2026-12-04"
-      },
-      {
-       "title": "Staff People Partner, Corporate Functions",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8869088002",
-       "posted": "2026-12-04"
       }
      ],
      "workflows": {
@@ -3597,9 +3520,9 @@
      "status": "fit"
     }
    },
-   "gtm_roles": 227,
+   "gtm_roles": 226,
    "open_roles": 844,
-   "evidence_key": "6c7c0fc5574f",
+   "evidence_key": "33b4815c4562",
    "brief": null
   },
   {
@@ -3735,50 +3658,6 @@
      ],
      "status": "fit"
     },
-    "partnerships": {
-     "roles": [
-      {
-       "title": "Senior HR Business Partner - Engineering, Product, and Design",
-       "url": "https://jobs.ashbyhq.com/decagon/9ce2499d-9950-4afc-82be-fa9af1d1f1e9",
-       "posted": "2026-08-10"
-      },
-      {
-       "title": "Partner Development Manager, Voice",
-       "url": "https://jobs.ashbyhq.com/decagon/e451083b-aeb1-4eeb-940a-f9d611ecee62",
-       "posted": "2026-11-23"
-      },
-      {
-       "title": "Partner Development Manager, Strategic",
-       "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
-       "posted": "2026-11-20"
-      }
-     ],
-     "workflows": {
-      "targeting": {
-       "quote": "Partner with executives on org design, workforce planning, territory/coverage models, and team effectiveness.",
-       "role": "Senior HR Business Partner - Engineering, Product, and Design",
-       "url": "https://jobs.ashbyhq.com/decagon/9ce2499d-9950-4afc-82be-fa9af1d1f1e9",
-       "posted": "2026-08-10"
-      },
-      "expansion": {
-       "quote": "Spot where a partner is producing, double down, and expand into new teams, segments, or motions.",
-       "role": "Partner Development Manager, Strategic",
-       "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
-       "posted": "2026-11-20"
-      },
-      "outbound": {
-       "quote": "Strong project management: you scope, sequence, and ship initiatives across several stakeholders at once",
-       "role": "Partner Development Manager, Strategic",
-       "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
-       "posted": "2026-11-20"
-      }
-     },
-     "clay": null,
-     "tools": [
-      "Salesforce"
-     ],
-     "status": "fit"
-    },
     "gtm_ops": {
      "roles": [
       {
@@ -3823,7 +3702,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -3881,11 +3760,44 @@
       "Unify"
      ],
      "status": "clay"
+    },
+    "partnerships": {
+     "roles": [
+      {
+       "title": "Partner Development Manager, Voice",
+       "url": "https://jobs.ashbyhq.com/decagon/e451083b-aeb1-4eeb-940a-f9d611ecee62",
+       "posted": "2026-11-23"
+      },
+      {
+       "title": "Partner Development Manager, Strategic",
+       "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
+       "posted": "2026-11-20"
+      }
+     ],
+     "workflows": {
+      "expansion": {
+       "quote": "Spot where a partner is producing, double down, and expand into new teams, segments, or motions.",
+       "role": "Partner Development Manager, Strategic",
+       "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
+       "posted": "2026-11-20"
+      },
+      "outbound": {
+       "quote": "Strong project management: you scope, sequence, and ship initiatives across several stakeholders at once",
+       "role": "Partner Development Manager, Strategic",
+       "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
+       "posted": "2026-11-20"
+      }
+     },
+     "clay": null,
+     "tools": [
+      "Salesforce"
+     ],
+     "status": "hiring"
     }
    },
-   "gtm_roles": 24,
+   "gtm_roles": 23,
    "open_roles": 91,
-   "evidence_key": "692968ce0342",
+   "evidence_key": "764b2269c0a6",
    "brief": null
   },
   {
@@ -3931,7 +3843,7 @@
       "ZoomInfo",
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 3,
@@ -4567,7 +4479,7 @@
       "Salesforce",
       "Snowflake"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -4671,11 +4583,6 @@
        "posted": "2026-10-27"
       },
       {
-       "title": "People Partner",
-       "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004",
-       "posted": "2026-11-30"
-      },
-      {
        "title": "Product Partner Manager, Emerging & Enterprise",
        "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004",
        "posted": "2026-12-03"
@@ -4683,20 +4590,20 @@
      ],
      "workflows": {
       "expansion": {
-       "quote": "As these teams come together and expand their use of AI and automation, you\u2019ll help leaders define how the organization works, build new capabilities, and strengthen connections across functions.",
-       "role": "People Partner",
-       "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004",
-       "posted": "2026-11-30"
+       "quote": "Figma\u2019s Business Development & Partnerships team accelerates our company goals by working with partners to enhance product experiences, expand our ecosystem, and drive user and revenue growth.",
+       "role": "Product Partner Manager, Emerging & Enterprise",
+       "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004",
+       "posted": "2026-12-03"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
-   "gtm_roles": 56,
+   "gtm_roles": 55,
    "open_roles": 132,
-   "evidence_key": "447c6a8df36d",
+   "evidence_key": "b6e50214256c",
    "brief": null
   },
   {
@@ -5001,7 +4908,7 @@
       "Looker",
       "Snowflake"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -5105,10 +5012,10 @@
      "clay": null,
      "tools": [
       "Salesforce",
-      "dbt",
       "Looker",
       "Marketo",
-      "Snowflake"
+      "Snowflake",
+      "dbt"
      ],
      "status": "fit"
     },
@@ -5158,7 +5065,7 @@
       "dbt",
       "Snowflake"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -5206,7 +5113,7 @@
    },
    "gtm_roles": 63,
    "open_roles": 179,
-   "evidence_key": "74fdf8ab1734",
+   "evidence_key": "4f7232b26102",
    "brief": null
   },
   {
@@ -5406,10 +5313,10 @@
      },
      "clay": null,
      "tools": [
-      "Zendesk",
       "Salesforce",
       "Outreach",
-      "Sales Navigator"
+      "Sales Navigator",
+      "Zendesk"
      ],
      "status": "fit"
     },
@@ -5481,9 +5388,7 @@
       }
      },
      "clay": null,
-     "tools": [
-      "Zendesk"
-     ],
+     "tools": [],
      "status": "fit"
     },
     "partnerships": {
@@ -5537,15 +5442,13 @@
       }
      },
      "clay": null,
-     "tools": [
-      "Zendesk"
-     ],
+     "tools": [],
      "status": "fit"
     }
    },
    "gtm_roles": 44,
    "open_roles": 116,
-   "evidence_key": "04e629a57f6f",
+   "evidence_key": "e69436de7c51",
    "brief": null
   },
   {
@@ -5920,9 +5823,7 @@
       }
      },
      "clay": null,
-     "tools": [
-      "Salesforce"
-     ],
+     "tools": [],
      "status": "fit"
     },
     "partnerships": {
@@ -5952,15 +5853,13 @@
       }
      },
      "clay": null,
-     "tools": [
-      "Salesforce"
-     ],
-     "status": "fit"
+     "tools": [],
+     "status": "hiring"
     }
    },
    "gtm_roles": 56,
    "open_roles": 136,
-   "evidence_key": "df9c0a542565",
+   "evidence_key": "719f2ab911af",
    "brief": null
   },
   {
@@ -6112,11 +6011,6 @@
        "posted": "2026-12-01"
       },
       {
-       "title": "Future Opportunities: Early Career Sales Talent",
-       "url": "https://job-boards.greenhouse.io/gusto/jobs/8001931",
-       "posted": "2026-12-01"
-      },
-      {
        "title": "Future Opportunities: Franchise Sales",
        "url": "https://job-boards.greenhouse.io/gusto/jobs/8373808",
        "posted": "2026-11-18"
@@ -6210,9 +6104,9 @@
      "status": "fit"
     }
    },
-   "gtm_roles": 23,
+   "gtm_roles": 22,
    "open_roles": 86,
-   "evidence_key": "9a7e05a38bc8",
+   "evidence_key": "426e889c55c0",
    "brief": null
   },
   {
@@ -6851,16 +6745,6 @@
        "title": "Head of Partner Marketing",
        "url": "https://jobs.ashbyhq.com/harvey/b148313f-ed64-422c-8222-a33896f8d42e",
        "posted": "2026-11-13"
-      },
-      {
-       "title": "People Business Partner, Customer Success",
-       "url": "https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "People Business Partner, Customer Success",
-       "url": "https://jobs.ashbyhq.com/harvey/6656d86a-6ead-483b-9d61-599c249b22a8",
-       "posted": "2026-12-04"
       }
      ],
      "workflows": {
@@ -7043,9 +6927,9 @@
      "status": "clay"
     }
    },
-   "gtm_roles": 123,
+   "gtm_roles": 121,
    "open_roles": 368,
-   "evidence_key": "9ea572f0050f",
+   "evidence_key": "115159a92539",
    "brief": null
   },
   {
@@ -7088,7 +6972,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -7241,9 +7125,7 @@
       }
      },
      "clay": null,
-     "tools": [
-      "Snowflake"
-     ],
+     "tools": [],
      "status": "fit"
     },
     "gtm_ops": {
@@ -7270,7 +7152,6 @@
      },
      "clay": null,
      "tools": [
-      "Snowflake",
       "Salesforce",
       "Gong",
       "Outreach"
@@ -7288,11 +7169,6 @@
        "title": "Partner Manager, SIs",
        "url": "https://jobs.ashbyhq.com/hex/2020e2c6-43de-48f8-ba67-b9574b929531",
        "posted": "2026-10-20"
-      },
-      {
-       "title": "People Partner Lead",
-       "url": "https://jobs.ashbyhq.com/hex/88cd1ddd-a21b-41a0-843e-12862ff75d04",
-       "posted": "2026-11-13"
       }
      ],
      "workflows": {
@@ -7351,7 +7227,6 @@
       "posted": "2026-10-06"
      },
      "tools": [
-      "Snowflake",
       "HubSpot",
       "Zapier",
       "Salesforce"
@@ -7381,15 +7256,13 @@
       }
      },
      "clay": null,
-     "tools": [
-      "Snowflake"
-     ],
+     "tools": [],
      "status": "fit"
     }
    },
-   "gtm_roles": 16,
+   "gtm_roles": 15,
    "open_roles": 45,
-   "evidence_key": "e7ff31577290",
+   "evidence_key": "69d7b991631d",
    "brief": null
   },
   {
@@ -7609,11 +7482,11 @@
      "clay": null,
      "tools": [
       "Salesforce",
-      "Intercom",
       "ZoomInfo",
       "Outreach",
       "6sense",
       "Sales Navigator",
+      "Intercom",
       "Gong"
      ],
      "status": "fit"
@@ -7708,8 +7581,8 @@
      },
      "clay": null,
      "tools": [
-      "Salesforce",
-      "Intercom"
+      "Intercom",
+      "Salesforce"
      ],
      "status": "fit"
     },
@@ -7731,10 +7604,9 @@
      },
      "clay": null,
      "tools": [
-      "Salesforce",
-      "Intercom"
+      "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -7784,7 +7656,6 @@
      "clay": null,
      "tools": [
       "Salesforce",
-      "Intercom",
       "Snowflake",
       "Gong",
       "Outreach",
@@ -7820,15 +7691,14 @@
      "workflows": {},
      "clay": null,
      "tools": [
-      "Salesforce",
-      "Intercom"
+      "Salesforce"
      ],
      "status": "hiring"
     }
    },
    "gtm_roles": 56,
    "open_roles": 130,
-   "evidence_key": "415ca37e5806",
+   "evidence_key": "12ae1699f88f",
    "brief": null
   },
   {
@@ -8016,17 +7886,17 @@
       }
      ],
      "workflows": {
-      "expansion": {
-       "quote": "As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.",
-       "role": "Enterprise Account Executive (San Francisco Bay Area)",
-       "url": "https://jobs.ashbyhq.com/langchain/9930dd01-d12e-42e1-b751-5240c3814f85",
-       "posted": "2026-03-24"
-      },
       "outbound": {
        "quote": "Act as a trusted advisor to prospects and customers, learning their needs and demonstrating how our products can solve real problems",
        "role": "Enterprise Account Executive (San Francisco Bay Area)",
        "url": "https://jobs.ashbyhq.com/langchain/9930dd01-d12e-42e1-b751-5240c3814f85",
        "posted": "2026-03-24"
+      },
+      "expansion": {
+       "quote": "Lead, develop and expand the Commercial Sales teams across Southern Europe from day one",
+       "role": "Regional Vice President, Commercial (Southern Europe)",
+       "url": "https://jobs.ashbyhq.com/langchain/b8e80939-373d-4d9d-a191-faee606c7efe",
+       "posted": "2026-11-14"
       },
       "inbound": {
        "quote": "Owns the software and agents behind outbound on every channel: inbound lead follow-up, prospecting, multi-channel sequences, email deliverability, calling and the quality of every message the agent writes, with people deciding what goes out.",
@@ -8055,11 +7925,6 @@
     },
     "partnerships": {
      "roles": [
-      {
-       "title": "People Partner",
-       "url": "https://jobs.ashbyhq.com/langchain/72eefb77-605d-4616-adda-820eb5208ac8",
-       "posted": "2026-01-21"
-      },
       {
        "title": "Partner Alliance Lead, Federal",
        "url": "https://jobs.ashbyhq.com/langchain/c425239d-ddca-4333-84fd-d719b8d3cb8b",
@@ -8097,12 +7962,6 @@
       }
      ],
      "workflows": {
-      "expansion": {
-       "quote": "As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.",
-       "role": "People Partner",
-       "url": "https://jobs.ashbyhq.com/langchain/72eefb77-605d-4616-adda-820eb5208ac8",
-       "posted": "2026-01-21"
-      },
       "enrichment": {
        "quote": "You track partner activity with clean CRM hygiene, maintain accurate opportunity attribution, and communicate clearly and consistently to internal stakeholders.",
        "role": "Partner Alliance Lead, Federal",
@@ -8154,12 +8013,6 @@
       }
      ],
      "workflows": {
-      "expansion": {
-       "quote": "As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.",
-       "role": "Regional Demand Generation Marketer",
-       "url": "https://jobs.ashbyhq.com/langchain/890884ed-1143-43a5-8a46-1aef8f66e119",
-       "posted": "2026-10-10"
-      },
       "targeting": {
        "quote": "You've personally run paid, webinars, lifecycle, and ABM",
        "role": "Regional Demand Generation Marketer",
@@ -8171,6 +8024,12 @@
        "role": "Regional Demand Generation Marketer",
        "url": "https://jobs.ashbyhq.com/langchain/890884ed-1143-43a5-8a46-1aef8f66e119",
        "posted": "2026-10-10"
+      },
+      "expansion": {
+       "quote": "Initial focus areas include financial services, healthcare, and life sciences, with room to expand based on GTM priorities.",
+       "role": "Solutions Marketing Lead",
+       "url": "https://jobs.ashbyhq.com/langchain/7af64749-bc2c-4722-b40a-febac36fc56b",
+       "posted": "2026-08-18"
       }
      },
      "clay": {
@@ -8205,12 +8064,6 @@
       }
      ],
      "workflows": {
-      "expansion": {
-       "quote": "As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.",
-       "role": "Business Systems Analyst, GTM Systems",
-       "url": "https://jobs.ashbyhq.com/langchain/886be84d-b56a-4260-a8dc-87992640293d",
-       "posted": "2026-10-14"
-      },
       "targeting": {
        "quote": "You'll join our GTM Systems team, which owns the systems LangChain's go-to-market actually runs on \u2014 Salesforce above all: the account and contact model, territory and routing, the sales process from first touch to closed-won, and the quote-to-cash and provisioning stack behind it.",
        "role": "Business Systems Analyst, GTM Systems",
@@ -8252,22 +8105,15 @@
        "posted": "2026-10-29"
       }
      ],
-     "workflows": {
-      "expansion": {
-       "quote": "As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.",
-       "role": "EMEA Technical Support Engineer",
-       "url": "https://jobs.ashbyhq.com/langchain/46c1a69d-5eff-425f-8f76-da7ddf047dd4",
-       "posted": "2026-10-29"
-      }
-     },
+     "workflows": {},
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
-   "gtm_roles": 50,
+   "gtm_roles": 49,
    "open_roles": 103,
-   "evidence_key": "953e824554f5",
+   "evidence_key": "059861f1b642",
    "brief": null
   },
   {
@@ -8310,7 +8156,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 2,
@@ -8367,7 +8213,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -8570,11 +8416,6 @@
        "posted": "2026-12-03"
       },
       {
-       "title": "Emerging Talent & Onboarding Program Manager",
-       "url": "https://job-boards.greenhouse.io/mercury/jobs/6249882004",
-       "posted": "2026-11-04"
-      },
-      {
        "title": "Senior Customer Support Service Delivery Program Manager",
        "url": "https://job-boards.greenhouse.io/mercury/jobs/6227550004",
        "posted": "2026-10-28"
@@ -8590,7 +8431,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -8653,7 +8494,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -8673,12 +8514,12 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
-   "gtm_roles": 18,
+   "gtm_roles": 17,
    "open_roles": 67,
-   "evidence_key": "12a90b63df7c",
+   "evidence_key": "59e6e443642e",
    "brief": null
   },
   {
@@ -8892,34 +8733,6 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
-    },
-    "partnerships": {
-     "roles": [
-      {
-       "title": "Talent Partner, GTM",
-       "url": "https://jobs.ashbyhq.com/modal/1dffcf2e-32e1-4caa-a1ca-21ad416d4598",
-       "posted": "2026-10-07"
-      },
-      {
-       "title": "Talent Partner, Emerging",
-       "url": "https://jobs.ashbyhq.com/modal/7c3aaece-ef84-4e28-95c0-bd1be33d567b",
-       "posted": "2026-09-15"
-      },
-      {
-       "title": "Talent Partner, Technical",
-       "url": "https://jobs.ashbyhq.com/modal/d150d29c-c23d-4611-b439-e7ccecf2a051",
-       "posted": "2026-10-29"
-      },
-      {
-       "title": "Talent Partner, G&A",
-       "url": "https://jobs.ashbyhq.com/modal/2b9460ee-8b4a-4e14-9d35-15b936c20d37",
-       "posted": "2026-11-16"
-      }
-     ],
-     "workflows": {},
-     "clay": null,
-     "tools": [],
      "status": "hiring"
     },
     "gtm_ops": {
@@ -9031,9 +8844,9 @@
      "status": "fit"
     }
    },
-   "gtm_roles": 19,
+   "gtm_roles": 15,
    "open_roles": 54,
-   "evidence_key": "6ff79abf4470",
+   "evidence_key": "6b27966b95bc",
    "brief": null
   },
   {
@@ -9057,9 +8870,7 @@
      ],
      "workflows": {},
      "clay": null,
-     "tools": [
-      "Snowflake"
-     ],
+     "tools": [],
      "status": "hiring"
     },
     "sales": {
@@ -9105,7 +8916,7 @@
    },
    "gtm_roles": 3,
    "open_roles": 7,
-   "evidence_key": "8d243c15854d",
+   "evidence_key": "e8c60b92f586",
    "brief": null
   },
   {
@@ -9845,7 +9656,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -9865,7 +9676,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 3,
@@ -10335,31 +10146,11 @@
      "clay": null,
      "tools": [],
      "status": "fit"
-    },
-    "partnerships": {
-     "roles": [
-      {
-       "title": "Talent Partner - North America",
-       "url": "https://jobs.ashbyhq.com/PostHog/a1639467-d34d-4817-835a-b4b5be320129",
-       "posted": "2026-12-04"
-      }
-     ],
-     "workflows": {
-      "outbound": {
-       "quote": "Get creative with outbound.",
-       "role": "Talent Partner - North America",
-       "url": "https://jobs.ashbyhq.com/PostHog/a1639467-d34d-4817-835a-b4b5be320129",
-       "posted": "2026-12-04"
-      }
-     },
-     "clay": null,
-     "tools": [],
-     "status": "fit"
     }
    },
-   "gtm_roles": 4,
+   "gtm_roles": 3,
    "open_roles": 10,
-   "evidence_key": "9854beb8ff9b",
+   "evidence_key": "1cbd7dc33e28",
    "brief": null
   },
   {
@@ -10392,12 +10183,6 @@
       }
      ],
      "workflows": {
-      "enrichment": {
-       "quote": "Unlike platforms built before the AI era, Pylon enriches every interaction with deep account-level context, automates the low impact customer work, and surfaces answers before your team even has to ask.",
-       "role": "Account Executive",
-       "url": "https://jobs.ashbyhq.com/pylon-labs/0aaf0a08-c08b-44d6-a86f-05036dfe20fd",
-       "posted": "2025-05-07"
-      },
       "outbound": {
        "quote": "Own full-cycle sales for inbound and outbound opportunities",
        "role": "Account Executive",
@@ -10433,7 +10218,7 @@
    },
    "gtm_roles": 3,
    "open_roles": 12,
-   "evidence_key": "2cce192cb5a7",
+   "evidence_key": "229cfbb57c20",
    "brief": null
   },
   {
@@ -10747,11 +10532,6 @@
        "title": "Brand Partnerships Manager",
        "url": "https://jobs.ashbyhq.com/ramp/83e5a0bb-c7c4-4118-9526-0215f260bfc2",
        "posted": "2026-10-15"
-      },
-      {
-       "title": "People Business Partner, G&A",
-       "url": "https://jobs.ashbyhq.com/ramp/a5c7c68a-33f9-4f78-929e-29b58f26d22a",
-       "posted": "2026-10-28"
       },
       {
        "title": "Senior Channel Partner Manager | Private Equity",
@@ -11110,9 +10890,9 @@
      "status": "clay"
     }
    },
-   "gtm_roles": 78,
+   "gtm_roles": 77,
    "open_roles": 185,
-   "evidence_key": "e168e3386a87",
+   "evidence_key": "16ed119542ad",
    "brief": null
   },
   {
@@ -11173,12 +10953,6 @@
       },
       "inbound": {
        "quote": "Partner with the GTM team to provide feedback on MQLs and campaign performance.",
-       "role": "Business Development Representative",
-       "url": "https://jobs.ashbyhq.com/rillet/7685bbbd-25ad-425f-a4fe-9e856359a2cc",
-       "posted": "2026-08-03"
-      },
-      "expansion": {
-       "quote": "Take meaningful ownership, expand your scope, and make an impact as Rillet scales.",
        "role": "Business Development Representative",
        "url": "https://jobs.ashbyhq.com/rillet/7685bbbd-25ad-425f-a4fe-9e856359a2cc",
        "posted": "2026-08-03"
@@ -11311,7 +11085,7 @@
      "tools": [
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -11377,7 +11151,7 @@
    },
    "gtm_roles": 20,
    "open_roles": 43,
-   "evidence_key": "bea8b7c4a724",
+   "evidence_key": "03364832b092",
    "brief": null
   },
   {
@@ -12228,11 +12002,6 @@
        "posted": "2026-12-04"
       },
       {
-       "title": "Senior Manager, Talent Brand",
-       "url": "https://www.samsara.com/company/careers/roles/8433297?gh_jid=8433297",
-       "posted": "2026-12-03"
-      },
-      {
        "title": "Senior Marketing Manager - Public Sector",
        "url": "https://www.samsara.com/company/careers/roles/8353132?gh_jid=8353132",
        "posted": "2026-12-02"
@@ -12276,16 +12045,6 @@
        "title": "Sr. Partner Specialist SE - OEM",
        "url": "https://www.samsara.com/company/careers/roles/8404532?gh_jid=8404532",
        "posted": "2026-12-02"
-      },
-      {
-       "title": "Sr. People Partner",
-       "url": "https://www.samsara.com/company/careers/roles/8288474?gh_jid=8288474",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Sr. People Partner",
-       "url": "https://www.samsara.com/company/careers/roles/8263224?gh_jid=8263224",
-       "posted": "2026-12-02"
       }
      ],
      "workflows": {
@@ -12298,12 +12057,12 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
-   "gtm_roles": 153,
+   "gtm_roles": 150,
    "open_roles": 299,
-   "evidence_key": "3bb4a3661a0c",
+   "evidence_key": "dc0384a344c1",
    "brief": null
   },
   {
@@ -12433,7 +12192,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 12,
@@ -12767,17 +12526,12 @@
        "posted": "2026-09-01"
       }
      },
-     "clay": {
-      "quote": "Clay spent 18 years at Google, where he most recently led Google Labs.",
-      "role": "Enterprise Sales Engineer",
-      "url": "https://jobs.ashbyhq.com/Sierra/8152eaf6-012b-4154-95e2-7d6c52faba93",
-      "posted": "2024-01-28"
-     },
+     "clay": null,
      "tools": [
-      "Salesforce",
-      "Gong"
+      "Gong",
+      "Salesforce"
      ],
-     "status": "clay"
+     "status": "fit"
     },
     "marketing": {
      "roles": [
@@ -12832,18 +12586,13 @@
        "posted": "2026-10-14"
       }
      },
-     "clay": {
-      "quote": "Clay spent 18 years at Google, where he most recently led Google Labs.",
-      "role": "Product Marketing Manager",
-      "url": "https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0",
-      "posted": "2026-08-05"
-     },
+     "clay": null,
      "tools": [
-      "Salesforce",
       "Segment",
+      "Salesforce",
       "HubSpot"
      ],
-     "status": "clay"
+     "status": "fit"
     },
     "gtm_ops": {
      "roles": [
@@ -12933,14 +12682,14 @@
       }
      },
      "clay": {
-      "quote": "Clay spent 18 years at Google, where he most recently led Google Labs.",
-      "role": "GTM Operations, Pricing",
-      "url": "https://jobs.ashbyhq.com/Sierra/39e15cc4-a16e-4ddb-b609-a345e2dd67c8",
-      "posted": "2026-08-05"
+      "quote": "Own our enrichment infrastructure end-to-end: the pipelines that take a new signup, demo request, or event attendee list and return a fully enriched, scored, Salesforce-upserted record across Clay, ZoomInfo, Cognism, and LLM-powered sources",
+      "role": "GTM Engineer",
+      "url": "https://jobs.ashbyhq.com/Sierra/1c991675-099f-49dd-9b9b-bd3c9111e65c",
+      "posted": "2026-01-29"
      },
      "tools": [
-      "Salesforce",
       "ZoomInfo",
+      "Salesforce",
       "HubSpot",
       "Outreach",
       "Looker",
@@ -12950,11 +12699,6 @@
     },
     "partnerships": {
      "roles": [
-      {
-       "title": "People Partner, Sales",
-       "url": "https://jobs.ashbyhq.com/Sierra/afc1d541-7442-4bae-80f4-7ed8d444efe9",
-       "posted": "2026-06-25"
-      },
       {
        "title": "Partnerships Manager, Government and Public Sector",
        "url": "https://jobs.ashbyhq.com/Sierra/f662fde2-ac88-40aa-96d2-4b2fab82efb8",
@@ -12984,16 +12728,9 @@
        "posted": "2026-09-09"
       }
      },
-     "clay": {
-      "quote": "Clay spent 18 years at Google, where he most recently led Google Labs.",
-      "role": "People Partner, Sales",
-      "url": "https://jobs.ashbyhq.com/Sierra/afc1d541-7442-4bae-80f4-7ed8d444efe9",
-      "posted": "2026-06-25"
-     },
-     "tools": [
-      "Salesforce"
-     ],
-     "status": "clay"
+     "clay": null,
+     "tools": [],
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -13011,22 +12748,17 @@
        "posted": "2026-10-22"
       }
      },
-     "clay": {
-      "quote": "Clay spent 18 years at Google, where he most recently led Google Labs.",
-      "role": "Onboarding Lead, Sales Enablement",
-      "url": "https://jobs.ashbyhq.com/Sierra/18ee1234-4fd4-4e2e-8ccb-79448676978f",
-      "posted": "2026-10-22"
-     },
+     "clay": null,
      "tools": [
       "Salesforce",
       "Gong"
      ],
-     "status": "clay"
+     "status": "fit"
     }
    },
-   "gtm_roles": 76,
+   "gtm_roles": 75,
    "open_roles": 200,
-   "evidence_key": "1c41bfb7db25",
+   "evidence_key": "1e0e36123c37",
    "brief": null
   },
   {
@@ -13104,12 +12836,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "We believe our globally distributed team is our secret weapon in building tools developers love.",
-       "role": "Support Engineer (EMEA)",
-       "url": "https://jobs.ashbyhq.com/supabase/c01f7436-1fdd-4a3e-8b96-8cadc33b006e",
-       "posted": "2025-05-30"
-      },
       "targeting": {
        "quote": "We\u2019re seeking a Technical Account Manager (TAM) to be the primary technical partner for our Team & customers after the sale, helping them adopt, operate, and get long-term value from Supabase.",
        "role": "Technical Account Manager (APJ)",
@@ -13172,12 +12898,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "We believe our globally distributed team is our secret weapon in building tools developers love.",
-       "role": "Developer Relations Engineer ",
-       "url": "https://jobs.ashbyhq.com/supabase/a1320bbf-bfae-49a8-a1b7-12eeccaf39ca",
-       "posted": "2026-08-21"
-      },
       "outbound": {
        "quote": "Own the GEO/AEO strategy: decide which prompts matter, set targets, and sequence the roadmap",
        "role": "Growth Manager, GEO / AEO",
@@ -13187,7 +12907,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "sales": {
      "roles": [
@@ -13208,12 +12928,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "We believe our globally distributed team is our secret weapon in building tools developers love.",
-       "role": " Account Executive (German-Speaking)",
-       "url": "https://jobs.ashbyhq.com/supabase/a069c886-1107-408e-88b4-e1aa8d33d4bc",
-       "posted": "2026-10-31"
-      },
       "targeting": {
        "quote": "Build and run your own ANZ territory plan, including pipeline, forecasting, and account strategy",
        "role": "Account Executive (AU, NZ)",
@@ -13250,12 +12964,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "We believe our globally distributed team is our secret weapon in building tools developers love.",
-       "role": "Partner Solutions Architect, AI Builder ",
-       "url": "https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0",
-       "posted": "2026-10-28"
-      },
       "expansion": {
        "quote": "Drive revenue from technology integrations through partner-driven customer acquisition, product consumption, expansion, retention, co-sell opportunities, and commercial arrangements.",
        "role": "Director of Technology Partnerships",
@@ -13265,12 +12973,12 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 25,
    "open_roles": 83,
-   "evidence_key": "5cc571ffae2d",
+   "evidence_key": "9415018c6e96",
    "brief": null
   },
   {
@@ -14153,7 +13861,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "partnerships": {
      "roles": [
@@ -15143,16 +14851,6 @@
        "posted": "2026-12-01"
       },
       {
-       "title": "People Partner, Builders (EPD)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5264492007",
-       "posted": "2026-11-23"
-      },
-      {
-       "title": "Senior People Business Partner, Sales",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5186731007",
-       "posted": "2026-11-23"
-      },
-      {
        "title": "Sr. Channel Enablement Program Manager",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5113097007",
        "posted": "2026-11-23"
@@ -15268,7 +14966,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -15376,9 +15074,9 @@
      "status": "fit"
     }
    },
-   "gtm_roles": 181,
+   "gtm_roles": 179,
    "open_roles": 341,
-   "evidence_key": "5b6ab916eb5e",
+   "evidence_key": "09dc1957244c",
    "brief": null
   },
   {
@@ -15495,7 +15193,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "partnerships": {
      "roles": [
@@ -15505,17 +15203,10 @@
        "posted": "2026-11-19"
       }
      ],
-     "workflows": {
-      "expansion": {
-       "quote": "Stay curious and open to growth \u2014 demonstrating a proactive embrace of AI, and actively building and applying fluency in emerging technologies to elevate how we work, drive faster outcomes, and expand collective impact.",
-       "role": "Senior Partner Enablement Manager ",
-       "url": "https://jobs.ashbyhq.com/webflow/52a00768-52d9-4798-b26e-5b1a62c098ac",
-       "posted": "2026-11-19"
-      }
-     },
+     "workflows": {},
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -15537,12 +15228,6 @@
        "role": "Senior Revenue Operations Manager, Pipeline & Ecosystem",
        "url": "https://jobs.ashbyhq.com/webflow/932dd6a9-4d91-4471-885d-4651b9b12f95",
        "posted": "2026-12-03"
-      },
-      "expansion": {
-       "quote": "Stay curious and open to growth \u2014 demonstrating a proactive embrace of AI, and actively building and applying fluency in emerging technologies to elevate how we work, drive faster outcomes, and expand collective impact.",
-       "role": "Senior Revenue Operations Manager, Pipeline & Ecosystem",
-       "url": "https://jobs.ashbyhq.com/webflow/932dd6a9-4d91-4471-885d-4651b9b12f95",
-       "posted": "2026-12-03"
       }
      },
      "clay": null,
@@ -15558,7 +15243,7 @@
    },
    "gtm_roles": 13,
    "open_roles": 31,
-   "evidence_key": "bbeeeaca054c",
+   "evidence_key": "9826b67cba8f",
    "brief": null
   },
   {
@@ -15587,7 +15272,7 @@
      ],
      "workflows": {
       "automation": {
-       "quote": "At Zapier https://zapier.com/about, we build and use automation every day to make work more efficient, creative, and human.",
+       "quote": "We\u2019re looking for a new Sales-Assist Representative to join the Sales-Assist Motion at Zapier.",
        "role": "Sales Assist Representative",
        "url": "https://jobs.ashbyhq.com/zapier/6adee270-03bf-4b1b-915b-eba5fb56d1b6",
        "posted": "2026-06-08"
@@ -15634,7 +15319,7 @@
      ],
      "workflows": {
       "automation": {
-       "quote": "At Zapier https://zapier.com/about, we build and use automation every day to make work more efficient, creative, and human.",
+       "quote": "Zapier\u2019s mission is to make automation work for everyone, helping people eliminate repetitive work and focus on what matters most.",
        "role": "Sr. Technical Account Manager",
        "url": "https://jobs.ashbyhq.com/zapier/eaf4ef36-116b-4aa1-b874-7474b16851e6",
        "posted": "2026-08-31"
@@ -15667,9 +15352,9 @@
    },
    "gtm_roles": 3,
    "open_roles": 6,
-   "evidence_key": "3c81de6b14a2",
+   "evidence_key": "8c555650173f",
    "brief": null
   }
  ],
- "runtime_s": 19
+ "runtime_s": 33
 }
