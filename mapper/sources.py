@@ -1,0 +1,154 @@
+"""Public job boards: the Ashby, Greenhouse and Lever APIs. Nothing here needs a key.
+
+Every fetch is cached under data/raw/ for the run, so rerunning the read or brief step never refetches.
+Board finding and the same-company guard are reused from post-training-account-radar.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+from pathlib import Path
+
+import requests
+
+UA = {"User-Agent": "gtm-expansion-map (github.com/pg2342-hub/gtm-expansion-map)"}
+RAW = Path("data/raw")
+
+
+def _get(url: str, *, tries: int = 3, timeout: int = 20):
+    for i in range(tries):
+        try:
+            r = requests.get(url, headers=UA, timeout=timeout)
+            if r.status_code == 404:
+                return None
+            if r.status_code == 429 or r.status_code >= 500:
+                time.sleep(2 * (i + 1))
+                continue
+            r.raise_for_status()
+            return r
+        except requests.RequestException:
+            time.sleep(2 * (i + 1))
+    return None
+
+
+def _cached(name: str, fn):
+    path = RAW / f"{name}.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    data = fn()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data))
+    return data
+
+
+# ---------- job boards ----------
+
+def _slug_variants(name: str, slug: str = "") -> list[str]:
+    base = re.sub(r"[^a-z0-9]", "", name.lower())
+    dashed = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    out = []
+    for s in [slug, base, dashed, base + "ai", base + "hq", "use" + base, "get" + base]:
+        if s and s not in out:
+            out.append(s)
+    return out
+
+
+def _strip_html(s: str) -> str:
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    s = re.sub(r"&nbsp;|&#160;", " ", s)
+    s = re.sub(r"&amp;", "&", s)
+    s = re.sub(r"&[a-z]+;|&#\d+;", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def ashby(slug: str):
+    r = _get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")
+    if not r:
+        return None
+    jobs = r.json().get("jobs") or []
+    return [{"title": j["title"], "url": j["jobUrl"], "posted": (j.get("publishedAt") or "")[:10],
+             "location": j.get("location") or "", "text": j.get("descriptionPlain") or _strip_html(j.get("descriptionHtml"))}
+            for j in jobs if j.get("isListed", True)]
+
+
+def greenhouse(slug: str):
+    r = _get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
+    if not r:
+        return None
+    import html
+    return [{"title": j["title"], "url": j["absolute_url"], "posted": (j.get("updated_at") or "")[:10],
+             "location": (j.get("location") or {}).get("name", ""), "text": _strip_html(html.unescape(j.get("content") or ""))}
+            for j in r.json().get("jobs") or []]
+
+
+def lever(slug: str):
+    r = _get(f"https://api.lever.co/v0/postings/{slug}?mode=json")
+    if not r:
+        return None
+    data = r.json()
+    if not isinstance(data, list):
+        return None
+    out = []
+    for j in data:
+        lists = " ".join(f"{l.get('text','')} {_strip_html(l.get('content',''))}" for l in j.get("lists") or [])
+        created = j.get("createdAt")
+        out.append({"title": j["text"], "url": j["hostedUrl"],
+                    "posted": time.strftime("%Y-%m-%d", time.gmtime(created / 1000)) if created else "",
+                    "location": (j.get("categories") or {}).get("location", ""),
+                    "text": f"{j.get('descriptionPlain','')} {lists} {j.get('additionalPlain','')}".strip()})
+    return out
+
+
+BOARDS = {"ashby": ashby, "greenhouse": greenhouse, "lever": lever}
+
+
+def _board_matches(company: dict, jobs: list[dict]) -> bool:
+    """Guard against a guessed slug landing on a different company's board.
+
+    The board must name the company as a whole word, or carry its web domain. A short or common
+    name ("Open") must match its domain, because the word alone shows up on any board.
+    """
+    if not jobs:
+        return False
+    name = company["name"].lower()
+    host = re.sub(r"^https?://(www\.)?", "", company.get("website") or "").split("/")[0].lower()
+    blob = " ".join(f"{j['url']} {j['text'][:4000]}".lower() for j in jobs[:15])
+    if host and host in blob:
+        return True
+    if len(re.sub(r"[^a-z0-9]", "", name)) < 6:
+        return False
+    return bool(re.search(rf"(?<![a-z0-9]){re.escape(name)}(?![a-z0-9])", blob))
+
+
+def _names_company(company: dict, jobs: list[dict]) -> bool:
+    name = company["name"].lower()
+    blob = " ".join(f"{j['url']} {j['text'][:4000]}".lower() for j in jobs[:25])
+    return bool(re.search(rf"(?<![a-z0-9]){re.escape(name)}(?![a-z0-9])", blob))
+
+
+def find_board(company: dict, blocked: set[str] = frozenset()) -> dict | None:
+    """Try each board with each slug variant; keep the first board that is about this company.
+
+    `blocked` holds normalized names the radar leaves out, so a guessed slug such as "openai"
+    can never pull another company's board in.
+    """
+    key = re.sub(r"[^a-z0-9]", "", company["name"].lower())
+
+    def probe():
+        if company.get("ats") and company.get("ats_slug"):
+            jobs = BOARDS[company["ats"]](company["ats_slug"])
+            # A hand-checked hint only needs the company's name somewhere on the board.
+            if jobs and (_board_matches(company, jobs) or _names_company(company, jobs)):
+                return {"ats": company["ats"], "slug": company["ats_slug"], "jobs": jobs}
+        for s in _slug_variants(company["name"], company.get("slug", "")):
+            if re.sub(r"[^a-z0-9]", "", s) in blocked:
+                continue
+            for ats, fn in BOARDS.items():
+                jobs = fn(s)
+                if jobs is not None and _board_matches(company, jobs):
+                    return {"ats": ats, "slug": s, "jobs": jobs}
+        return None
+
+    return _cached(f"board_{key}", probe)

@@ -1,0 +1,60 @@
+name,website,note,ats,ats_slug
+Ramp,ramp.com,corporate cards and spend management,ashby,ramp
+Rippling,rippling.com,HR and IT platform,,
+Deel,deel.com,global payroll and HR,ashby,deel
+Notion,notion.so,connected workspace,ashby,notion
+Linear,linear.app,product development tool,ashby,linear
+Vercel,vercel.com,frontend cloud,greenhouse,vercel
+Retool,retool.com,internal software builder,ashby,retool
+Airtable,airtable.com,app platform for teams,greenhouse,airtable
+Webflow,webflow.com,website platform,greenhouse,webflow
+Figma,figma.com,design platform,greenhouse,figma
+Intercom,intercom.com,AI customer service,greenhouse,intercom
+Verkada,verkada.com,physical security platform,,
+Vanta,vanta.com,security compliance automation,ashby,vanta
+Drata,drata.com,security compliance automation,,
+Mercury,mercury.com,banking for startups,greenhouse,mercury
+Brex,brex.com,spend platform,greenhouse,brex
+Gusto,gusto.com,payroll and HR for small business,greenhouse,gusto
+Plaid,plaid.com,financial data network,lever,plaid
+Lattice,lattice.com,people management,greenhouse,lattice
+Attio,attio.com,CRM,ashby,attio
+Supabase,supabase.com,Postgres developer platform,ashby,supabase
+Glean,glean.com,enterprise AI search,greenhouse,gleanwork
+Harvey,harvey.ai,AI for legal and professional services,ashby,harvey
+Hebbia,hebbia.com,AI for financial research,ashby,hebbia-ai
+Sierra,sierra.ai,customer service agents,ashby,Sierra
+Decagon,decagon.ai,customer service agents,ashby,decagon
+ElevenLabs,elevenlabs.io,voice AI,ashby,ElevenLabs
+Abridge,abridge.com,clinical documentation AI,ashby,abridge
+Synthesia,synthesia.io,AI video,ashby,synthesia
+Runway,runwayml.com,AI video generation,,
+Databricks,databricks.com,data and AI platform,greenhouse,databricks
+Samsara,samsara.com,connected operations,greenhouse,samsara
+Navan,navan.com,travel and expense,greenhouse,navan
+Zapier,zapier.com,automation platform,,
+Miro,miro.com,visual workspace,greenhouse,realtimeboardglobal
+Gong,gong.io,revenue AI,,
+Modal,modal.com,serverless compute for AI,ashby,modal
+Baseten,baseten.co,model inference platform,ashby,baseten
+Pinecone,pinecone.io,vector database,ashby,pinecone
+LangChain,langchain.com,agent engineering platform,ashby,langchain
+Temporal,temporal.io,durable execution,greenhouse,temporaltechnologies
+PostHog,posthog.com,product analytics,ashby,posthog
+Sentry,sentry.io,application monitoring,greenhouse,sentry
+Grafana Labs,grafana.com,observability,greenhouse,grafanalabs
+Cribl,cribl.io,telemetry data pipeline,,
+Snyk,snyk.io,developer security,,
+1Password,1password.com,identity security,ashby,1password
+Hex,hex.tech,data workspace,ashby,hex
+dbt Labs,getdbt.com,data transformation,greenhouse,dbtlabsinc
+Fivetran,fivetran.com,data movement,greenhouse,fivetran
+Clari,clari.com,revenue platform,,
+Pylon,usepylon.com,B2B support platform,ashby,pylon-labs
+Cohere Health,coherehealth.com,prior authorization,,
+Rillet,rillet.com,AI accounting,ashby,rillet
+Statsig,statsig.com,experimentation platform,,
+Chili Piper,chilipiper.com,meeting scheduling for revenue teams,,
+Navattic,navattic.com,interactive demos,ashby,navattic
+Superhuman,superhuman.com,email and productivity,,
+Mutiny,mutinyhq.com,AI account-based marketing,,
