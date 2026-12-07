@@ -172,7 +172,9 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 
 /* signature visual: account by team coverage grid */
 .gridwrap{padding:14px 20px 6px;overflow-x:auto}
-.cg{width:100%;border-collapse:separate;border-spacing:0 4px;min-width:560px}
+.cg{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0 4px;min-width:560px}
+.cg th:first-child{width:34%}
+.cg th+th{width:13.2%}
 .cg th{font:400 11px/1.2 var(--mono);color:var(--ink-2);text-align:center;padding:0 4px 6px;letter-spacing:.03em}
 .cg th:first-child{text-align:left}
 .cg td{padding:0;text-align:center}
@@ -191,12 +193,13 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 .cell.fit{border:2px solid var(--ink)}
 .cell.hiring{background:var(--rule-soft, #e8e6e0)}
 .cell.none{border:1.5px dashed var(--rule)}
-.cell.next::after{content:"";position:absolute;inset:-6px;border:2px solid var(--ink);border-radius:11px}
+.cell.next::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--green)}
+.cell.clay.next::after{background:var(--paper)}
 .cell svg{width:14px;height:14px}
-.legend{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px 20px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px;align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px 20px;border-bottom:1px solid var(--rule-soft);color:var(--ink-2);font-size:13px;align-items:center}
 .legend span{display:inline-flex;align-items:center;gap:7px}
 .legend .cell{width:18px;height:18px;border-radius:5px}
-.legend .cell.next::after{inset:-4px;border-radius:8px}
+.legend .cell.next::after{width:7px;height:7px}
 
 /* detail */
 .detail{border-top:1px solid var(--rule);background:var(--paper);padding:22px 24px}
@@ -221,6 +224,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 .tm{border-top:1px solid var(--rule-soft);padding:12px 0 4px}
 .tm h5{margin:0 0 4px;font:500 14px/1.3 var(--sans);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .tm h5 .cell{width:16px;height:16px;border-radius:4px}
+.tm h5 .cell.next::after{width:6px;height:6px}
 .tm .roles{color:var(--ink-2);font-size:13px;margin:0 0 6px}
 .ev{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .ev li{padding-left:12px;border-left:2px solid var(--rule-soft)}
@@ -284,8 +288,6 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
     <p id="map-h">Run of <b>__RUNDATE__</b>: <b>__GTM__</b> GTM roles read of <b>__OPEN__</b> open roles</p>
   </div>
   <div class="sum" id="sum" aria-live="polite"></div>
-  <div class="gridwrap"><table class="cg" id="grid"><thead></thead><tbody></tbody></table></div>
-  <div class="detail" id="detail" hidden></div>
   <div class="legend">
     <span><i class="cell clay"></i>A post names Clay</span>
     <span><i class="cell fit"></i>Hiring for work Clay covers, no post names it</span>
@@ -293,6 +295,8 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
     <span><i class="cell none"></i>No open roles</span>
     <span><i class="cell fit next"></i>Suggested next team</span>
   </div>
+  <div class="gridwrap"><table class="cg" id="grid"><thead></thead><tbody></tbody></table></div>
+  <div class="detail" id="detail" hidden></div>
 </section>
 
 <div class="layout">
