@@ -14,6 +14,8 @@ def test_team_of():
     assert team_of("Product Manager, Growth") is None
     assert team_of("Forward Deployed Engineer") is None
     assert team_of("Recruiter, GTM") is None
+    assert team_of("Senior People Business Partner") is None
+    assert team_of("IT Support / Operations Engineer") is None
 
 
 def test_names_clay():
@@ -23,6 +25,9 @@ def test_names_clay():
     assert not names_clay("Report to Clay Johnson, our VP of Sales.")
     assert not names_clay("We sculpt with clay on Fridays.")
     assert not names_clay("Claymore is our office dog.")
+    assert not names_clay("Clay spent 18 years at Google, where he most recently led Google Labs.")
+    assert not names_clay("Baseten powers inference for AI companies, like Cursor, Notion, Clay, and Gamma.")
+    assert names_clay("Our GTM tech stack includes tools like Salesforce, Amplemarket, Clay, and Equals.")
 
 
 JOBS = [

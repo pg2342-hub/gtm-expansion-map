@@ -30,7 +30,8 @@ _TEAM_RX = [
 # Builder and research titles stay out unless the title is clearly a GTM one.
 _NOT_GTM = re.compile(r"software engineer|engineer(ing)? manager|developer(?! relations)|scientist|designer|"
                       r"product manager|researcher|\bresearch\b|recruit|counsel|attorney|accountant|payroll|"
-                      r"security engineer|data engineer|ml engineer|infrastructure", re.I)
+                      r"security engineer|data engineer|ml engineer|infrastructure|people (business )?partner|\bhr\b|human resources|"
+                      r"it support|\bit (operations|systems)|talent|people operations", re.I)
 _GTM_ENGINEERISH = re.compile(r"sales engineer|solutions? engineer|gtm engineer|go[- ]to[- ]market engineer|"
                               r"growth engineer|marketing engineer|forward deployed", re.I)
 
@@ -100,19 +101,43 @@ def _sentences(text: str) -> list[str]:
     return out
 
 
+_CLAY_TOOL_CONTEXT = re.compile(r"\b(tools?|stack|workflows?|tables?|enrich\w*|systems?|platforms?|using|in Clay|with Clay|"
+                                r"like Clay|such as Clay|experience|familiar\w*|automation)\b", re.I)
+_CLAY_NOT_TOOL = re.compile(r"\bcustomers?\b|companies (like|such as)|\bpowers\b|trusted by|used by|backed by|investors?|"
+                            r"\bspent\b|\bjoined\b|\bfounder|\bCEO\b", re.I)
+
+
 def names_clay(sentence: str) -> bool:
-    if not _CLAY.search(sentence):
+    """True when the sentence names Clay as a tool the team uses or wants experience with."""
+    if not _CLAY.search(sentence) or _CLAY_NOT_TOOL.search(sentence):
         return False
     for m in _CLAY_PERSON.finditer(sentence):
         nxt = m.group(0).split()[1]
         if nxt not in TOOLS and nxt not in {"And", "Or", "Tables", "Table", "Workflows"}:
             return False
-    return True
+    others = any(rx.search(sentence) for t, rx in _TOOL_RX.items())
+    return others or bool(_CLAY_TOOL_CONTEXT.search(sentence))
+
+
+# Every sales or success post mentions prospecting, territories or renewals. Those alone do not
+# make a team a fit; the team has to describe at least one of the data and tooling workflows.
+STRONG = {"enrichment", "inbound", "signals", "research", "automation", "targeting"}
+
+
+def _boilerplate(jobs: list[dict]) -> set[str]:
+    """Sentences repeated across many of one company's posts (about-us text, customer lists)."""
+    seen: dict[str, int] = {}
+    for j in jobs:
+        for s in set(_sentences(j["text"])):
+            seen[s] = seen.get(s, 0) + 1
+    floor = max(3, int(0.3 * len(jobs)))
+    return {s for s, n in seen.items() if n >= floor}
 
 
 def read_jobs(jobs: list[dict]) -> dict:
     teams: dict[str, dict] = {}
     gtm_roles = 0
+    skip = _boilerplate(jobs)
     for j in jobs:
         team = team_of(j["title"])
         if not team:
@@ -122,6 +147,8 @@ def read_jobs(jobs: list[dict]) -> dict:
         t["roles"].append({"title": j["title"], "url": j["url"], "posted": j.get("posted", "")})
         ev = {"role": j["title"], "url": j["url"], "posted": j.get("posted", "")}
         for s in _sentences(j["text"]):
+            if s in skip:
+                continue
             if t["clay"] is None and names_clay(s):
                 t["clay"] = {"quote": s, **ev}
             for k, rx in _WF_RX.items():
@@ -131,7 +158,7 @@ def read_jobs(jobs: list[dict]) -> dict:
                 if tool not in t["tools"] and rx.search(s):
                     t["tools"].append(tool)
     for t in teams.values():
-        t["status"] = "clay" if t["clay"] else ("fit" if t["workflows"] else "hiring")
+        t["status"] = "clay" if t["clay"] else ("fit" if STRONG & set(t["workflows"]) else "hiring")
     return {"teams": teams, "gtm_roles": gtm_roles, "open_roles": len(jobs)}
 
 

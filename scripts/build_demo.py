@@ -284,7 +284,8 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
   <h2 id="how">How an account is read</h2>
   <p class="point">Code finds each company's public job board, keeps the sales, GTM ops, marketing, customer success and partnerships roles, and reads every sentence. A post "names Clay" when the word appears as the product (a capitalized whole word or the domain, and not a person's name). It also looks for the workflows Clay's own site lists, and keeps the first sentence for each, with its role, date and link:</p>
   <ul class="wfl">__WF__</ul>
-  <p class="point" style="margin-top:14px">A post that names Clay shows a team uses it. A team that is hiring for the work without naming it may use something else, or nothing yet, so the map treats it as a question for the account team, not a gap.</p>
+  <p class="point" style="margin-top:14px">Nearly every sales and success post mentions prospecting, territories or renewals, so those alone do not mark a team. A team counts as hiring for work Clay covers when its posts describe at least one data or tooling workflow: enrichment, inbound scoring and routing, signals, account research, TAM and ABM targeting, or GTM automation. Sentences repeated across many of a company's posts (its about-us text or customer list) are skipped.</p>
+  <p class="point">A post that names Clay shows a team uses it. A team that is hiring for the work without naming it may use something else, or nothing yet, so the map treats it as a question for the account team, not a gap.</p>
 
   <h2 id="checks">How a brief is checked</h2>
   <p class="point">Claude reads only one account's teams, roles, tools and quoted sentences. Code checks every brief before it is shown.</p>
