@@ -58,7 +58,7 @@ WORKFLOWS = {
                 r"lead scor|account scor|lead routing|rout(e|ing) (inbound|leads)|speed[- ]to[- ]lead|inbound (lead|qualification|routing|pipeline)|"
                 r"qualif(y|ying|ication) (inbound|leads)|\bMQLs?\b"),
     "signals": ("Signals and intent",
-                r"intent (data|signals?)|buying signals?|job changes?|trigger events?|signal[- ]based|website visitors?|"
+                r"intent (data|signals?)|buying signals?|(champion|contact|buyer)s?'? job changes?|job[- ]change (alerts?|signals?|tracking)|trigger events?|signal[- ]based|website visitors?|"
                 r"product[- ]usage signals?|usage signals?"),
     "outbound": ("Outbound and prospecting",
                  r"\boutbound\b|\bprospect(ing|s)?\b|list[- ]build|pipeline generation|generate pipeline|cold (email|outreach|call)|"
