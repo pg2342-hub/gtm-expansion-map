@@ -19,34 +19,34 @@
   "gtm_roles": 1884,
   "open_roles": 4995,
   "name_clay": 9,
-  "with_fit_team": 44,
+  "with_fit_team": 43,
   "briefed": 0,
   "briefs_dropped": 0,
   "by_team": {
    "sales": {
     "clay": 1,
-    "fit": 40,
-    "hiring": 5
+    "fit": 35,
+    "hiring": 10
    },
    "gtm_ops": {
     "clay": 5,
-    "fit": 18,
-    "hiring": 5
+    "fit": 16,
+    "hiring": 7
    },
    "marketing": {
     "clay": 3,
-    "fit": 25,
-    "hiring": 10
+    "fit": 19,
+    "hiring": 16
    },
    "cs": {
     "clay": 0,
-    "fit": 22,
-    "hiring": 13
+    "fit": 16,
+    "hiring": 19
    },
    "partnerships": {
     "clay": 0,
-    "fit": 16,
-    "hiring": 13
+    "fit": 9,
+    "hiring": 20
    }
   }
  },
@@ -142,12 +142,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "As an Account Executive, you manage a territory that includes target-accounts and an existing book of business that has companies with 2501+ employees.",
-       "role": "Account Executive, Enterprise \u2014 Future Opportunities (San Francisco, Chicago, New York)",
-       "url": "https://jobs.ashbyhq.com/1password/d91e63b2-abb3-4722-a1ec-280e81604b0b",
-       "posted": "2026-05-21"
-      },
       "expansion": {
        "quote": "You are also responsible for upselling into the existing account base, leveraging our Extended Access Management platform.",
        "role": "Account Executive, Enterprise \u2014 Future Opportunities (San Francisco, Chicago, New York)",
@@ -160,8 +154,8 @@
        "url": "https://jobs.ashbyhq.com/1password/d91e63b2-abb3-4722-a1ec-280e81604b0b",
        "posted": "2026-05-21"
       },
-      "research": {
-       "quote": "Prospecting, pipeline building, strategic account planning, value-based selling, and territory management, with meticulous operating rigor in pipeline management, forecasting, and pacing to target",
+      "targeting": {
+       "quote": "Develop and execute strategic territory plans, prioritizing high-potential accounts and identifying white space opportunities for growth",
        "role": "Account Executive, Enterprise \u2014 Future Opportunities (San Francisco, Chicago, New York)",
        "url": "https://jobs.ashbyhq.com/1password/d91e63b2-abb3-4722-a1ec-280e81604b0b",
        "posted": "2026-05-21"
@@ -173,7 +167,7 @@
        "posted": "2026-05-21"
       },
       "automation": {
-       "quote": "Awareness of the growing challenge of non-human identity: service accounts, API tokens, bot credentials, and the security risks they introduce as teams scale AI and automation workflows.",
+       "quote": "Bonus: hands-on experience integrating 1Password or a secrets manager with a developer workflow, CI/CD tool, or automation platform (e.g., GitHub Actions, Zapier, n8n, Make, or similar).",
        "role": "Sales Engineer (French) SMB",
        "url": "https://jobs.ashbyhq.com/1password/4ff46f84-a5c9-4232-84b6-1dfa8e737148",
        "posted": "2026-06-22"
@@ -283,6 +277,12 @@
       }
      ],
      "workflows": {
+      "automation": {
+       "quote": "We're looking for a Staff GTM Engineer to join Revenue Operations and own the architecture, development, and operation of the AI applications, agents, and data pipelines across our sales, marketing, and customer success stack.",
+       "role": "Staff GTM Engineer",
+       "url": "https://jobs.ashbyhq.com/1password/791905f6-85b1-4da5-8f0e-6a84ca11c990",
+       "posted": "2026-11-12"
+      },
       "enrichment": {
        "quote": "Ship AI into the revenue workflow: Design, build, and run production agents and services for lead scoring, enrichment, routing, summarization, and personalized outreach across GTM systems.",
        "role": "Staff GTM Engineer",
@@ -347,12 +347,6 @@
        "role": "Senior Customer Success Manager",
        "url": "https://jobs.ashbyhq.com/1password/6f6fe22f-1478-426d-a6d7-3a437083092b",
        "posted": "2026-09-30"
-      },
-      "research": {
-       "quote": "Lead joint account planning with your AE; cited by AEs as a proactive commercial collaborator who improves deal outcomes.",
-       "role": "Senior Customer Success Manager",
-       "url": "https://jobs.ashbyhq.com/1password/6f6fe22f-1478-426d-a6d7-3a437083092b",
-       "posted": "2026-09-30"
       }
      },
      "clay": null,
@@ -360,7 +354,7 @@
       "Salesforce",
       "Gainsight"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "partnerships": {
      "roles": [
@@ -391,24 +385,18 @@
        "role": "Director, Channel Operations",
        "url": "https://jobs.ashbyhq.com/1password/706c56db-a8a8-4c92-9954-36c2beeba7c5",
        "posted": "2026-12-03"
-      },
-      "targeting": {
-       "quote": "Understand distributor, reseller, and MSP agreements and how commercial terms translate into partner records, account hierarchies, pricing eligibility, territories, system access, and transaction readiness.",
-       "role": "Director, Channel Operations",
-       "url": "https://jobs.ashbyhq.com/1password/706c56db-a8a8-4c92-9954-36c2beeba7c5",
-       "posted": "2026-12-03"
       }
      },
      "clay": null,
      "tools": [
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 33,
    "open_roles": 72,
-   "evidence_key": "64181e78e4be",
+   "evidence_key": "fab406c67cbf",
    "brief": null
   },
   {
@@ -449,12 +437,6 @@
       },
       "expansion": {
        "quote": "We're hiring an experienced Growth Marketer to build and own our product-led growth motion: the engine that turns clinicians who hear about Abridge into clinicians who use it every day, and turns that usage into expansion.",
-       "role": "Growth Marketing",
-       "url": "https://jobs.ashbyhq.com/Abridge/e645e5ae-459b-4bb8-abe5-a4689d3a0820",
-       "posted": "2026-10-27"
-      },
-      "automation": {
-       "quote": "Build tools and workflows that speed up research, personalization, testing, and analysis, and coach the team to use them.",
        "role": "Growth Marketing",
        "url": "https://jobs.ashbyhq.com/Abridge/e645e5ae-459b-4bb8-abe5-a4689d3a0820",
        "posted": "2026-10-27"
@@ -508,22 +490,15 @@
        "posted": "2026-11-18"
       }
      ],
-     "workflows": {
-      "targeting": {
-       "quote": "Ability to occasionally travel within the assigned territory to support sales objectives",
-       "role": "Sales Engineer",
-       "url": "https://jobs.ashbyhq.com/Abridge/acdfad1e-f38e-4850-99c2-f7c9ada11d8d",
-       "posted": "2026-11-18"
-      }
-     },
+     "workflows": {},
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 6,
    "open_roles": 35,
-   "evidence_key": "c66fa15f21ae",
+   "evidence_key": "0cf787a9971e",
    "brief": null
   },
   {
@@ -567,12 +542,6 @@
        "url": "https://job-boards.greenhouse.io/airtable/jobs/8425211002",
        "posted": "2026-12-03"
       },
-      "targeting": {
-       "quote": "Partner with AEs on our larger, more strategic accounts, shaping territory plans and outreach.",
-       "role": "Business Development Representative",
-       "url": "https://job-boards.greenhouse.io/airtable/jobs/8425211002",
-       "posted": "2026-12-03"
-      },
       "expansion": {
        "quote": "Our expansion includes a move to our fabulous new EMEA HQ at Borough Yards in London, alongside launching on-the-ground teams in France and Germany.",
        "role": "Senior Account Executive, Strategic Accounts  UK&I + Northern Europe ",
@@ -582,7 +551,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -628,7 +597,7 @@
    },
    "gtm_roles": 8,
    "open_roles": 9,
-   "evidence_key": "711cd18bcc5a",
+   "evidence_key": "94e3822df114",
    "brief": null
   },
   {
@@ -682,20 +651,8 @@
        "url": "https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766",
        "posted": "2026-12-03"
       },
-      "automation": {
-       "quote": "Experience in designing and explaining solutions using SaaS concepts like APIs and JSON, and integrating systems using code or iPaaS solutions like Zapier, Tray.ai http://Tray.ai, IFTTT, etc.",
-       "role": "Solutions Engineer [Pre and Post-Sales] - SMB",
-       "url": "https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766",
-       "posted": "2026-12-03"
-      },
       "outbound": {
        "quote": "As an Account Executive, you\u2019ll drive new customer acquisition through inbound trials and targeted outbound.",
-       "role": "Account Executive",
-       "url": "https://jobs.ashbyhq.com/attio/d3f7d63a-2646-449e-b244-cd74e270fb5c",
-       "posted": "2026-05-29"
-      },
-      "targeting": {
-       "quote": "Prioritize target accounts, identify relevant stakeholders, and generate outbound pipeline.",
        "role": "Account Executive",
        "url": "https://jobs.ashbyhq.com/attio/d3f7d63a-2646-449e-b244-cd74e270fb5c",
        "posted": "2026-05-29"
@@ -778,7 +735,7 @@
    },
    "gtm_roles": 10,
    "open_roles": 23,
-   "evidence_key": "2ff8d4c90c81",
+   "evidence_key": "e55f2ab6e507",
    "brief": null
   },
   {
@@ -878,13 +835,13 @@
        "url": "https://jobs.ashbyhq.com/baseten/0d1f68d4-ee6c-4b5f-9ef9-21a2dabbc152",
        "posted": "2025-04-07"
       },
-      "targeting": {
-       "quote": "Partner on shaping and executing go-to-market strategy for your territory, including which verticals to attack first",
-       "role": "Sales Manager - Enterprise",
-       "url": "https://jobs.ashbyhq.com/baseten/8ac0d29a-caa2-49b0-9abb-75073df32c7f",
-       "posted": "2026-10-13"
-      },
       "signals": {
+       "quote": "Account and customer scoring: Build ICP, expansion, and churn-risk scores from usage signals, and get them into the tools reps use.",
+       "role": "Sales Analytics Engineer",
+       "url": "https://jobs.ashbyhq.com/baseten/68401d04-ff32-492e-9258-2b32c5507c06",
+       "posted": "2026-11-16"
+      },
+      "targeting": {
        "quote": "Account and customer scoring: Build ICP, expansion, and churn-risk scores from usage signals, and get them into the tools reps use.",
        "role": "Sales Analytics Engineer",
        "url": "https://jobs.ashbyhq.com/baseten/68401d04-ff32-492e-9258-2b32c5507c06",
@@ -981,7 +938,7 @@
      ],
      "workflows": {
       "automation": {
-       "quote": "3+ years of experience in GTM Engineering, workflow automation, or a technical RevOps role \u2014 ideally at a high-growth, AI-native B2B company",
+       "quote": "Our GTM Engineering team plays a critical role in building and maintaining the connective tissue across Baseten\u2019s GTM tools, processes, and user experience for the field.",
        "role": "GTM Engineer",
        "url": "https://jobs.ashbyhq.com/baseten/5cd2f489-b9ee-428b-b252-94e83d55f107",
        "posted": "2026-08-25"
@@ -991,12 +948,6 @@
        "role": "GTM Engineer",
        "url": "https://jobs.ashbyhq.com/baseten/5cd2f489-b9ee-428b-b252-94e83d55f107",
        "posted": "2026-08-25"
-      },
-      "targeting": {
-       "quote": "You\u2019ll sit on the Revenue Strategy & Operations team and work closely with Finance, Comp, Enablement, Territory Ops, GTM Engineering, and Sales leadership.",
-       "role": "Revenue Strategy & Operations (AI Natives, AI Strategics, Labs)",
-       "url": "https://jobs.ashbyhq.com/baseten/9120b805-9b3a-45eb-ba05-9b6890877472",
-       "posted": "2026-11-19"
       },
       "expansion": {
        "quote": "Own segment funnel analytics: stage conversion, win rates, new logos, activations, renewals, consumption trends, and product mix",
@@ -1038,12 +989,6 @@
       }
      ],
      "workflows": {
-      "research": {
-       "quote": "Plan and run activations by region and segment: field briefings, account planning sessions, joint office hours, and events alongside our partnerships team.",
-       "role": "Partner Enablement Manager",
-       "url": "https://jobs.ashbyhq.com/baseten/e3677df5-97b8-4a90-8ed8-135742c675f6",
-       "posted": "2026-10-15"
-      },
       "expansion": {
        "quote": "Own the full lifecycle of partnership agreements as a trusted partner to Partnerships and GTM teams, structuring deals that expand our reach and shape the future of our business",
        "role": "Legal, Partnerships",
@@ -1055,12 +1000,12 @@
      "tools": [
       "Snowflake"
      ],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 26,
    "open_roles": 114,
-   "evidence_key": "e33abc4a435f",
+   "evidence_key": "d28f86317c46",
    "brief": null
   },
   {
@@ -1088,12 +1033,12 @@
       },
       {
        "title": "Partnerships Manager, Accounting Channel",
-       "url": "https://www.brex.com/careers/8912610002?gh_jid=8912610002",
+       "url": "https://www.brex.com/careers/8912611002?gh_jid=8912611002",
        "posted": "2026-12-01"
       },
       {
        "title": "Partnerships Manager, Accounting Channel",
-       "url": "https://www.brex.com/careers/8912611002?gh_jid=8912611002",
+       "url": "https://www.brex.com/careers/8912610002?gh_jid=8912610002",
        "posted": "2026-12-01"
       },
       {
@@ -1118,17 +1063,11 @@
        "role": "Accounting Partnerships Manager",
        "url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
        "posted": "2026-12-01"
-      },
-      "targeting": {
-       "quote": "With unlimited territories and uncapped opportunity, your ambition sets the ceiling.",
-       "role": "Accounting Partnerships Manager",
-       "url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
-       "posted": "2026-12-01"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -1174,28 +1113,22 @@
        "role": "Account Manager I",
        "url": "https://www.brex.com/careers/8956699002?gh_jid=8956699002",
        "posted": "2026-12-01"
-      },
-      "targeting": {
-       "quote": "With unlimited territories and uncapped opportunity, your ambition sets the ceiling.",
-       "role": "Account Manager I",
-       "url": "https://www.brex.com/careers/8956699002?gh_jid=8956699002",
-       "posted": "2026-12-01"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
       {
        "title": "Brand Design Manager, Growth",
-       "url": "https://www.brex.com/careers/8920564002?gh_jid=8920564002",
+       "url": "https://www.brex.com/careers/8932572002?gh_jid=8932572002",
        "posted": "2026-12-01"
       },
       {
        "title": "Brand Design Manager, Growth",
-       "url": "https://www.brex.com/careers/8932572002?gh_jid=8932572002",
+       "url": "https://www.brex.com/careers/8920564002?gh_jid=8920564002",
        "posted": "2026-12-01"
       },
       {
@@ -1220,7 +1153,12 @@
       },
       {
        "title": "Director, Performance Marketing",
-       "url": "https://www.brex.com/careers/8914953002?gh_jid=8914953002",
+       "url": "https://www.brex.com/careers/8899486002?gh_jid=8899486002",
+       "posted": "2026-12-01"
+      },
+      {
+       "title": "Director, Performance Marketing",
+       "url": "https://www.brex.com/careers/8914950002?gh_jid=8914950002",
        "posted": "2026-12-01"
       },
       {
@@ -1230,12 +1168,7 @@
       },
       {
        "title": "Director, Performance Marketing",
-       "url": "https://www.brex.com/careers/8899486002?gh_jid=8899486002",
-       "posted": "2026-12-01"
-      },
-      {
-       "title": "Director, Performance Marketing",
-       "url": "https://www.brex.com/careers/8914950002?gh_jid=8914950002",
+       "url": "https://www.brex.com/careers/8914953002?gh_jid=8914953002",
        "posted": "2026-12-01"
       },
       {
@@ -1260,11 +1193,6 @@
       },
       {
        "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
-       "url": "https://www.brex.com/careers/8965546002?gh_jid=8965546002",
-       "posted": "2026-12-01"
-      },
-      {
-       "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
        "url": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
        "posted": "2026-12-01"
       },
@@ -1274,13 +1202,13 @@
        "posted": "2026-12-01"
       },
       {
-       "title": "Product Marketing Lead",
-       "url": "https://www.brex.com/careers/8402259002?gh_jid=8402259002",
+       "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
+       "url": "https://www.brex.com/careers/8965546002?gh_jid=8965546002",
        "posted": "2026-12-01"
       },
       {
-       "title": "Senior Growth Marketing Manager, Paid Social",
-       "url": "https://www.brex.com/careers/8784418002?gh_jid=8784418002",
+       "title": "Product Marketing Lead",
+       "url": "https://www.brex.com/careers/8402259002?gh_jid=8402259002",
        "posted": "2026-12-01"
       },
       {
@@ -1290,17 +1218,17 @@
       },
       {
        "title": "Senior Growth Marketing Manager, Paid Social",
+       "url": "https://www.brex.com/careers/8784416002?gh_jid=8784416002",
+       "posted": "2026-12-01"
+      },
+      {
+       "title": "Senior Growth Marketing Manager, Paid Social",
        "url": "https://www.brex.com/careers/8925779002?gh_jid=8925779002",
        "posted": "2026-12-01"
       },
       {
        "title": "Senior Growth Marketing Manager, Paid Social",
-       "url": "https://www.brex.com/careers/8784416002?gh_jid=8784416002",
-       "posted": "2026-12-01"
-      },
-      {
-       "title": "Senior Lifecycle Marketing Manager, Customer",
-       "url": "https://www.brex.com/careers/8959110002?gh_jid=8959110002",
+       "url": "https://www.brex.com/careers/8784418002?gh_jid=8784418002",
        "posted": "2026-12-01"
       },
       {
@@ -1312,13 +1240,18 @@
        "title": "Senior Lifecycle Marketing Manager, Customer",
        "url": "https://www.brex.com/careers/8959174002?gh_jid=8959174002",
        "posted": "2026-12-01"
+      },
+      {
+       "title": "Senior Lifecycle Marketing Manager, Customer",
+       "url": "https://www.brex.com/careers/8959110002?gh_jid=8959110002",
+       "posted": "2026-12-01"
       }
      ],
      "workflows": {
       "targeting": {
        "quote": "Reporting into the Executive Creative Director, you\u2019ll lead the designers responsible for Brex\u2019s growth creative across paid social, digital marketing, email and lifecycle marketing (LCM), industry and growth marketing events, and account-based marketing (ABM) campaigns.",
        "role": "Brand Design Manager, Growth",
-       "url": "https://www.brex.com/careers/8920564002?gh_jid=8920564002",
+       "url": "https://www.brex.com/careers/8932572002?gh_jid=8932572002",
        "posted": "2026-12-01"
       },
       "outbound": {
@@ -1336,13 +1269,13 @@
       "enrichment": {
        "quote": "Maintain strong governance over compliance, deliverability, and data hygiene in partnership with Legal, Compliance, and Marketing Ops.",
        "role": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
-       "url": "https://www.brex.com/careers/8965546002?gh_jid=8965546002",
+       "url": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
        "posted": "2026-12-01"
       },
       "signals": {
        "quote": "Audience Strategy: Use first-party data, intent signals, modeled audiences, lookalikes, and platform automation to identify and scale high-value audiences.",
        "role": "Senior Growth Marketing Manager, Paid Social",
-       "url": "https://www.brex.com/careers/8784418002?gh_jid=8784418002",
+       "url": "https://www.brex.com/careers/8782292002?gh_jid=8782292002",
        "posted": "2026-12-01"
       }
      },
@@ -1356,11 +1289,6 @@
     },
     "sales": {
      "roles": [
-      {
-       "title": "Commercial Account Executive",
-       "url": "https://www.brex.com/careers/8918263002?gh_jid=8918263002",
-       "posted": "2026-12-01"
-      },
       {
        "title": "Commercial Account Executive",
        "url": "https://www.brex.com/careers/8918259002?gh_jid=8918259002",
@@ -1377,8 +1305,8 @@
        "posted": "2026-12-01"
       },
       {
-       "title": "Director, Enterprise Sales",
-       "url": "https://www.brex.com/careers/8938895002?gh_jid=8938895002",
+       "title": "Commercial Account Executive",
+       "url": "https://www.brex.com/careers/8918263002?gh_jid=8918263002",
        "posted": "2026-12-01"
       },
       {
@@ -1388,12 +1316,17 @@
       },
       {
        "title": "Director, Enterprise Sales",
+       "url": "https://www.brex.com/careers/8938895002?gh_jid=8938895002",
+       "posted": "2026-12-01"
+      },
+      {
+       "title": "Director, Enterprise Sales",
        "url": "https://www.brex.com/careers/8938894002?gh_jid=8938894002",
        "posted": "2026-12-01"
       },
       {
        "title": "Enterprise Account Director",
-       "url": "https://www.brex.com/careers/8461603002?gh_jid=8461603002",
+       "url": "https://www.brex.com/careers/8461601002?gh_jid=8461601002",
        "posted": "2026-12-01"
       },
       {
@@ -1403,7 +1336,7 @@
       },
       {
        "title": "Enterprise Account Director",
-       "url": "https://www.brex.com/careers/8461601002?gh_jid=8461601002",
+       "url": "https://www.brex.com/careers/8461603002?gh_jid=8461603002",
        "posted": "2026-12-01"
       },
       {
@@ -1418,7 +1351,7 @@
       },
       {
        "title": "Enterprise Account Executive II",
-       "url": "https://www.brex.com/careers/7732107002?gh_jid=7732107002",
+       "url": "https://www.brex.com/careers/7732133002?gh_jid=7732133002",
        "posted": "2026-12-01"
       },
       {
@@ -1428,7 +1361,7 @@
       },
       {
        "title": "Enterprise Account Executive II",
-       "url": "https://www.brex.com/careers/7732133002?gh_jid=7732133002",
+       "url": "https://www.brex.com/careers/7732107002?gh_jid=7732107002",
        "posted": "2026-12-01"
       },
       {
@@ -1458,12 +1391,12 @@
       },
       {
        "title": "Mid-Market Client Sales Executive",
-       "url": "https://www.brex.com/careers/8504609002?gh_jid=8504609002",
+       "url": "https://www.brex.com/careers/8504608002?gh_jid=8504608002",
        "posted": "2026-12-01"
       },
       {
        "title": "Mid-Market Client Sales Executive",
-       "url": "https://www.brex.com/careers/8504608002?gh_jid=8504608002",
+       "url": "https://www.brex.com/careers/8504609002?gh_jid=8504609002",
        "posted": "2026-12-01"
       },
       {
@@ -1473,12 +1406,12 @@
       },
       {
        "title": "Outbound Sales Development Representative ",
-       "url": "https://www.brex.com/careers/8831517002?gh_jid=8831517002",
+       "url": "https://www.brex.com/careers/8814410002?gh_jid=8814410002",
        "posted": "2026-12-01"
       },
       {
        "title": "Outbound Sales Development Representative ",
-       "url": "https://www.brex.com/careers/8814410002?gh_jid=8814410002",
+       "url": "https://www.brex.com/careers/8831517002?gh_jid=8831517002",
        "posted": "2026-12-01"
       },
       {
@@ -1488,12 +1421,12 @@
       },
       {
        "title": "Sales Manager, Small Business",
-       "url": "https://www.brex.com/careers/8971519002?gh_jid=8971519002",
+       "url": "https://www.brex.com/careers/8962926002?gh_jid=8962926002",
        "posted": "2026-12-04"
       },
       {
        "title": "Sales Manager, Small Business",
-       "url": "https://www.brex.com/careers/8962926002?gh_jid=8962926002",
+       "url": "https://www.brex.com/careers/8971519002?gh_jid=8971519002",
        "posted": "2026-12-04"
       },
       {
@@ -1503,22 +1436,22 @@
       },
       {
        "title": "Senior Director, Client Sales ",
-       "url": "https://www.brex.com/careers/8928814002?gh_jid=8928814002",
-       "posted": "2026-12-01"
-      },
-      {
-       "title": "Senior Director, Client Sales ",
        "url": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
        "posted": "2026-12-01"
       },
       {
-       "title": "Solutions Consultant",
-       "url": "https://www.brex.com/careers/8536526002?gh_jid=8536526002",
-       "posted": "2026-12-04"
+       "title": "Senior Director, Client Sales ",
+       "url": "https://www.brex.com/careers/8928814002?gh_jid=8928814002",
+       "posted": "2026-12-01"
       },
       {
        "title": "Solutions Consultant",
        "url": "https://www.brex.com/careers/8535434002?gh_jid=8535434002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Solutions Consultant",
+       "url": "https://www.brex.com/careers/8536526002?gh_jid=8536526002",
        "posted": "2026-12-04"
       },
       {
@@ -1528,12 +1461,7 @@
       },
       {
        "title": "Solutions Consultant, Banking",
-       "url": "https://www.brex.com/careers/8968888002?gh_jid=8968888002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Solutions Consultant, Banking",
-       "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+       "url": "https://www.brex.com/careers/8968791002?gh_jid=8968791002",
        "posted": "2026-12-04"
       },
       {
@@ -1543,7 +1471,12 @@
       },
       {
        "title": "Solutions Consultant, Banking",
-       "url": "https://www.brex.com/careers/8968791002?gh_jid=8968791002",
+       "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Solutions Consultant, Banking",
+       "url": "https://www.brex.com/careers/8968888002?gh_jid=8968888002",
        "posted": "2026-12-04"
       }
      ],
@@ -1551,31 +1484,25 @@
       "outbound": {
        "quote": "In this high-volume, fast-paced role, you\u2019ll prospect, build strong partnerships, and close deals by showing the unmatched value of Brex\u2019s all-in-one Financial Operating System\u2014Corporate Card, Expense Management, and Travel.",
        "role": "Commercial Account Executive",
-       "url": "https://www.brex.com/careers/8918263002?gh_jid=8918263002",
+       "url": "https://www.brex.com/careers/8918259002?gh_jid=8918259002",
        "posted": "2026-12-01"
       },
       "inbound": {
        "quote": "Pipeline Generation & Management: Consistently source and qualify leads to maintain a strong, reliable pipeline.",
        "role": "Commercial Account Executive",
-       "url": "https://www.brex.com/careers/8918263002?gh_jid=8918263002",
+       "url": "https://www.brex.com/careers/8918259002?gh_jid=8918259002",
        "posted": "2026-12-01"
       },
-      "research": {
-       "quote": "That means joining customer conversations, coaching multi-threading and executive engagement, and running a proactive operating cadence for account planning, pipeline inspection, deal reviews, and forecasting.",
+      "targeting": {
+       "quote": "Own team bookings and new customer acquisition; guide account prioritization and pipeline creation across direct, partner, and Capital One commercial bank opportunities.",
        "role": "Director, Enterprise Sales",
-       "url": "https://www.brex.com/careers/8938895002?gh_jid=8938895002",
+       "url": "https://www.brex.com/careers/8935952002?gh_jid=8935952002",
        "posted": "2026-12-01"
       },
       "expansion": {
        "quote": "We bring in new customers, expand existing relationships, and drive the company\u2019s bottom line.",
        "role": "Enterprise Account Director",
-       "url": "https://www.brex.com/careers/8461603002?gh_jid=8461603002",
-       "posted": "2026-12-01"
-      },
-      "targeting": {
-       "quote": "With unlimited territories and uncapped opportunity, your ambition sets the ceiling.",
-       "role": "Enterprise Account Director",
-       "url": "https://www.brex.com/careers/8461603002?gh_jid=8461603002",
+       "url": "https://www.brex.com/careers/8461601002?gh_jid=8461601002",
        "posted": "2026-12-01"
       }
      },
@@ -1587,12 +1514,12 @@
      "roles": [
       {
        "title": "Director, Revenue Operations",
-       "url": "https://www.brex.com/careers/8716927002?gh_jid=8716927002",
+       "url": "https://www.brex.com/careers/8716945002?gh_jid=8716945002",
        "posted": "2026-12-01"
       },
       {
        "title": "Director, Revenue Operations",
-       "url": "https://www.brex.com/careers/8716945002?gh_jid=8716945002",
+       "url": "https://www.brex.com/careers/8716927002?gh_jid=8716927002",
        "posted": "2026-12-01"
       },
       {
@@ -1602,17 +1529,7 @@
       },
       {
        "title": "GTM Systems Lead",
-       "url": "https://www.brex.com/careers/8972920002?gh_jid=8972920002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "GTM Systems Lead",
        "url": "https://www.brex.com/careers/8972923002?gh_jid=8972923002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "GTM Systems Lead",
-       "url": "https://www.brex.com/careers/8971763002?gh_jid=8971763002",
        "posted": "2026-12-04"
       },
       {
@@ -1621,13 +1538,18 @@
        "posted": "2026-12-04"
       },
       {
-       "title": "Revenue Operations Senior Analyst",
-       "url": "https://www.brex.com/careers/8962934002?gh_jid=8962934002",
+       "title": "GTM Systems Lead",
+       "url": "https://www.brex.com/careers/8972920002?gh_jid=8972920002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "GTM Systems Lead",
+       "url": "https://www.brex.com/careers/8971763002?gh_jid=8971763002",
        "posted": "2026-12-04"
       },
       {
        "title": "Revenue Operations Senior Analyst",
-       "url": "https://www.brex.com/careers/8963004002?gh_jid=8963004002",
+       "url": "https://www.brex.com/careers/8962934002?gh_jid=8962934002",
        "posted": "2026-12-04"
       },
       {
@@ -1639,6 +1561,11 @@
        "title": "Revenue Operations Senior Analyst",
        "url": "https://www.brex.com/careers/8963006002?gh_jid=8963006002",
        "posted": "2026-12-04"
+      },
+      {
+       "title": "Revenue Operations Senior Analyst",
+       "url": "https://www.brex.com/careers/8963004002?gh_jid=8963004002",
+       "posted": "2026-12-04"
       }
      ],
      "workflows": {},
@@ -1649,7 +1576,7 @@
    },
    "gtm_roles": 88,
    "open_roles": 258,
-   "evidence_key": "5b18b20a8fb3",
+   "evidence_key": "b210308c3c39",
    "brief": null
   },
   {
@@ -1752,20 +1679,14 @@
        "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8016709003",
        "posted": "2026-11-26"
       },
-      "research": {
-       "quote": "Build account plans and maintain accurate prospect and opportunity information within Salesforce.",
-       "role": "Business Development Representative",
-       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8016709003",
-       "posted": "2026-11-26"
-      },
-      "targeting": {
-       "quote": "Partner with Sales Executives to develop strategic outreach plans for target accounts and ensure a seamless handoff of qualified opportunities.",
-       "role": "Business Development Representative",
-       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8016709003",
-       "posted": "2026-11-26"
-      },
       "inbound": {
        "quote": "Qualify inbound and outbound opportunities using established sales qualification criteria.",
+       "role": "Business Development Representative",
+       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8016709003",
+       "posted": "2026-11-26"
+      },
+      "research": {
+       "quote": "Contribute to the development and continuous improvement of outreach messaging, sales cadences, account research, and prospecting best practices.",
        "role": "Business Development Representative",
        "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8016709003",
        "posted": "2026-11-26"
@@ -1822,7 +1743,7 @@
        "posted": "2026-12-04"
       },
       "targeting": {
-       "quote": "Research and map key stakeholders and buying committees within target accounts.",
+       "quote": "Growth & Business Development Support Support BDR, Sales, Marketing, and Solutions teams with account research, prospect identification, contact research, and account prioritization.",
        "role": "Sales Support Analyst",
        "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8002135003",
        "posted": "2026-11-20"
@@ -1859,18 +1780,6 @@
        "role": "Marketing Operations Specialist",
        "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8037611003",
        "posted": "2026-11-20"
-      },
-      "targeting": {
-       "quote": "Marketing Automation & CRM : Support segmentation, workflows, campaign management, data hygiene, and ongoing database maintenance across HubSpot and Salesforce.",
-       "role": "Marketing Operations Specialist",
-       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8037611003",
-       "posted": "2026-11-20"
-      },
-      "automation": {
-       "quote": "Clear communication and proactive escalation of blockers Ability to own projects from briefing through delivery with minimal hand-holding Nice-to-haves Able to follow established SOPs while identifying gaps, inefficiencies, data issues, and opportunities to improve or automate workflows.",
-       "role": "Marketing Operations Specialist",
-       "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8037611003",
-       "posted": "2026-11-20"
       }
      },
      "clay": null,
@@ -1884,7 +1793,7 @@
    },
    "gtm_roles": 6,
    "open_roles": 54,
-   "evidence_key": "6cc16845700d",
+   "evidence_key": "93db48042082",
    "brief": null
   },
   {
@@ -1917,12 +1826,12 @@
       },
       {
        "title": "Product Sales Specialist, EMEA",
-       "url": "https://cribl.io/job-detail/?gh_jid=6218679004",
+       "url": "https://cribl.io/job-detail/?gh_jid=6231042004",
        "posted": "2026-12-03"
       },
       {
        "title": "Product Sales Specialist, EMEA",
-       "url": "https://cribl.io/job-detail/?gh_jid=6231042004",
+       "url": "https://cribl.io/job-detail/?gh_jid=6218679004",
        "posted": "2026-12-03"
       },
       {
@@ -2083,9 +1992,9 @@
      ],
      "workflows": {
       "targeting": {
-       "quote": "We are looking for candidates that live local to the territory.",
-       "role": "Commercial Sales Representative",
-       "url": "https://cribl.io/job-detail/?gh_jid=6250219004",
+       "quote": "A successful Product Sales Specialist at Cribl thrives in white space, creating demand where none exists, developing messaging from first principles, and earning credibility with technical practitioners and executive buyers alike.",
+       "role": "Product Sales Specialist, Central",
+       "url": "https://cribl.io/job-detail/?gh_jid=6265717004",
        "posted": "2026-12-03"
       },
       "expansion": {
@@ -2134,12 +2043,12 @@
       },
       {
        "title": "Staff Technical Support Engineer",
-       "url": "https://cribl.io/job-detail/?gh_jid=6232798004",
+       "url": "https://cribl.io/job-detail/?gh_jid=6267251004",
        "posted": "2026-12-03"
       },
       {
        "title": "Staff Technical Support Engineer",
-       "url": "https://cribl.io/job-detail/?gh_jid=6267251004",
+       "url": "https://cribl.io/job-detail/?gh_jid=6232798004",
        "posted": "2026-12-03"
       },
       {
@@ -2149,12 +2058,12 @@
       },
       {
        "title": "Technical Support Engineer",
-       "url": "https://cribl.io/job-detail/?gh_jid=6267292004",
+       "url": "https://cribl.io/job-detail/?gh_jid=6267289004",
        "posted": "2026-12-03"
       },
       {
        "title": "Technical Support Engineer",
-       "url": "https://cribl.io/job-detail/?gh_jid=6267289004",
+       "url": "https://cribl.io/job-detail/?gh_jid=6267292004",
        "posted": "2026-12-03"
       }
      ],
@@ -2213,7 +2122,7 @@
    },
    "gtm_roles": 49,
    "open_roles": 73,
-   "evidence_key": "79edb962eeab",
+   "evidence_key": "feda9cac63f7",
    "brief": null
   },
   {
@@ -2266,17 +2175,17 @@
       },
       {
        "title": "Business Development Representative",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Business Development Representative",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8949593002",
        "posted": "2026-12-04"
       },
       {
        "title": "Business Development Representative",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423165002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Business Development Representative",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002",
        "posted": "2026-12-04"
       },
       {
@@ -2351,12 +2260,12 @@
       },
       {
        "title": "Enterprise Account Executive - China",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813191002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8844022002",
        "posted": "2026-12-04"
       },
       {
        "title": "Enterprise Account Executive - China",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8844022002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813191002",
        "posted": "2026-12-04"
       },
       {
@@ -2381,22 +2290,17 @@
       },
       {
        "title": "Enterprise Account Executive - Financial Services",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Enterprise Account Executive - Financial Services",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002",
        "posted": "2026-12-04"
       },
       {
        "title": "Enterprise Account Executive - Financial Services",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Enterprise Account Executive - Financial Services",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Enterprise Account Executive, Healthcare",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925467002",
        "posted": "2026-12-04"
       },
       {
@@ -2407,6 +2311,11 @@
       {
        "title": "Enterprise Account Executive, Healthcare",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925472002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Enterprise Account Executive, Healthcare",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925467002",
        "posted": "2026-12-04"
       },
       {
@@ -2491,17 +2400,17 @@
       },
       {
        "title": "Lakebase Sales Specialist",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569533002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Lakebase Sales Specialist",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569574002",
        "posted": "2026-12-04"
       },
       {
        "title": "Lakebase Sales Specialist",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569533002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Lakebase Sales Specialist",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569554002",
        "posted": "2026-12-04"
       },
       {
@@ -2511,7 +2420,7 @@
       },
       {
        "title": "Lakebase Sales Specialist",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569554002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002",
        "posted": "2026-12-04"
       },
       {
@@ -2541,12 +2450,12 @@
       },
       {
        "title": "Lakebase Sales Specialist (Greater China Region)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569578002",
        "posted": "2026-12-04"
       },
       {
        "title": "Lakebase Sales Specialist (Greater China Region)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569578002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002",
        "posted": "2026-12-04"
       },
       {
@@ -2616,12 +2525,12 @@
       },
       {
        "title": "Named Enterprise Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8536436002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002",
        "posted": "2026-12-04"
       },
       {
        "title": "Named Enterprise Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8536436002",
        "posted": "2026-12-04"
       },
       {
@@ -2686,12 +2595,12 @@
       },
       {
        "title": "Senior Solutions Engineer",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918882002",
        "posted": "2026-12-04"
       },
       {
        "title": "Senior Solutions Engineer",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918882002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002",
        "posted": "2026-12-04"
       },
       {
@@ -2706,12 +2615,12 @@
       },
       {
        "title": "Senior Technical Solutions Engineer (Platform)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
        "posted": "2026-12-04"
       },
       {
        "title": "Senior Technical Solutions Engineer (Platform)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
        "posted": "2026-12-04"
       },
       {
@@ -2756,17 +2665,12 @@
       },
       {
        "title": "Sr. Manager, Sales Development",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8839016002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Sr. Manager, Sales Development",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741927002",
        "posted": "2026-12-04"
       },
       {
-       "title": "Sr. Solutions Engineer",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
+       "title": "Sr. Manager, Sales Development",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8839016002",
        "posted": "2026-12-04"
       },
       {
@@ -2776,12 +2680,17 @@
       },
       {
        "title": "Sr. Solutions Engineer",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002",
        "posted": "2026-12-04"
       },
       {
        "title": "Sr. Solutions Engineer",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Sr. Solutions Engineer",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002",
        "posted": "2026-12-04"
       },
       {
@@ -2816,22 +2725,17 @@
       },
       {
        "title": "Startup Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002",
        "posted": "2026-12-04"
       },
       {
        "title": "Startup Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002",
        "posted": "2026-12-04"
       },
       {
        "title": "Startup Core Account Executive",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899929002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Startup Hunter Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002",
        "posted": "2026-12-04"
       },
       {
@@ -2845,13 +2749,18 @@
        "posted": "2026-12-04"
       },
       {
-       "title": "Strategic Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002",
+       "title": "Startup Hunter Account Executive",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002",
        "posted": "2026-12-04"
       },
       {
        "title": "Strategic Account Executive",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8815165002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Strategic Account Executive",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002",
        "posted": "2026-12-04"
       },
       {
@@ -2896,17 +2805,7 @@
       },
       {
        "title": "Strategic Core Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Strategic Core Account Executive",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878722002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Strategic Core Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002",
        "posted": "2026-12-04"
       },
       {
@@ -2916,7 +2815,17 @@
       },
       {
        "title": "Strategic Core Account Executive",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Strategic Core Account Executive",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8883463002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Strategic Core Account Executive",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
        "posted": "2026-12-04"
       },
       {
@@ -3001,12 +2910,12 @@
       },
       {
        "title": "Strategic DNB Hunter Account Executive (China)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585188002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
        "posted": "2026-12-04"
       },
       {
        "title": "Strategic DNB Hunter Account Executive (China)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585188002",
        "posted": "2026-12-04"
       },
       {
@@ -3051,12 +2960,12 @@
       },
       {
        "title": "Strategic Hunter Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002",
        "posted": "2026-12-04"
       },
       {
        "title": "Strategic Hunter Account Executive",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002",
        "posted": "2026-12-04"
       },
       {
@@ -3066,12 +2975,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "You will play an important role in the business in India, with the opportunity to strategically build your territory in close partnership with the business leaders.",
-       "role": "Account Executive ",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6918763002",
-       "posted": "2026-12-04"
-      },
       "outbound": {
        "quote": "Always prospecting for new opportunities, you will close new accounts while growing our business in existing accounts.",
        "role": "Account Executive ",
@@ -3084,22 +2987,22 @@
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880398002",
        "posted": "2026-12-04"
       },
-      "research": {
-       "quote": "Proficiency in disciplined sales and account management frameworks (e.g., MEDDPICC, Value Selling, Account Planning).",
-       "role": "Account Executive - Enterprise Core",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910838002",
-       "posted": "2026-12-04"
-      },
       "inbound": {
        "quote": "Evaluate and prioritize the inbound leads from Marketing initiatives.",
        "role": "Business Development Representative",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8949593002",
        "posted": "2026-12-04"
       },
-      "automation": {
-       "quote": "AI Tools & Systems: Proficiency in leveraging AI tools to optimize legal or contracting operations and working with CLMs, CRMs, ticketing systems, and workflow automation tools.",
-       "role": "Program Manager, Public Sector (Commercial Legal)",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802705002",
+      "research": {
+       "quote": "Use AI tools every day for account research, call prep, outreach, and pipeline management, so you can spend more time with customers.",
+       "role": "Emerging Enterprise Core Account Executive",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906591002",
+       "posted": "2026-12-04"
+      },
+      "targeting": {
+       "quote": "The impact you will have: Build a territory plan by 30 days with a clear account prioritization strategy.",
+       "role": "Startup Account Executive",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002",
        "posted": "2026-12-04"
       }
      },
@@ -3180,22 +3083,10 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "Experience designing and optimizing workflow automation, structured intake management, and operational reporting engines with strict metric definition discipline.",
-       "role": "Partner Enablement Operations Manager",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644000002",
-       "posted": "2026-12-04"
-      },
       "enrichment": {
        "quote": "You serve as the definitive technical authority and trusted advisor for partner technical practices, empowering them to architect, position, and deploy enterprise solutions built on o ur Customer Lake platform, while leveraging Lakewatch for data quality and system monitoring.",
        "role": "Sr. Partner Solutions Architect - Customer Lake & Lakewatch",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807797002",
-       "posted": "2026-12-04"
-      },
-      "targeting": {
-       "quote": "The impact you\u2019ll have: Define and execute Databricks\u2019 security and observability ISV partnership strategy, including segmentation, prioritization, and success metrics.",
-       "role": "Sr. Technology Partner Director, Security & Observability ISV Partnerships",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936511002",
        "posted": "2026-12-04"
       }
      },
@@ -3242,12 +3133,12 @@
       },
       {
        "title": "Manager, Field Engineering - Global Telecommunications ",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002",
        "posted": "2026-12-04"
       },
       {
        "title": "Manager, Field Engineering - Global Telecommunications ",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002",
        "posted": "2026-12-04"
       },
       {
@@ -3277,22 +3168,12 @@
       },
       {
        "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002",
        "posted": "2026-12-04"
       },
       {
        "title": "Solutions Architect - Communications, Media, Entertainment and Games",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002",
-       "posted": "2026-12-04"
-      },
-      {
-       "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002",
        "posted": "2026-12-04"
       },
       {
@@ -3307,7 +3188,17 @@
       },
       {
        "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002",
+       "posted": "2026-12-04"
+      },
+      {
+       "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002",
        "posted": "2026-12-04"
       },
       {
@@ -3380,12 +3271,6 @@
        "role": "Manager, Marketing Insights & Operations \u2014 EMEA",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735547002",
        "posted": "2026-12-04"
-      },
-      "research": {
-       "quote": "You operate at the intersection of deep technical expertise, strategic account planning, and executive influence.",
-       "role": "Senior Solutions Architect (Growth Accounts - All sectors) x 2 New Roles",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8939557002",
-       "posted": "2026-12-04"
       }
      },
      "clay": null,
@@ -3414,19 +3299,13 @@
        "role": "Revenue Operations Manager",
        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922724002",
        "posted": "2026-12-04"
-      },
-      "automation": {
-       "quote": "Understanding of how marketplace deals interact with cloud commit programs (AWS EDP/PPA, Azure MACC, GCP commits) is a strong plus Track record of automating manual ops workflows using marketplace APIs, marketplace integration platforms (e.g., Tackle, Saasify, or Clazar), Salesforce Flow, or scripting.",
-       "role": "Strategy & Execution Manager - Deal Desk Transformation",
-       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002",
-       "posted": "2026-12-04"
       }
      },
      "clay": null,
      "tools": [
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -3522,7 +3401,7 @@
    },
    "gtm_roles": 226,
    "open_roles": 844,
-   "evidence_key": "33b4815c4562",
+   "evidence_key": "0d178ddf9f3f",
    "brief": null
   },
   {
@@ -3672,12 +3551,6 @@
        "role": "Business Systems Manager",
        "url": "https://jobs.ashbyhq.com/decagon/40107edb-55f2-4153-914e-de78e092cd5f",
        "posted": "2026-09-01"
-      },
-      "automation": {
-       "quote": "You have a product mindset: you don't just build automations, you build things people actually adopt and love using.",
-       "role": "Business Systems Manager",
-       "url": "https://jobs.ashbyhq.com/decagon/40107edb-55f2-4153-914e-de78e092cd5f",
-       "posted": "2026-09-01"
       }
      },
      "clay": null,
@@ -3723,12 +3596,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "Experience building with LLMs in production or with workflow automation tooling",
-       "role": "Business Operations, Growth",
-       "url": "https://jobs.ashbyhq.com/decagon/aed35522-81dd-466f-aa98-6dbe8fda413a",
-       "posted": "2026-09-18"
-      },
       "inbound": {
        "quote": "Predictive/propensity modeling or lead scoring experience",
        "role": "Business Operations, Growth",
@@ -3797,7 +3664,7 @@
    },
    "gtm_roles": 23,
    "open_roles": 91,
-   "evidence_key": "764b2269c0a6",
+   "evidence_key": "265a73907de7",
    "brief": null
   },
   {
@@ -4039,12 +3906,6 @@
        "url": "https://jobs.ashbyhq.com/ElevenLabs/15eb4b53-fdd8-49e6-8c7c-0951f6e40b99",
        "posted": "2026-05-13"
       },
-      "automation": {
-       "quote": "Design and implement repeatable playbooks for renewals, upsells, and adoption; automate workflows and tools to scale team impact.",
-       "role": "Account Management Lead - Western Europe",
-       "url": "https://jobs.ashbyhq.com/ElevenLabs/0dbfbe3e-7218-4045-ba78-28b0d2e5ab6d",
-       "posted": "2026-07-13"
-      },
       "enrichment": {
        "quote": "Bonus: Hands-on with tools (Salesforce, Gong, Sigma, Pylon) and capable of improving data quality, visibility, and usage insights across the team.",
        "role": "Account Management Lead - Western Europe",
@@ -4173,28 +4034,15 @@
        "posted": "2026-12-01"
       }
      ],
-     "workflows": {
-      "research": {
-       "quote": "4+ years owning VAR and SI partnerships in the public sector, with proven experience driving joint account planning, co-sell motions, and revenue \u2014 not just relationship management",
-       "role": "Partner Manager - Public Sector Partnerships",
-       "url": "https://jobs.ashbyhq.com/ElevenLabs/09936411-899b-466d-aae7-54f6873caea0",
-       "posted": "2026-12-01"
-      },
-      "targeting": {
-       "quote": "Build and maintain a wide network of relationships across Australian government institutions \u2014 spanning federal departments, agencies, and state and territory governments \u2014 not limited to regulatory or policy counterparts.",
-       "role": "Public Sector Partnerships - Australia",
-       "url": "https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872",
-       "posted": "2026-11-30"
-      }
-     },
+     "workflows": {},
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 39,
    "open_roles": 93,
-   "evidence_key": "77b42579b3a5",
+   "evidence_key": "bc046105679f",
    "brief": null
   },
   {
@@ -4414,16 +4262,10 @@
        "url": "https://boards.greenhouse.io/figma/jobs/5783812004?gh_jid=5783812004",
        "posted": "2026-10-27"
       },
-      "automation": {
-       "quote": "Together, we\u2019re building tools that help people move faster without sacrificing quality, precision, or craft \u2014 a platform where AI supports creativity instead of flattening it.",
-       "role": "Account Executive - Figma Weave (London, United Kingdom)",
-       "url": "https://boards.greenhouse.io/figma/jobs/6243897004?gh_jid=6243897004",
-       "posted": "2026-11-06"
-      },
       "targeting": {
-       "quote": "We are looking for an Account Executive, SMB who will play a critical role generating new business and fielding inbound prospects in their territory.",
-       "role": "Account Executive, SMB ",
-       "url": "https://boards.greenhouse.io/figma/jobs/5694259004?gh_jid=5694259004",
+       "quote": "Use data to identify opportunities, test new strategies, and continuously improve the SMB sales motion, including territory design, pipeline generation, productivity, and conversion.",
+       "role": "Director, SMB Sales (London, United Kingdom)",
+       "url": "https://boards.greenhouse.io/figma/jobs/6163420004?gh_jid=6163420004",
        "posted": "2026-10-27"
       },
       "inbound": {
@@ -4510,12 +4352,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "Together, we\u2019re building tools that help people move faster without sacrificing quality, precision, or craft \u2014 a platform where AI supports creativity instead of flattening it.",
-       "role": "Customer Success Manager - Figma Weave  (London, United Kingdom)",
-       "url": "https://boards.greenhouse.io/figma/jobs/6232584004?gh_jid=6232584004",
-       "posted": "2026-10-30"
-      },
       "expansion": {
        "quote": "You\u2019ll help define how we build these capabilities, measure their impact, and expand them as we learn.",
        "role": "Support Engineer, AI & Automations",
@@ -4527,7 +4363,7 @@
      "tools": [
       "Zendesk"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -4563,17 +4399,11 @@
        "role": "Demand Generation Campaign Manager",
        "url": "https://boards.greenhouse.io/figma/jobs/6261239004?gh_jid=6261239004",
        "posted": "2026-11-19"
-      },
-      "automation": {
-       "quote": "Together, we\u2019re building tools that help people move faster without sacrificing quality, precision, or craft \u2014 a platform where AI supports creativity instead of flattening it.",
-       "role": "Product Marketing Manager - Figma Weave (Tel Aviv, Israel) ",
-       "url": "https://boards.greenhouse.io/figma/jobs/6105673004?gh_jid=6105673004",
-       "posted": "2026-10-27"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "partnerships": {
      "roles": [
@@ -4603,7 +4433,7 @@
    },
    "gtm_roles": 55,
    "open_roles": 132,
-   "evidence_key": "b6e50214256c",
+   "evidence_key": "f08d7770288a",
    "brief": null
   },
   {
@@ -4691,8 +4521,8 @@
       },
       {
        "title": "Enterprise Account Executive",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
-       "posted": "2026-12-01"
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8039971003",
+       "posted": "2026-11-19"
       },
       {
        "title": "Enterprise Account Executive",
@@ -4701,8 +4531,8 @@
       },
       {
        "title": "Enterprise Account Executive",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8039971003",
-       "posted": "2026-11-19"
+       "url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
+       "posted": "2026-12-01"
       },
       {
        "title": "Manager, Sales Engineering Specialists",
@@ -4751,8 +4581,8 @@
       },
       {
        "title": "Senior Sales Engineer, Enterprise",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8048807003",
-       "posted": "2026-11-19"
+       "url": "https://www.fivetran.com/careers/job?gh_jid=7998877003",
+       "posted": "2026-11-23"
       },
       {
        "title": "Senior Sales Engineer, Enterprise",
@@ -4761,8 +4591,8 @@
       },
       {
        "title": "Senior Sales Engineer, Enterprise",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=7998877003",
-       "posted": "2026-11-23"
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8048807003",
+       "posted": "2026-11-19"
       },
       {
        "title": "UKI Enterprise Sales AE",
@@ -4777,12 +4607,6 @@
        "url": "https://www.fivetran.com/careers/job?gh_jid=8215273003",
        "posted": "2026-12-03"
       },
-      "targeting": {
-       "quote": "You\u2019ll build your own pipeline through daily outbound prospecting to Target Account lists, then own the full sales cycle from first conversation to close, including discovery, demos, executive alignment, and negotiation.",
-       "role": "Account Executive, Mid-Market (Austin)",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=7796447003",
-       "posted": "2026-12-03"
-      },
       "inbound": {
        "quote": "Your responsibilities will include outbound calling, video prospecting, crafting compelling messaging as well as qualifying leads to start high quality conversations for your AEs.",
        "role": "Business Development Rep, Enterprise, DACH",
@@ -4790,13 +4614,19 @@
        "posted": "2026-11-23"
       },
       "research": {
-       "quote": "Build account plans with your Account Executive.",
-       "role": "Business Development Rep, Enterprise, DACH",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8209310003",
-       "posted": "2026-11-23"
+       "quote": "This role is ideal for someone with 9+ months of experience in technology sales who thrives in outbound prospecting, account research, and consultative discovery conversations.",
+       "role": "Business Development Representative, German Speaking",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=7994703003",
+       "posted": "2026-11-19"
       },
       "expansion": {
        "quote": "You will also shape the region's go-to-market strategy, expansion plans, and capacity model.",
+       "role": "Director, Enterprise Sales Field Operations, Americas",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8209821003",
+       "posted": "2026-12-04"
+      },
+      "targeting": {
+       "quote": "Support and refine territory carving so territories are balanced and match the coverage model.",
        "role": "Director, Enterprise Sales Field Operations, Americas",
        "url": "https://www.fivetran.com/careers/job?gh_jid=8209821003",
        "posted": "2026-12-04"
@@ -4859,22 +4689,22 @@
       },
       {
        "title": "Revenue Technical Accounting Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8223652003",
-       "posted": "2026-12-03"
-      },
-      {
-       "title": "Revenue Technical Accounting Manager",
        "url": "https://www.fivetran.com/careers/job?gh_jid=8202963003",
        "posted": "2026-12-03"
       },
       {
        "title": "Revenue Technical Accounting Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8223667003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8223652003",
        "posted": "2026-12-03"
       },
       {
        "title": "Revenue Technical Accounting Manager",
        "url": "https://www.fivetran.com/careers/job?gh_jid=8223655003",
+       "posted": "2026-12-03"
+      },
+      {
+       "title": "Revenue Technical Accounting Manager",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8223667003",
        "posted": "2026-12-03"
       },
       {
@@ -4924,12 +4754,12 @@
       },
       {
        "title": "Enterprise Demand Generation Lead, North America",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8105142003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8202852003",
        "posted": "2026-11-19"
       },
       {
        "title": "Enterprise Demand Generation Lead, North America",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8202852003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8105142003",
        "posted": "2026-11-19"
       },
       {
@@ -4954,12 +4784,12 @@
       },
       {
        "title": "Marketing Strategy Insights Lead",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8026985003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8042288003",
        "posted": "2026-11-19"
       },
       {
        "title": "Marketing Strategy Insights Lead",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8042288003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8026985003",
        "posted": "2026-11-19"
       },
       {
@@ -4974,12 +4804,12 @@
       },
       {
        "title": "Senior Web Growth & Analytics Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8222882003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8219819003",
        "posted": "2026-12-02"
       },
       {
        "title": "Senior Web Growth & Analytics Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8219819003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8222882003",
        "posted": "2026-12-02"
       }
      ],
@@ -4991,7 +4821,7 @@
        "posted": "2026-11-19"
       },
       "targeting": {
-       "quote": "You'll be the right hand to the Director of Global Demand, driving lead generation and territory hydration and ensuring the touchpoints and MQL volumes needed to hit Enterprise sales targets.",
+       "quote": "You\u2019ll build and run the always-on 1-to-many ABM engine for Enterprise accounts in North America: agent-driven workflows that turn account signals (intent, tech stack, CRM stage) into campaigns, creative, and landing pages, with guardrails and human review where it matters.",
        "role": "Enterprise Demand Generation Lead,  North America",
        "url": "https://www.fivetran.com/careers/job?gh_jid=8202850003",
        "posted": "2026-11-19"
@@ -5033,12 +4863,12 @@
       },
       {
        "title": "Partner Sales Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8196173003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=7818344003",
        "posted": "2026-11-19"
       },
       {
        "title": "Partner Sales Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=7818344003",
+       "url": "https://www.fivetran.com/careers/job?gh_jid=8196173003",
        "posted": "2026-11-19"
       },
       {
@@ -5086,18 +4916,6 @@
        "role": "Revenue Operations Manager",
        "url": "https://www.fivetran.com/careers/job?gh_jid=8176924003",
        "posted": "2026-11-19"
-      },
-      "targeting": {
-       "quote": "Hands-on command of GTM planning components (quota, territory, and financial / capacity planning), even if you haven\u2019t yet owned all three end-to-end.",
-       "role": "Revenue Operations Manager",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8176924003",
-       "posted": "2026-11-19"
-      },
-      "automation": {
-       "quote": "As part of our R&D Business Systems team, you\u2019ll administer Jira Cloud, provide day-to-day support for users and systems, and build automations and integrations that reduce manual work.",
-       "role": "Systems Engineer II - R&D Business Systems",
-       "url": "https://www.fivetran.com/careers/job?gh_jid=8201478003",
-       "posted": "2026-11-19"
       }
      },
      "clay": null,
@@ -5113,7 +4931,7 @@
    },
    "gtm_roles": 63,
    "open_roles": 179,
-   "evidence_key": "4f7232b26102",
+   "evidence_key": "03523b924833",
    "brief": null
   },
   {
@@ -5136,12 +4954,12 @@
       },
       {
        "title": "Enterprise Account Executive",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4619072005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4695585005",
        "posted": "2026-10-20"
       },
       {
        "title": "Enterprise Account Executive",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4695585005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4619072005",
        "posted": "2026-10-20"
       },
       {
@@ -5246,12 +5064,12 @@
       },
       {
        "title": "Solutions Engineer, LATAM",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746508005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746510005",
        "posted": "2026-11-12"
       },
       {
        "title": "Solutions Engineer, LATAM",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746510005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746508005",
        "posted": "2026-11-12"
       },
       {
@@ -5276,12 +5094,12 @@
       },
       {
        "title": "Strategic Solutions Engineer, West",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
        "posted": "2026-12-02"
       },
       {
        "title": "Strategic Solutions Engineer, West",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
        "posted": "2026-12-02"
       }
      ],
@@ -5293,15 +5111,9 @@
        "posted": "2026-11-13"
       },
       "expansion": {
-       "quote": "About the Role: Glean is seeking an experienced and consultative Enterprise Account Executive to drive new logo acquisition and expansion in our San Francisco office.",
+       "quote": "About the Role: Glean is seeking an experienced and consultative Enterprise Account Executive to drive new logo acquisition and expansion in our Mountain View, CA office.",
        "role": "Enterprise Account Executive",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4619072005",
-       "posted": "2026-10-20"
-      },
-      "targeting": {
-       "quote": "About the Role: Glean is seeking a Enterprise Account Executive to drive net-new logo acquisition and revenue growth within an assigned territory.",
-       "role": "Enterprise Account Executive, Japan",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4672064005",
+       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4695585005",
        "posted": "2026-10-20"
       },
       "research": {
@@ -5421,34 +5233,16 @@
        "role": "Partner Sales Manager, EMEA",
        "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4741742005",
        "posted": "2026-10-20"
-      },
-      "targeting": {
-       "quote": "Embed with the sales organization by aligning partners to territories, participating in key deal reviews and account planning, and ensuring partners feel like an extension of the Glean field teams.",
-       "role": "Partner Sales Manager, EMEA",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4741742005",
-       "posted": "2026-10-20"
-      },
-      "research": {
-       "quote": "Embed with the sales organization by aligning partners to territories, participating in key deal reviews and account planning, and ensuring partners feel like an extension of the Glean field teams.",
-       "role": "Partner Sales Manager, EMEA",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4741742005",
-       "posted": "2026-10-20"
-      },
-      "automation": {
-       "quote": "Experience with custom data source connectors, indexing pipelines, embedded experiences, enterprise search / retrieval, knowledge systems, or workflow automation.",
-       "role": "Partner Solutions Engineer",
-       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729343005",
-       "posted": "2026-11-30"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 44,
    "open_roles": 116,
-   "evidence_key": "e69436de7c51",
+   "evidence_key": "b87b7395f0ea",
    "brief": null
   },
   {
@@ -5521,12 +5315,12 @@
       },
       {
        "title": "Manager, Solutions Engineering | NorBen | Remote",
-       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6121600004",
+       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6122353004",
        "posted": "2026-11-17"
       },
       {
        "title": "Manager, Solutions Engineering | NorBen | Remote",
-       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6122353004",
+       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6121600004",
        "posted": "2026-11-17"
       },
       {
@@ -5637,19 +5431,13 @@
        "role": "Majors Account Executive - Key Customers | Bay Area | Remote",
        "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6191976004",
        "posted": "2026-09-18"
-      },
-      "targeting": {
-       "quote": "As the RSD you will be asked to drive revenue growth, retain and attract new talent, and grow your customer base within your assigned territory.",
-       "role": "Regional Sales Director, Enterprise Acquisition | West | Remote",
-       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6264150004",
-       "posted": "2026-11-17"
       }
      },
      "clay": null,
      "tools": [
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -5791,12 +5579,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "Comfort with light scripting or workflow automation.",
-       "role": "Principal Technical Marketing Engineer  | Germany | Remote",
-       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233335004",
-       "posted": "2026-11-02"
-      },
       "targeting": {
        "quote": "Support all Regional Marketing Managers by delivering assigned events, campaigns and ABM activities using established playbooks, from setup through follow-up.",
        "role": "Regional Marketing Associate | East or Central US | Remote",
@@ -5814,12 +5596,6 @@
        "role": "Senior Product Marketing Manager  | Germany | Remote",
        "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233355004",
        "posted": "2026-11-05"
-      },
-      "research": {
-       "quote": "Participate in account planning and EBRs where marketing can add value.",
-       "role": "Senior Strategic Marketing Manager | East Coast | Remote",
-       "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6226523004",
-       "posted": "2026-12-02"
       }
      },
      "clay": null,
@@ -5859,7 +5635,7 @@
    },
    "gtm_roles": 56,
    "open_roles": 136,
-   "evidence_key": "719f2ab911af",
+   "evidence_key": "ab4d7c82d3a1",
    "brief": null
   },
   {
@@ -5929,18 +5705,6 @@
        "role": "Partner Manager, Franchise",
        "url": "https://job-boards.greenhouse.io/gusto/jobs/8347750",
        "posted": "2026-12-01"
-      },
-      "targeting": {
-       "quote": "Build detailed territory and account plans to lead Quarterly Business Reviews (QBRs) within your large partner portfolio to identify opportunities for growth, including aligning the Gusto Pro Partner Program with the partners strategic growth objectives.",
-       "role": "Partner Manager, Gusto Pro ",
-       "url": "https://job-boards.greenhouse.io/gusto/jobs/8189814",
-       "posted": "2026-12-01"
-      },
-      "research": {
-       "quote": "Build detailed territory and account plans to lead Quarterly Business Reviews (QBRs) within your large partner portfolio to identify opportunities for growth, including aligning the Gusto Pro Partner Program with the partners strategic growth objectives.",
-       "role": "Partner Manager, Gusto Pro ",
-       "url": "https://job-boards.greenhouse.io/gusto/jobs/8189814",
-       "posted": "2026-12-01"
       }
      },
      "clay": null,
@@ -5981,12 +5745,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "What You\u2019ll Do Architect & Execute GTM Strategy Lead go-to-market strategy and execution across product areas\u2014partnering with Growth, Product and Marketing to shape customer segmentation, pricing, and GTM motions that drive adoption and growth.",
-       "role": "Product Marketing Leader - Innovation & Experimentation",
-       "url": "https://job-boards.greenhouse.io/gusto/jobs/8148547",
-       "posted": "2026-12-01"
-      },
       "expansion": {
        "quote": "As trust and scope grow, this role is expected to expand \u2014 most likely into owning the operating bridge between Growth and our broader go-to-market organization, and potentially into building and leading a small team.",
        "role": "R&D Insights and Operations - Growth",
@@ -5996,7 +5754,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "sales": {
      "roles": [
@@ -6055,10 +5813,10 @@
        "posted": "2026-12-02"
       },
       "research": {
-       "quote": "Use AI tools and workflows day-to-day for research, prep, account planning, and reporting as a core part of how you work, not an occasional tool.",
-       "role": "Expansion AE, Gusto Pro ",
-       "url": "https://job-boards.greenhouse.io/gusto/jobs/8374008",
-       "posted": "2026-12-01"
+       "quote": "AI experience: You use AI tools to research prospects, personalize outreach, and work faster, and you check the output before it goes out.",
+       "role": "Future Opportunities: Franchise Sales",
+       "url": "https://job-boards.greenhouse.io/gusto/jobs/8373808",
+       "posted": "2026-11-18"
       }
      },
      "clay": null,
@@ -6106,7 +5864,7 @@
    },
    "gtm_roles": 22,
    "open_roles": 86,
-   "evidence_key": "426e889c55c0",
+   "evidence_key": "2da5f23b9e41",
    "brief": null
   },
   {
@@ -6360,12 +6118,6 @@
        "url": "https://jobs.ashbyhq.com/harvey/e04146f6-f79a-4023-9523-fe691038b330",
        "posted": "2026-02-25"
       },
-      "targeting": {
-       "quote": "Account management and portfolio planning across a high-volume book of business, including segmentation and revenue-based prioritisation.",
-       "role": "Customer Success Manager, Mid Market, EMEA",
-       "url": "https://jobs.ashbyhq.com/harvey/e04146f6-f79a-4023-9523-fe691038b330",
-       "posted": "2026-02-25"
-      },
       "outbound": {
        "quote": "Orchestrate cross-functionally: sequence Legal Engineers, Product, Solutions and Support around integrations and rollouts, and bring the voice of in-house customers back to Product and Engineering.",
        "role": "Customer Success Manager, Enterprise, EMEA",
@@ -6374,12 +6126,6 @@
       },
       "enrichment": {
        "quote": "Partner with Sales on renewal strategy, forecasting and expansion opportunities, using account data and customer feedback to address risks early.",
-       "role": "Customer Success Leader, Majors",
-       "url": "https://jobs.ashbyhq.com/harvey/905454df-38a7-44bb-8ea0-b93b1d85b04c",
-       "posted": "2026-10-26"
-      },
-      "research": {
-       "quote": "Ensure account plans connect implementation and adoption to improvements in efficiency, work quality and client service.",
        "role": "Customer Success Leader, Majors",
        "url": "https://jobs.ashbyhq.com/harvey/905454df-38a7-44bb-8ea0-b93b1d85b04c",
        "posted": "2026-10-26"
@@ -6753,19 +6499,13 @@
        "role": "Partner Manager",
        "url": "https://jobs.ashbyhq.com/harvey/f361b7ea-82c6-4061-ad24-1419b4ca3c7b",
        "posted": "2026-09-02"
-      },
-      "research": {
-       "quote": "Work with Partnerships and Sales on co-sell motions and joint account plans.",
-       "role": "Head of Partner Marketing",
-       "url": "https://jobs.ashbyhq.com/harvey/b148313f-ed64-422c-8222-a33896f8d42e",
-       "posted": "2026-11-13"
       }
      },
      "clay": null,
      "tools": [
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -6816,12 +6556,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Partner closely with the US GTM team to develop territory-based and account-focused event strategies, including pre- and post-event engagement and follow-up.",
-       "role": "Field Marketing Manager",
-       "url": "https://jobs.ashbyhq.com/harvey/c8a58117-489a-4797-8ea7-bb383cd7815b",
-       "posted": "2026-09-16"
-      },
       "expansion": {
        "quote": "Measure and improve impact: track stories produced, proof usage, reference activity, community engagement and contribution to pipeline, renewals and expansion.",
        "role": "Senior Customer Marketing Manager, EMEA",
@@ -6840,7 +6574,7 @@
       "Salesforce",
       "Marketo"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -6898,12 +6632,6 @@
        "role": "GTM Systems Administrator, EMEA",
        "url": "https://jobs.ashbyhq.com/harvey/953b710f-3c48-4409-ad30-6416da8ed043",
        "posted": "2026-09-15"
-      },
-      "automation": {
-       "quote": "Experience building integrations using APIs, webhooks, or iPaaS tools (Workato, Zapier, MuleSoft), or integrating GTM systems with data warehouses (Snowflake, BigQuery).",
-       "role": "GTM Systems Administrator, EMEA",
-       "url": "https://jobs.ashbyhq.com/harvey/953b710f-3c48-4409-ad30-6416da8ed043",
-       "posted": "2026-09-15"
       }
      },
      "clay": {
@@ -6929,7 +6657,7 @@
    },
    "gtm_roles": 121,
    "open_roles": 368,
-   "evidence_key": "115159a92539",
+   "evidence_key": "17360f07a1f4",
    "brief": null
   },
   {
@@ -7105,12 +6833,6 @@
        "url": "https://jobs.ashbyhq.com/hex/0117460e-c11e-4435-889f-461714655db7",
        "posted": "2026-07-21"
       },
-      "targeting": {
-       "quote": "Responsible for building new pipeline and driving revenue within your assigned territory",
-       "role": "Enterprise Account Executive",
-       "url": "https://jobs.ashbyhq.com/hex/2b2b56f7-1175-4302-a87c-944d7106c29e",
-       "posted": "2024-05-01"
-      },
       "expansion": {
        "quote": "You will be responsible for hiring, coaching, and mentoring a team of AEs while partnering cross-functionally with leaders in Revenue, Product, and Marketing to efficiently close new business and help drive expansion.",
        "role": "Manager, Mid-Market Sales ",
@@ -7119,6 +6841,12 @@
       },
       "inbound": {
        "quote": "Lead, coach, and develop a team of SDRs focused on outbound and inbound pipeline generation",
+       "role": "Manager, Sales Development",
+       "url": "https://jobs.ashbyhq.com/hex/e251f514-6602-4ee8-ba58-eb8e6b1f9a0d",
+       "posted": "2026-11-24"
+      },
+      "targeting": {
+       "quote": "Partner closely with Sales leadership to align on ICP, qualification standards, and opportunity quality",
        "role": "Manager, Sales Development",
        "url": "https://jobs.ashbyhq.com/hex/e251f514-6602-4ee8-ba58-eb8e6b1f9a0d",
        "posted": "2026-11-24"
@@ -7178,12 +6906,6 @@
        "url": "https://jobs.ashbyhq.com/hex/2020e2c6-43de-48f8-ba67-b9574b929531",
        "posted": "2026-10-20"
       },
-      "targeting": {
-       "quote": "Build focused go-to-market plans with key partners, covering target accounts, joint offers, enablement and campaigns, and carry them out with Sales, Marketing and SE.",
-       "role": "Partner Manager, SIs",
-       "url": "https://jobs.ashbyhq.com/hex/2020e2c6-43de-48f8-ba67-b9574b929531",
-       "posted": "2026-10-20"
-      },
       "outbound": {
        "quote": "Generate pipeline and bookings.",
        "role": "Partner Manager, SIs",
@@ -7196,7 +6918,7 @@
       "Snowflake",
       "dbt"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -7209,12 +6931,6 @@
      "workflows": {
       "outbound": {
        "quote": "Use Hex's own agentic features to build and document paid marketing use cases that drive meaningful ROI \u2014 and generate solutions stories the team can use with prospects",
-       "role": "Growth Marketing Manager - Paid Marketing",
-       "url": "https://jobs.ashbyhq.com/hex/98482446-835b-46ed-b2fc-00ad9ced8082",
-       "posted": "2026-10-06"
-      },
-      "automation": {
-       "quote": "Experience building marketing automation and systems using tools like Clay, Zapier, HubSpot, and APIs",
        "role": "Growth Marketing Manager - Paid Marketing",
        "url": "https://jobs.ashbyhq.com/hex/98482446-835b-46ed-b2fc-00ad9ced8082",
        "posted": "2026-10-06"
@@ -7247,22 +6963,16 @@
        "role": "Mid-Market Account Manager ",
        "url": "https://jobs.ashbyhq.com/hex/2a3c925a-fbfd-42d3-8a16-d102fffbb34c",
        "posted": "2026-11-23"
-      },
-      "targeting": {
-       "quote": "Helping define the AM playbook and territory model as one of the first people in the function",
-       "role": "Mid-Market Account Manager ",
-       "url": "https://jobs.ashbyhq.com/hex/2a3c925a-fbfd-42d3-8a16-d102fffbb34c",
-       "posted": "2026-11-23"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 15,
    "open_roles": 45,
-   "evidence_key": "69d7b991631d",
+   "evidence_key": "30ea71bae48b",
    "brief": null
   },
   {
@@ -7280,12 +6990,12 @@
      "roles": [
       {
        "title": "Account Executive, Commercial",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7254820",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7247950",
        "posted": "2026-11-20"
       },
       {
        "title": "Account Executive, Commercial",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7247950",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7254820",
        "posted": "2026-11-20"
       },
       {
@@ -7325,22 +7035,17 @@
       },
       {
        "title": "Account Executive, Enterprise",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8368213",
-       "posted": "2026-11-25"
-      },
-      {
-       "title": "Account Executive, Enterprise",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8400631",
        "posted": "2026-11-20"
       },
       {
        "title": "Account Executive, Enterprise",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8356700",
-       "posted": "2026-11-20"
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8368213",
+       "posted": "2026-11-25"
       },
       {
-       "title": "Account Executive, MidMarket",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7286050",
+       "title": "Account Executive, Enterprise",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8356700",
        "posted": "2026-11-20"
       },
       {
@@ -7356,6 +7061,11 @@
       {
        "title": "Account Executive, MidMarket",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/6922266",
+       "posted": "2026-11-20"
+      },
+      {
+       "title": "Account Executive, MidMarket",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7286050",
        "posted": "2026-11-20"
       },
       {
@@ -7375,12 +7085,12 @@
       },
       {
        "title": "Account Executive, MidMarket (German)",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8280718",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8213532",
        "posted": "2026-11-20"
       },
       {
        "title": "Account Executive, MidMarket (German)",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8213532",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8280718",
        "posted": "2026-11-20"
       },
       {
@@ -7390,12 +7100,12 @@
       },
       {
        "title": "Director, Sales",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8314119",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8306825",
        "posted": "2026-11-20"
       },
       {
        "title": "Director, Sales",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8306825",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8314119",
        "posted": "2026-11-20"
       },
       {
@@ -7410,12 +7120,12 @@
       },
       {
        "title": "Manager, Account Executives ",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8357053",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8381974",
        "posted": "2026-11-20"
       },
       {
        "title": "Manager, Account Executives ",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8381974",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8357053",
        "posted": "2026-11-20"
       },
       {
@@ -7440,36 +7150,30 @@
       },
       {
        "title": "Senior Manager, Solutions Engineering",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8155204",
-       "posted": "2026-11-20"
-      },
-      {
-       "title": "Senior Manager, Solutions Engineering",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8338105",
        "posted": "2026-11-20"
       },
       {
-       "title": "Senior Solutions Engineer",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8144761",
+       "title": "Senior Manager, Solutions Engineering",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8155204",
        "posted": "2026-11-20"
       },
       {
        "title": "Senior Solutions Engineer",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8122767",
        "posted": "2026-11-20"
+      },
+      {
+       "title": "Senior Solutions Engineer",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8144761",
+       "posted": "2026-11-20"
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "You\u2019ll own both sides of your territory: winning new logos and growing a portfolio of existing customers to realize the full power of Fin.",
-       "role": "Account Executive, Commercial",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7254820",
-       "posted": "2026-11-20"
-      },
       "expansion": {
        "quote": "2+ years in a quota-carrying closing role selling SaaS or DBaaS, with a track record of meeting and exceeding quota Experience winning new business and managing a book of existing customers through retention, renewals and expansion.",
        "role": "Account Executive, Commercial",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7254820",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7247950",
        "posted": "2026-11-20"
       },
       "outbound": {
@@ -7489,7 +7193,7 @@
       "Intercom",
       "Gong"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "cs": {
      "roles": [
@@ -7515,23 +7219,23 @@
       },
       {
        "title": "Renewals Manager",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8417682",
-       "posted": "2026-11-25"
-      },
-      {
-       "title": "Renewals Manager",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8417658",
        "posted": "2026-11-25"
       },
       {
-       "title": "Senior Customer Success Manager",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7600671",
-       "posted": "2026-11-24"
+       "title": "Renewals Manager",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/8417682",
+       "posted": "2026-11-25"
       },
       {
        "title": "Senior Customer Success Manager",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8157881",
        "posted": "2026-12-01"
+      },
+      {
+       "title": "Senior Customer Success Manager",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7600671",
+       "posted": "2026-11-24"
       },
       {
        "title": "Senior Customer Success Manager",
@@ -7545,6 +7249,11 @@
       },
       {
        "title": "Technical Support Engineer",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7122157",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Technical Support Engineer",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/7409215",
        "posted": "2026-12-02"
       },
@@ -7552,11 +7261,6 @@
        "title": "Technical Support Engineer",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8412253",
        "posted": "2026-11-24"
-      },
-      {
-       "title": "Technical Support Engineer",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7122157",
-       "posted": "2026-12-02"
       }
      ],
      "workflows": {
@@ -7565,18 +7269,6 @@
        "role": "Customer Success Manager, Scale",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8289272",
        "posted": "2026-11-20"
-      },
-      "research": {
-       "quote": "Develop multi-threaded stakeholder maps and ensure alignment across decision-makers and teams.",
-       "role": "Principal Customer Success Manager",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/8324859",
-       "posted": "2026-11-24"
-      },
-      "automation": {
-       "quote": "Utilizing inherited and learned technical knowledge to build tools that will help increase the efficiency and effectiveness of the team and its processes.",
-       "role": "Technical Support Engineer",
-       "url": "https://job-boards.greenhouse.io/intercom/jobs/7409215",
-       "posted": "2026-12-02"
       }
      },
      "clay": null,
@@ -7584,7 +7276,7 @@
       "Intercom",
       "Salesforce"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "marketing": {
      "roles": [
@@ -7622,6 +7314,12 @@
       }
      ],
      "workflows": {
+      "automation": {
+       "quote": "GTM Engineer GTM Engineer (Applied AI) Location: Dublin or London About Fin Fin, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.",
+       "role": "GTM Engineer (Applied AI) ",
+       "url": "https://job-boards.greenhouse.io/intercom/jobs/7749323",
+       "posted": "2026-11-20"
+      },
       "expansion": {
        "quote": "On top of that we build agents and models that tell reps which accounts need attention, prepare them for calls, flag buying and churn signals, explain why deals are won and lost, and draft research and outreach.",
        "role": "GTM Engineer (Applied AI) ",
@@ -7635,7 +7333,7 @@
        "posted": "2026-11-20"
       },
       "targeting": {
-       "quote": "You\u2019ll own critical sales operations programs across forecasting, pipeline management, territory and quota planning, compensation, performance reporting, and process optimization.",
+       "quote": "Lead territory planning, segmentation, coverage, and capacity analysis to support efficient allocation of sales resources.",
        "role": "Senior Sales Operations Manager",
        "url": "https://job-boards.greenhouse.io/intercom/jobs/8196135",
        "posted": "2026-11-20"
@@ -7698,7 +7396,7 @@
    },
    "gtm_roles": 56,
    "open_roles": 130,
-   "evidence_key": "12ae1699f88f",
+   "evidence_key": "845538ca5949",
    "brief": null
   },
   {
@@ -7968,12 +7666,6 @@
        "url": "https://jobs.ashbyhq.com/langchain/c425239d-ddca-4333-84fd-d719b8d3cb8b",
        "posted": "2026-06-01"
       },
-      "targeting": {
-       "quote": "Partner with LangChain sales leadership to define priority co-sell accounts, map territories to AWS coverage, and run co-sell plays region by region.",
-       "role": "AWS Alliances Lead",
-       "url": "https://jobs.ashbyhq.com/langchain/7bc0df5b-f358-4c70-b15c-9577a868c5c0",
-       "posted": "2026-11-02"
-      },
       "outbound": {
        "quote": "Partner with marketing on co-branded campaigns, content, and events that generate pipeline, including re:Invent, AWS Summits, and joint customer programs.",
        "role": "AWS Alliances Lead",
@@ -8019,12 +7711,6 @@
        "url": "https://jobs.ashbyhq.com/langchain/890884ed-1143-43a5-8a46-1aef8f66e119",
        "posted": "2026-10-10"
       },
-      "automation": {
-       "quote": "Working command of a modern stack, Hubspot, Influ2, Qualified, Goldcast, Zoom Webinar, Zapier, SFDC, Reo.dev http://Reo.dev, and Clay",
-       "role": "Regional Demand Generation Marketer",
-       "url": "https://jobs.ashbyhq.com/langchain/890884ed-1143-43a5-8a46-1aef8f66e119",
-       "posted": "2026-10-10"
-      },
       "expansion": {
        "quote": "Initial focus areas include financial services, healthcare, and life sciences, with room to expand based on GTM priorities.",
        "role": "Solutions Marketing Lead",
@@ -8064,12 +7750,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "You'll join our GTM Systems team, which owns the systems LangChain's go-to-market actually runs on \u2014 Salesforce above all: the account and contact model, territory and routing, the sales process from first touch to closed-won, and the quote-to-cash and provisioning stack behind it.",
-       "role": "Business Systems Analyst, GTM Systems",
-       "url": "https://jobs.ashbyhq.com/langchain/886be84d-b56a-4260-a8dc-87992640293d",
-       "posted": "2026-10-14"
-      },
       "enrichment": {
        "quote": "Protect revenue data integrity",
        "role": "Business Systems Analyst, GTM Systems",
@@ -8083,10 +7763,16 @@
        "posted": "2026-10-14"
       },
       "automation": {
-       "quote": "Experience with Workato, Zapier, MuleSoft, Boomi, or another integration platform.",
+       "quote": "8+ years of experience building and integrating business or GTM systems, including in Business Systems, GTM Engineering, Revenue Operations, or a technical Sales or Marketing Operations role at a high-growth company.",
        "role": "GTM Systems Engineer",
        "url": "https://jobs.ashbyhq.com/langchain/c6e10cdd-b387-40fa-afd9-61067066c8e4",
        "posted": "2026-11-24"
+      },
+      "targeting": {
+       "quote": "Support territory planning with Sales Ops and GTM leadership, translating coverage models, territory definitions, and changes into system requirements and dependable workflows.",
+       "role": "Business Systems Analyst, Sales and Marketing",
+       "url": "https://jobs.ashbyhq.com/langchain/9064ec58-51b4-4934-b247-48ddbb356156",
+       "posted": "2026-12-04"
       }
      },
      "clay": null,
@@ -8113,7 +7799,7 @@
    },
    "gtm_roles": 49,
    "open_roles": 103,
-   "evidence_key": "059861f1b642",
+   "evidence_key": "17bab8ee0e85",
    "brief": null
   },
   {
@@ -8254,19 +7940,13 @@
        "role": "Field Marketing Manager",
        "url": "https://jobs.ashbyhq.com/linear/4c4f5bf5-0628-4145-b211-eb533edab8d1",
        "posted": "2026-10-21"
-      },
-      "targeting": {
-       "quote": "Sit with Sales each quarter to pick target accounts, build lightweight formats an AE can request for a key account, and report on attendance, meetings held, pipeline influenced, and feedback from attendees and account owners",
-       "role": "Field Marketing Manager",
-       "url": "https://jobs.ashbyhq.com/linear/4c4f5bf5-0628-4145-b211-eb533edab8d1",
-       "posted": "2026-10-21"
       }
      },
      "clay": null,
      "tools": [
       "HubSpot"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -8325,7 +8005,7 @@
    },
    "gtm_roles": 16,
    "open_roles": 30,
-   "evidence_key": "f98aba5a001b",
+   "evidence_key": "b231f7e106c4",
    "brief": null
   },
   {
@@ -8547,12 +8227,12 @@
       },
       {
        "title": "Expression of Interest: SMB & Commercial Account Executive",
-       "url": "https://miro.com/careers/vacancy/8610348002?gh_jid=8610348002",
+       "url": "https://miro.com/careers/vacancy/8634112002?gh_jid=8634112002",
        "posted": "2026-11-26"
       },
       {
        "title": "Expression of Interest: SMB & Commercial Account Executive",
-       "url": "https://miro.com/careers/vacancy/8634112002?gh_jid=8634112002",
+       "url": "https://miro.com/careers/vacancy/8610348002?gh_jid=8610348002",
        "posted": "2026-11-26"
       },
       {
@@ -8583,12 +8263,6 @@
        "url": "https://miro.com/careers/vacancy/8936078002?gh_jid=8936078002",
        "posted": "2026-11-30"
       },
-      "targeting": {
-       "quote": "As a BDR, you\u2019ll work in close partnership with Enterprise or Strategic AEs to jointly own a shared territory.",
-       "role": "Business Development Representative",
-       "url": "https://miro.com/careers/vacancy/8936078002?gh_jid=8936078002",
-       "posted": "2026-11-30"
-      },
       "inbound": {
        "quote": "Your prospecting efforts will take three shapes: outbounding into existing accounts with low usage to uncover additional value, managing and converting inbound leads within your accounts, and cold outbounding into priority accounts to open doors with key executives and stakeholders.",
        "role": "Business Development Representative",
@@ -8600,6 +8274,12 @@
        "role": "Business Development Representative",
        "url": "https://miro.com/careers/vacancy/8936078002?gh_jid=8936078002",
        "posted": "2026-11-30"
+      },
+      "targeting": {
+       "quote": "Create and manage strategic pipeline Maintain a disciplined pipeline generation motion using account-based execution, executive outreach, customer workshops, field marketing, partner collaboration, and renewal planning.",
+       "role": "Expression of Interest: Enterprise & Strategic Account Executive",
+       "url": "https://miro.com/careers/vacancy/8634110002?gh_jid=8634110002",
+       "posted": "2026-11-26"
       },
       "research": {
        "quote": "Forecast with precision and raise the bar Leverage leading indicators to stay ahead of coverage requirements, communicate risks early, contribute deal learnings, and mentor peers on territory planning, stakeholder mapping, and value selling.",
@@ -8639,7 +8319,7 @@
    },
    "gtm_roles": 9,
    "open_roles": 11,
-   "evidence_key": "9615d90c5ff2",
+   "evidence_key": "d474fbe36199",
    "brief": null
   },
   {
@@ -8683,7 +8363,7 @@
      ],
      "workflows": {
       "targeting": {
-       "quote": "We\u2019re hiring a Field Marketing Manager in San Francisco to build and run the programs that turn Modal\u2019s target accounts into active customers.",
+       "quote": "This is a hands-on role for someone who has run account-based field programs at a technical company and wants to help shape the function as it grows.",
        "role": "Field Marketing Manager",
        "url": "https://jobs.ashbyhq.com/modal/ebce1f95-fcb3-4cfc-9bcd-34da7a1461bf",
        "posted": "2026-10-05"
@@ -8770,17 +8450,17 @@
        "url": "https://jobs.ashbyhq.com/modal/a5d0e0e2-8d15-491d-9169-64be23f62034",
        "posted": "2026-07-30"
       },
-      "targeting": {
-       "quote": "Run territory management and strategy for geo-based decision-making",
-       "role": "Revenue Operations",
-       "url": "https://jobs.ashbyhq.com/modal/a5d0e0e2-8d15-491d-9169-64be23f62034",
-       "posted": "2026-07-30"
-      },
       "enrichment": {
        "quote": "You have deep proficiency in CRM workflows, lifecycle stages, custom properties, and data hygiene",
        "role": "Revenue Operations",
        "url": "https://jobs.ashbyhq.com/modal/a5d0e0e2-8d15-491d-9169-64be23f62034",
        "posted": "2026-07-30"
+      },
+      "automation": {
+       "quote": "GTM Engineering is responsible for the data, business logic, workflows, and agents that enable our Marketing and Sales teams to help customers get the most out of Modal.",
+       "role": "GTM Engineer - Data Platform",
+       "url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
+       "posted": "2026-10-13"
       },
       "research": {
        "quote": "We bring a product management, growth engineering, and data science approach to GTM, from centralizing our data platform https://deepline.com/blog/gtm-ai-nyc-chris-modal to building agents for account research https://parallel.ai/blog/case-study-modal.",
@@ -8831,22 +8511,16 @@
        "role": "Account Manager",
        "url": "https://jobs.ashbyhq.com/modal/a0aaf9f3-baea-4030-879e-2004183fa5c1",
        "posted": "2026-11-16"
-      },
-      "research": {
-       "quote": "The account plans, expansion motions, and customer cadence this team figures out are what we scale to every AM we hire after you",
-       "role": "Account Manager",
-       "url": "https://jobs.ashbyhq.com/modal/a0aaf9f3-baea-4030-879e-2004183fa5c1",
-       "posted": "2026-11-16"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 15,
    "open_roles": 54,
-   "evidence_key": "6b27966b95bc",
+   "evidence_key": "9da9ea48e34e",
    "brief": null
   },
   {
@@ -9268,12 +8942,6 @@
        "url": "https://jobs.ashbyhq.com/notion/e95ff317-92fe-4e34-88da-a83fe093f017",
        "posted": "2026-11-25"
       },
-      "research": {
-       "quote": "Partner with BDRs on target account planning and co-own the outbound motion for your book, running direct outreach to priority stakeholders alongside BDR-sourced pipeline",
-       "role": "Commercial Solutions Consultant",
-       "url": "https://jobs.ashbyhq.com/notion/b944fa33-8b3c-4078-90c8-b9733d93bfd6",
-       "posted": "2026-11-13"
-      },
       "inbound": {
        "quote": "Deliver predictable pipeline outcomes: Consistently achieve team pipeline targets by improving account prioritization, outbound execution, inbound qualification, meeting quality, and conversion to qualified opportunities.",
        "role": "Business Development Manager, Japan",
@@ -9377,12 +9045,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Build and optimize the global automated customer journey for the digital segment \u2014 segmentation logic, trigger architecture, and lifecycle programs.",
-       "role": "Program Manager, Digital and Scaled Outcomes (Customer Success)",
-       "url": "https://jobs.ashbyhq.com/notion/1c58623e-73f8-43c7-a342-1475c2eab7af",
-       "posted": "2026-12-04"
-      },
       "expansion": {
        "quote": "Notion is reimagining how customers adopt, expand, and realize value from software in an AI-native world.",
        "role": "Enterprise Outcomes Architect (Customer Success)",
@@ -9390,7 +9052,7 @@
        "posted": "2026-07-28"
       },
       "automation": {
-       "quote": "You're comfortable with APIs, webhooks, and SQL, have built custom integrations, and have partnered with technical teams to deploy AI agents in a support environment; scripting (JavaScript or Python) or integration tools (e.g., Workato, Zapier) are a plus",
+       "quote": "As our CX Systems & Automation Lead, you'll own the systems that power Notion's global support organization.",
        "role": "CX Systems & Automation Lead",
        "url": "https://jobs.ashbyhq.com/notion/a8143379-6693-4046-b8cf-1528178d0f0f",
        "posted": "2026-11-18"
@@ -9444,12 +9106,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Develop testable hypotheses and use segmentation, personalization, holdouts, and A/B tests to understand incremental impact.",
-       "role": "Lifecycle Marketing Manager, Campaign Strategy & Execution",
-       "url": "https://jobs.ashbyhq.com/notion/576401b9-66e7-4407-a9e2-8aafaa590082",
-       "posted": "2026-10-14"
-      },
       "outbound": {
        "quote": "Partnering with Demand Gen and Lifecycle on sequences, webinars, and more.",
        "role": "Lead Product Marketing Manager, Core Product",
@@ -9468,11 +9124,11 @@
        "url": "https://jobs.ashbyhq.com/notion/a31170a3-a951-4794-a61f-56640dce1aee",
        "posted": "2026-07-31"
       },
-      "research": {
-       "quote": "Build the initial program plans, success metrics, stakeholder map, and operating cadence for those priority initiatives.",
-       "role": "Outcomes Growth Strategy and Programs Lead",
-       "url": "https://jobs.ashbyhq.com/notion/a31170a3-a951-4794-a61f-56640dce1aee",
-       "posted": "2026-07-31"
+      "targeting": {
+       "quote": "Own Korea\u2019s field marketing engine across hosted events, third-party programs, field ABM, and Korean-language webinars.",
+       "role": "Field & Events Marketing Manager",
+       "url": "https://jobs.ashbyhq.com/notion/8e609b06-1c41-40a2-b198-467c85e9bb3d",
+       "posted": "2026-11-12"
       }
      },
      "clay": null,
@@ -9508,12 +9164,6 @@
        "role": "Regional Partner Manager, DACH",
        "url": "https://jobs.ashbyhq.com/notion/6ba79c2f-1f18-49b6-acaa-53100e105556",
        "posted": "2026-05-28"
-      },
-      "automation": {
-       "quote": "Our team thrives on strong relationships, operational excellence, and a shared commitment to building tools that empower people to think and work together more effectively.",
-       "role": "Executive Operations Partner - EPD (Executive Assistant)",
-       "url": "https://jobs.ashbyhq.com/notion/8ee34d10-ba59-44bb-b12c-0130e908810d",
-       "posted": "2026-10-30"
       }
      },
      "clay": null,
@@ -9554,20 +9204,14 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Partner with Japan leadership team to define and drive strategy (e.g. territory mapping, long-term account planning, geographic expansion) and results for the region by conducting insightful analysis on local Japan markets and customers while providing support for other APAC priorities as needed.",
-       "role": "Sales Strategy & Operations Manager, APAC",
-       "url": "https://jobs.ashbyhq.com/notion/b393c25a-2ce7-458d-800a-bf9e75ed070b",
-       "posted": "2026-10-19"
-      },
       "expansion": {
        "quote": "Partner with Japan leadership team to define and drive strategy (e.g. territory mapping, long-term account planning, geographic expansion) and results for the region by conducting insightful analysis on local Japan markets and customers while providing support for other APAC priorities as needed.",
        "role": "Sales Strategy & Operations Manager, APAC",
        "url": "https://jobs.ashbyhq.com/notion/b393c25a-2ce7-458d-800a-bf9e75ed070b",
        "posted": "2026-10-19"
       },
-      "research": {
-       "quote": "Partner with Japan leadership team to define and drive strategy (e.g. territory mapping, long-term account planning, geographic expansion) and results for the region by conducting insightful analysis on local Japan markets and customers while providing support for other APAC priorities as needed.",
+      "targeting": {
+       "quote": "Support global planning process locally, including target setting, capacity modeling, territory carving, etc.",
        "role": "Sales Strategy & Operations Manager, APAC",
        "url": "https://jobs.ashbyhq.com/notion/b393c25a-2ce7-458d-800a-bf9e75ed070b",
        "posted": "2026-10-19"
@@ -9578,14 +9222,14 @@
        "url": "https://jobs.ashbyhq.com/notion/b393c25a-2ce7-458d-800a-bf9e75ed070b",
        "posted": "2026-10-19"
       },
-      "automation": {
-       "quote": "AI-fluent operating style: you use AI to improve decision quality, automate manual checks, identify data discrepancies, and build tools or workflows that make teams more self-serve.",
-       "role": "GTM Compensation Lead, Commercial Operations",
-       "url": "https://jobs.ashbyhq.com/notion/be994bb4-c680-4f57-b3bd-7e689175317f",
-       "posted": "2026-08-31"
-      },
       "enrichment": {
        "quote": "By the end of your first year, improve data integrity and reporting through clear data models, deduplication, validation rules, reconciliation, and monitoring\u2014including accurate ARR, pipeline, dashboard, and forecasting infrastructure.",
+       "role": "Business Systems Engineer",
+       "url": "https://jobs.ashbyhq.com/notion/30a5c739-185f-4a55-8a63-85974d687444",
+       "posted": "2026-10-29"
+      },
+      "automation": {
+       "quote": "Demonstrated experience in business systems engineering, GTM engineering, revenue operations, or a technical sales or marketing operations role, with the ability to own problems end to end and work effectively across functions.",
        "role": "Business Systems Engineer",
        "url": "https://jobs.ashbyhq.com/notion/30a5c739-185f-4a55-8a63-85974d687444",
        "posted": "2026-10-29"
@@ -9604,7 +9248,7 @@
    },
    "gtm_roles": 94,
    "open_roles": 177,
-   "evidence_key": "1ec7fcad52f9",
+   "evidence_key": "fedaf6066048",
    "brief": null
   },
   {
@@ -9844,12 +9488,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Build close customer relationships and identify business value and impact of Plaid across your territory of accounts",
-       "role": "Account Executive - Fintech Named",
-       "url": "https://jobs.ashbyhq.com/plaid/b9a8a319-ee80-4e91-95d8-4e5d3ca1336a",
-       "posted": "2026-04-20"
-      },
       "outbound": {
        "quote": "Go deep and wide in customer and prospect accounts to build support for adopting Plaid solutions",
        "role": "Account Executive - Fintech Named",
@@ -10009,12 +9647,6 @@
        "url": "https://jobs.ashbyhq.com/plaid/822cc76e-10b8-49bc-86e4-aff2870ded25",
        "posted": "2026-05-20"
       },
-      "automation": {
-       "quote": "By building systems that streamline support, automate workflows, and solve issues before customers ever hit a bottleneck, you help strengthen the digital financial ecosystem and make financial tools accessible to millions of people worldwide.",
-       "role": "Customer Operations Engineer",
-       "url": "https://jobs.ashbyhq.com/plaid/b08416e4-9e82-46ee-b51c-59da9c776255",
-       "posted": "2026-09-30"
-      },
       "enrichment": {
        "quote": "We work with the most technically forward companies in European financial services \u2013 fintechs, lenders, and payments and wealth platforms \u2013 helping them build on payment initiation, account data, verification, and underwriting across UK Open Banking and PSD2.",
        "role": "Implementation Engineer",
@@ -10040,12 +9672,6 @@
      "workflows": {
       "enrichment": {
        "quote": "Data integrity & diagnostics: Investigate and resolve issues in revenue-critical Apex services, tracing root causes across triggers, flows, and integration touchpoints.",
-       "role": "GTM Technology Engineer",
-       "url": "https://jobs.ashbyhq.com/plaid/10c3bc9a-0c32-46c6-982e-89e66e0d0a89",
-       "posted": "2026-10-08"
-      },
-      "automation": {
-       "quote": "AI & automation: Prototype and productionize AI-assisted workflows \u2014 using LLM APIs, Salesforce-hosted MCP servers, and agentic tooling \u2014 to automate manual RevOps processes (deal reviews, data QA, reporting, triage).",
        "role": "GTM Technology Engineer",
        "url": "https://jobs.ashbyhq.com/plaid/10c3bc9a-0c32-46c6-982e-89e66e0d0a89",
        "posted": "2026-10-08"
@@ -10091,7 +9717,7 @@
    },
    "gtm_roles": 49,
    "open_roles": 140,
-   "evidence_key": "29fde8b50787",
+   "evidence_key": "fcbaa716d51e",
    "brief": null
   },
   {
@@ -10135,12 +9761,6 @@
        "role": "Technical Customer Success Manager - EMEA",
        "url": "https://jobs.ashbyhq.com/PostHog/0be1b52c-2401-4ae2-b7fc-5d018c1ff96f",
        "posted": "2026-09-18"
-      },
-      "automation": {
-       "quote": "If you want to build automations to help you do your job here, go for it!",
-       "role": "Technical Customer Success Manager - EMEA",
-       "url": "https://jobs.ashbyhq.com/PostHog/0be1b52c-2401-4ae2-b7fc-5d018c1ff96f",
-       "posted": "2026-09-18"
       }
      },
      "clay": null,
@@ -10150,7 +9770,7 @@
    },
    "gtm_roles": 3,
    "open_roles": 10,
-   "evidence_key": "1cbd7dc33e28",
+   "evidence_key": "4e6691943ebe",
    "brief": null
   },
   {
@@ -10189,7 +9809,7 @@
        "url": "https://jobs.ashbyhq.com/pylon-labs/0aaf0a08-c08b-44d6-a86f-05036dfe20fd",
        "posted": "2025-05-07"
       },
-      "targeting": {
+      "research": {
        "quote": "Prospecting: Research target accounts and create account lists that you will outbound (150-1000 employees).",
        "role": "Sales Development Representative",
        "url": "https://jobs.ashbyhq.com/pylon-labs/a0cafb14-100f-424c-9fc4-562983c7e147",
@@ -10218,7 +9838,7 @@
    },
    "gtm_roles": 3,
    "open_roles": 12,
-   "evidence_key": "229cfbb57c20",
+   "evidence_key": "b35eaff8914f",
    "brief": null
   },
   {
@@ -10413,12 +10033,6 @@
        "url": "https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
        "posted": "2026-08-11"
       },
-      "targeting": {
-       "quote": "Self-starter with clear evidence of pipeline generation and territory ownership",
-       "role": "Account Executive | Strategic ",
-       "url": "https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
-       "posted": "2026-08-11"
-      },
       "signals": {
        "quote": "Stable career tenure with a history of progressing up-market \u2014 no frequent job changes",
        "role": "Account Executive | Strategic ",
@@ -10443,11 +10057,11 @@
        "url": "https://jobs.ashbyhq.com/ramp/6c1c3192-2508-4805-9dbb-08a4f581b44d",
        "posted": "2026-10-27"
       },
-      "automation": {
-       "quote": "Experience selling AI infrastructure, AI applications or agents, developer tools, data platforms, security products, finance technology, or workflow automation software.",
-       "role": "AI Solutions Engineer",
-       "url": "https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919",
-       "posted": "2026-11-23"
+      "targeting": {
+       "quote": "Experience collaborating with Account Executives on account-based or multi-stakeholder selling.",
+       "role": "Sales Development Representative, Mid-Market",
+       "url": "https://jobs.ashbyhq.com/ramp/83eec8f4-c37d-43c9-860b-27223eee3643",
+       "posted": "2026-09-03"
       }
      },
      "clay": null,
@@ -10569,16 +10183,10 @@
        "url": "https://jobs.ashbyhq.com/ramp/97898101-f97b-47c8-a991-267afc517ae5",
        "posted": "2026-08-10"
       },
-      "automation": {
-       "quote": "Embraces AI to augment and automate processes to drive greater efficiencies for workflows",
-       "role": "Partner Development Representative | Advisory and Services",
-       "url": "https://jobs.ashbyhq.com/ramp/390f4cd0-e0e4-451c-ae28-e6b19861dda9",
-       "posted": "2026-11-04"
-      },
       "targeting": {
-       "quote": "Experience launching a new territory, vertical, or partner program",
-       "role": "Channel Partner Manager | Accounting",
-       "url": "https://jobs.ashbyhq.com/ramp/539c56a8-0664-4149-b5ce-9b90d5cf01ac",
+       "quote": "Experience creating B2B pipeline through partner networks, executive events, hospitality, or account-based campaigns.",
+       "role": "Channel Partner Manager | Flex",
+       "url": "https://jobs.ashbyhq.com/ramp/85063603-e470-497d-b1e8-c05b664353e9",
        "posted": "2026-09-10"
       },
       "research": {
@@ -10695,29 +10303,11 @@
        "url": "https://jobs.ashbyhq.com/ramp/b9568fb8-a47e-4738-87fb-a6d88c3a505f",
        "posted": "2025-12-10"
       },
-      "automation": {
-       "quote": "Leverage AI to solve problems, build automations, and improve the systems around you.",
-       "role": "University Grad | Customer Experience Associate",
-       "url": "https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936",
-       "posted": "2026-11-06"
-      },
       "signals": {
        "quote": "The best AMs here don't wait for a buying signal - they create the reason for the next conversation.",
        "role": "Account Manager | Mid-Market",
        "url": "https://jobs.ashbyhq.com/ramp/d84bbf19-572a-499c-9c87-0c154ce85caf",
        "posted": "2026-09-23"
-      },
-      "targeting": {
-       "quote": "Build and execute detailed account and territory plans, including QBRs and executive reviews that highlight results, surface risks, and align on future growth",
-       "role": "Account Manager | Strategic",
-       "url": "https://jobs.ashbyhq.com/ramp/40295bb5-3b56-4544-b7fb-5c1b20383525",
-       "posted": "2026-10-08"
-      },
-      "research": {
-       "quote": "Create and execute scalable account plans, highlighting areas of risk, opportunity, and long-term strategy",
-       "role": "Account Manager | Enterprise",
-       "url": "https://jobs.ashbyhq.com/ramp/f5cf4790-0b77-47be-b332-02ca6ec755fd",
-       "posted": "2026-08-11"
       },
       "outbound": {
        "quote": "SaaS sales experience in a closing role with strong prospecting, qualifying, negotiating, and closing skills",
@@ -10803,12 +10393,6 @@
        "role": "Senior Analyst, Employee Lifecycle Data (Workday)",
        "url": "https://jobs.ashbyhq.com/ramp/1c8e2b03-fcb3-4949-9113-07812f138eb6",
        "posted": "2026-10-04"
-      },
-      "research": {
-       "quote": "You\u2019ve joined deal reviews, contributed to account plans, and advocated for your ideas with AEs, Sales leaders, and your own team",
-       "role": "Senior Account-Based Marketing Manager",
-       "url": "https://jobs.ashbyhq.com/ramp/42fcee41-692f-4d0a-b04d-d7368357332a",
-       "posted": "2026-11-19"
       }
      },
      "clay": null,
@@ -10892,7 +10476,7 @@
    },
    "gtm_roles": 77,
    "open_roles": 185,
-   "evidence_key": "16ed119542ad",
+   "evidence_key": "0331afb794c8",
    "brief": null
   },
   {
@@ -10963,12 +10547,6 @@
        "url": "https://jobs.ashbyhq.com/rillet/33b023c5-74dd-48c4-8eca-ac527554b8ad",
        "posted": "2026-12-02"
       },
-      "research": {
-       "quote": "Partner with AEs on territory structure, account planning, and multi-threading so outbound effort lands where it converts.",
-       "role": "Manager, Business Development ",
-       "url": "https://jobs.ashbyhq.com/rillet/33b023c5-74dd-48c4-8eca-ac527554b8ad",
-       "posted": "2026-12-02"
-      },
       "signals": {
        "quote": "Operationalize intent signals, events, and top-of-funnel campaigns.",
        "role": "Manager, Business Development ",
@@ -11010,17 +10588,17 @@
        "url": "https://jobs.ashbyhq.com/rillet/6f9b55c0-7f35-4574-8231-180867c6f42f",
        "posted": "2026-04-03"
       },
-      "research": {
-       "quote": "Build and operationalize Rillet\u2019s renewal and upsell playbook, including forecasting frameworks, account plans, customer review cadences, and internal processes.",
-       "role": "Account Manager",
-       "url": "https://jobs.ashbyhq.com/rillet/6f9b55c0-7f35-4574-8231-180867c6f42f",
-       "posted": "2026-04-03"
-      },
       "enrichment": {
        "quote": "Tag and categorize tickets consistently to support data quality and AI agent optimization",
        "role": "Customer Support Representative",
        "url": "https://jobs.ashbyhq.com/rillet/c2014dd4-d897-48cb-904a-46fba53196fb",
        "posted": "2026-10-08"
+      },
+      "research": {
+       "quote": "Use LLMs and AI agents for account research, meeting preparation, and strategic account planning.",
+       "role": "Director of Account Management",
+       "url": "https://jobs.ashbyhq.com/rillet/34f78d78-2d29-4584-a961-3d4c4dede0c8",
+       "posted": "2026-11-07"
       }
      },
      "clay": null,
@@ -11101,17 +10679,11 @@
        "role": "Director, Product Marketing",
        "url": "https://jobs.ashbyhq.com/rillet/b32f80e0-b801-4e46-b16a-bd7cde5f8eb7",
        "posted": "2026-10-13"
-      },
-      "automation": {
-       "quote": "AI-native mindset, using tools like Claude to automate workflows and accelerate execution.",
-       "role": "Director, Product Marketing",
-       "url": "https://jobs.ashbyhq.com/rillet/b32f80e0-b801-4e46-b16a-bd7cde5f8eb7",
-       "posted": "2026-10-13"
       }
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "gtm_ops": {
      "roles": [
@@ -11124,12 +10696,6 @@
      "workflows": {
       "expansion": {
        "quote": "As Director of Revenue Operations, you'll own the systems, data, planning, and processes behind every dollar of ARR, from first touch through renewal.",
-       "role": "Director of Revenue Operations",
-       "url": "https://jobs.ashbyhq.com/rillet/38145e67-5e04-462b-9436-e10b0a1f72d0",
-       "posted": "2026-11-07"
-      },
-      "targeting": {
-       "quote": "Design scalable GTM infrastructure: Build territories, segmentation, account assignments, compensation plans, and rules of engagement across Sales, AM, CS, and Partnerships.",
        "role": "Director of Revenue Operations",
        "url": "https://jobs.ashbyhq.com/rillet/38145e67-5e04-462b-9436-e10b0a1f72d0",
        "posted": "2026-11-07"
@@ -11151,7 +10717,7 @@
    },
    "gtm_roles": 20,
    "open_roles": 43,
-   "evidence_key": "03364832b092",
+   "evidence_key": "e5b0849b0ab6",
    "brief": null
   },
   {
@@ -11195,17 +10761,17 @@
       },
       {
        "title": "Account Executive, Commercial ( West)",
+       "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Account Executive, Commercial ( West)",
        "url": "https://www.samsara.com/company/careers/roles/8331538?gh_jid=8331538",
        "posted": "2026-12-02"
       },
       {
        "title": "Account Executive, Commercial ( West)",
        "url": "https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Account Executive, Commercial ( West)",
-       "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
        "posted": "2026-12-02"
       },
       {
@@ -11220,11 +10786,6 @@
       },
       {
        "title": "Account Executive, Mid Market (Midwest)",
-       "url": "https://www.samsara.com/company/careers/roles/7609126?gh_jid=7609126",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Account Executive, Mid Market (Midwest)",
        "url": "https://www.samsara.com/company/careers/roles/8319788?gh_jid=8319788",
        "posted": "2026-12-02"
       },
@@ -11234,13 +10795,8 @@
        "posted": "2026-12-02"
       },
       {
-       "title": "Account Executive, Mid Market (Northeast)",
-       "url": "https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Account Executive, Mid Market (Northeast)",
-       "url": "https://www.samsara.com/company/careers/roles/8304572?gh_jid=8304572",
+       "title": "Account Executive, Mid Market (Midwest)",
+       "url": "https://www.samsara.com/company/careers/roles/7609126?gh_jid=7609126",
        "posted": "2026-12-02"
       },
       {
@@ -11250,7 +10806,12 @@
       },
       {
        "title": "Account Executive, Mid Market (Northeast)",
-       "url": "https://www.samsara.com/company/careers/roles/8304559?gh_jid=8304559",
+       "url": "https://www.samsara.com/company/careers/roles/8304572?gh_jid=8304572",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Account Executive, Mid Market (Northeast)",
+       "url": "https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147",
        "posted": "2026-12-02"
       },
       {
@@ -11259,8 +10820,18 @@
        "posted": "2026-12-02"
       },
       {
+       "title": "Account Executive, Mid Market (Northeast)",
+       "url": "https://www.samsara.com/company/careers/roles/8304559?gh_jid=8304559",
+       "posted": "2026-12-02"
+      },
+      {
        "title": "Account Executive, Mid Market (Southeast)",
        "url": "https://www.samsara.com/company/careers/roles/8304492?gh_jid=8304492",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Account Executive, Mid Market (Southeast)",
+       "url": "https://www.samsara.com/company/careers/roles/8304495?gh_jid=8304495",
        "posted": "2026-12-02"
       },
       {
@@ -11271,11 +10842,6 @@
       {
        "title": "Account Executive, Mid Market (Southeast)",
        "url": "https://www.samsara.com/company/careers/roles/8304491?gh_jid=8304491",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Account Executive, Mid Market (Southeast)",
-       "url": "https://www.samsara.com/company/careers/roles/8304495?gh_jid=8304495",
        "posted": "2026-12-02"
       },
       {
@@ -11310,17 +10876,12 @@
       },
       {
        "title": "Account Executive, Mid Market (West)",
-       "url": "https://www.samsara.com/company/careers/roles/8304430?gh_jid=8304430",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Account Executive, Mid Market (West)",
        "url": "https://www.samsara.com/company/careers/roles/8319797?gh_jid=8319797",
        "posted": "2026-12-02"
       },
       {
        "title": "Account Executive, Mid Market (West)",
-       "url": "https://www.samsara.com/company/careers/roles/8319798?gh_jid=8319798",
+       "url": "https://www.samsara.com/company/careers/roles/8304442?gh_jid=8304442",
        "posted": "2026-12-02"
       },
       {
@@ -11335,7 +10896,12 @@
       },
       {
        "title": "Account Executive, Mid Market (West)",
-       "url": "https://www.samsara.com/company/careers/roles/8304442?gh_jid=8304442",
+       "url": "https://www.samsara.com/company/careers/roles/8319798?gh_jid=8319798",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Account Executive, Mid Market (West)",
+       "url": "https://www.samsara.com/company/careers/roles/8304430?gh_jid=8304430",
        "posted": "2026-12-02"
       },
       {
@@ -11370,17 +10936,17 @@
       },
       {
        "title": "Core Enterprise Account Executive Midwest",
+       "url": "https://www.samsara.com/company/careers/roles/8099250?gh_jid=8099250",
+       "posted": "2026-12-02"
+      },
+      {
+       "title": "Core Enterprise Account Executive Midwest",
        "url": "https://www.samsara.com/company/careers/roles/8325434?gh_jid=8325434",
        "posted": "2026-12-02"
       },
       {
        "title": "Core Enterprise Account Executive Midwest",
        "url": "https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433",
-       "posted": "2026-12-02"
-      },
-      {
-       "title": "Core Enterprise Account Executive Midwest",
-       "url": "https://www.samsara.com/company/careers/roles/8099250?gh_jid=8099250",
        "posted": "2026-12-02"
       },
       {
@@ -11395,12 +10961,12 @@
       },
       {
        "title": "Core Enterprise Account Executive TOLA ",
-       "url": "https://www.samsara.com/company/careers/roles/8325432?gh_jid=8325432",
+       "url": "https://www.samsara.com/company/careers/roles/8325429?gh_jid=8325429",
        "posted": "2026-12-02"
       },
       {
        "title": "Core Enterprise Account Executive TOLA ",
-       "url": "https://www.samsara.com/company/careers/roles/8325429?gh_jid=8325429",
+       "url": "https://www.samsara.com/company/careers/roles/8325432?gh_jid=8325432",
        "posted": "2026-12-02"
       },
       {
@@ -11550,12 +11116,12 @@
       },
       {
        "title": "Public Sector Major Account Executive",
-       "url": "https://www.samsara.com/company/careers/roles/8325483?gh_jid=8325483",
+       "url": "https://www.samsara.com/company/careers/roles/7612978?gh_jid=7612978",
        "posted": "2026-12-02"
       },
       {
        "title": "Public Sector Major Account Executive",
-       "url": "https://www.samsara.com/company/careers/roles/7612978?gh_jid=7612978",
+       "url": "https://www.samsara.com/company/careers/roles/8325483?gh_jid=8325483",
        "posted": "2026-12-02"
       },
       {
@@ -11625,7 +11191,7 @@
       },
       {
        "title": "Select Major Account Executive (CST)",
-       "url": "https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248",
+       "url": "https://www.samsara.com/company/careers/roles/8095469?gh_jid=8095469",
        "posted": "2026-12-02"
       },
       {
@@ -11635,7 +11201,7 @@
       },
       {
        "title": "Select Major Account Executive (CST)",
-       "url": "https://www.samsara.com/company/careers/roles/8095469?gh_jid=8095469",
+       "url": "https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248",
        "posted": "2026-12-02"
       },
       {
@@ -11694,9 +11260,9 @@
        "posted": "2026-12-02"
       },
       "targeting": {
-       "quote": "Target accounts with 11-30 vehicles.",
-       "role": "Account Executive, Commercial",
-       "url": "https://www.samsara.com/company/careers/roles/8162034?gh_jid=8162034",
+       "quote": "About the role: The Select Sales team is responsible for revenue growth in new and existing customers that represent the largest prospective accounts for Samsara by total addressable opportunity.",
+       "role": "Enterprise Account Executive",
+       "url": "https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135",
        "posted": "2026-12-02"
       }
      },
@@ -11768,12 +11334,12 @@
       },
       {
        "title": "Enterprise Customer Success Manager",
-       "url": "https://www.samsara.com/company/careers/roles/8141688?gh_jid=8141688",
+       "url": "https://www.samsara.com/company/careers/roles/8139049?gh_jid=8139049",
        "posted": "2026-12-02"
       },
       {
        "title": "Enterprise Customer Success Manager",
-       "url": "https://www.samsara.com/company/careers/roles/8139049?gh_jid=8139049",
+       "url": "https://www.samsara.com/company/careers/roles/8141688?gh_jid=8141688",
        "posted": "2026-12-02"
       },
       {
@@ -11783,12 +11349,12 @@
       },
       {
        "title": "Enterprise Customer Success Manager - Public Sector",
-       "url": "https://www.samsara.com/company/careers/roles/8227725?gh_jid=8227725",
+       "url": "https://www.samsara.com/company/careers/roles/8029099?gh_jid=8029099",
        "posted": "2026-12-02"
       },
       {
        "title": "Enterprise Customer Success Manager - Public Sector",
-       "url": "https://www.samsara.com/company/careers/roles/8029099?gh_jid=8029099",
+       "url": "https://www.samsara.com/company/careers/roles/8227725?gh_jid=8227725",
        "posted": "2026-12-02"
       },
       {
@@ -11808,13 +11374,13 @@
       },
       {
        "title": "Implementation Consultant",
-       "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
-       "posted": "2026-12-06"
+       "url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457",
+       "posted": "2026-12-04"
       },
       {
        "title": "Implementation Consultant",
-       "url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457",
-       "posted": "2026-12-04"
+       "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
+       "posted": "2026-12-06"
       },
       {
        "title": "Manager II, Mid-Market Account Management",
@@ -11940,12 +11506,12 @@
       },
       {
        "title": "Sr. Sales Operations Analyst",
-       "url": "https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940",
+       "url": "https://www.samsara.com/company/careers/roles/8400938?gh_jid=8400938",
        "posted": "2026-12-02"
       },
       {
        "title": "Sr. Sales Operations Analyst",
-       "url": "https://www.samsara.com/company/careers/roles/8400938?gh_jid=8400938",
+       "url": "https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940",
        "posted": "2026-12-02"
       },
       {
@@ -11955,16 +11521,16 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "Prototype, ship, and iterate on AI agents, copilots, and workflow automations for GTM teams, from the first demo to a production system people rely on.",
-       "role": "Director, GTM AI Engineering",
-       "url": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
-       "posted": "2026-12-02"
-      },
       "enrichment": {
        "quote": "Own the forecasting, propensity, and CRM data-quality work that sales leadership acts on, and keep it calibrated, validated, and clear about its limits.",
        "role": "Director, GTM AI Engineering",
        "url": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
+       "posted": "2026-12-02"
+      },
+      "automation": {
+       "quote": "Proficiency building AI agents and automated workflows with tools like Claude Code, Cursor, Gumloop, n8n, or similar.",
+       "role": "Marketing Ops Manager I",
+       "url": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647",
        "posted": "2026-12-02"
       },
       "targeting": {
@@ -11976,7 +11542,7 @@
       "expansion": {
        "quote": "In this role, you will: Support Enterprise renewals administration, including deal structure and quoting, approvals routing (Deal Desk, PM), contract consolidation and co-terming, and account level research (contracts, license counts, billing history).",
        "role": "Sr. Sales Operations Analyst",
-       "url": "https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940",
+       "url": "https://www.samsara.com/company/careers/roles/8400938?gh_jid=8400938",
        "posted": "2026-12-02"
       }
      },
@@ -12062,7 +11628,7 @@
    },
    "gtm_roles": 150,
    "open_roles": 299,
-   "evidence_key": "dc0384a344c1",
+   "evidence_key": "9ef0ded65d5e",
    "brief": null
   },
   {
@@ -12107,12 +11673,6 @@
      "workflows": {
       "expansion": {
        "quote": "We need a strong hunter/self-starter mindset with the ability to methodically expand existing accounts.",
-       "role": "Enterprise Account Executive ",
-       "url": "https://jobs.ashbyhq.com/sentry/bb3d05fe-ccc5-418b-b242-3bf0f1335da2",
-       "posted": "2026-11-10"
-      },
-      "targeting": {
-       "quote": "Manage and work all leads and opportunities in your territory.",
        "role": "Enterprise Account Executive ",
        "url": "https://jobs.ashbyhq.com/sentry/bb3d05fe-ccc5-418b-b242-3bf0f1335da2",
        "posted": "2026-11-10"
@@ -12197,7 +11757,7 @@
    },
    "gtm_roles": 12,
    "open_roles": 39,
-   "evidence_key": "f5c9296c19a4",
+   "evidence_key": "94de9913f077",
    "brief": null
   },
   {
@@ -12501,12 +12061,6 @@
        "url": "https://jobs.ashbyhq.com/Sierra/8152eaf6-012b-4154-95e2-7d6c52faba93",
        "posted": "2024-01-28"
       },
-      "research": {
-       "quote": "Manage risk proactively: Identify and manage deal risk early; build rigorous stakeholder maps for your accounts.",
-       "role": "Enterprise Sales Director - Majors",
-       "url": "https://jobs.ashbyhq.com/Sierra/41e66706-b647-4ab1-8c7f-8f2975babba7",
-       "posted": "2026-07-22"
-      },
       "expansion": {
        "quote": "Stay with the account after the sale, through the Agent Development handoff, launch, and expansion to new use cases",
        "role": "Enterprise Sales Engineer - Strategic",
@@ -12520,7 +12074,13 @@
        "posted": "2026-01-16"
       },
       "targeting": {
-       "quote": "Build Sierra\u2019s public sector business: Own a portfolio of strategic Federal, state or local government accounts, develop territory and account plans, build qualified pipeline, and consistently achieve or exceed revenue targets.",
+       "quote": "Help build the public sector go-to-market motion: As an early member of the team, improve our account segmentation, capture process, partner strategy, contract-vehicle roadmap, forecasting, and repeatable sales playbooks.",
+       "role": "Enterprise Sales Director - Majors, Public Sector",
+       "url": "https://jobs.ashbyhq.com/Sierra/218bb363-73f9-4f4e-beac-d667a28b65ff",
+       "posted": "2026-09-01"
+      },
+      "research": {
+       "quote": "Operate as an AI-native seller: Use AI throughout the sales cycle\u2014from account research and personalized outreach to call synthesis, opportunity planning, proposal development, and forecasting\u2014so you can spend more time on judgment, strategy, and customer relationships.",
        "role": "Enterprise Sales Director - Majors, Public Sector",
        "url": "https://jobs.ashbyhq.com/Sierra/218bb363-73f9-4f4e-beac-d667a28b65ff",
        "posted": "2026-09-01"
@@ -12662,14 +12222,14 @@
        "url": "https://jobs.ashbyhq.com/Sierra/1c991675-099f-49dd-9b9b-bd3c9111e65c",
        "posted": "2026-01-29"
       },
+      "automation": {
+       "quote": "3+ years in GTM Engineering, Revenue Operations, Sales Engineering, Growth Engineering, or a closely adjacent technical role at a high-growth B2B SaaS company",
+       "role": "GTM Engineer",
+       "url": "https://jobs.ashbyhq.com/Sierra/1c991675-099f-49dd-9b9b-bd3c9111e65c",
+       "posted": "2026-01-29"
+      },
       "expansion": {
        "quote": "Stand up the operating cadence: Partner with Agent Dev leaders to provide clear visibility into business health, including pipeline, deployment progress, utilization, expansion opportunities, and risks.",
-       "role": "GTM Operations, Agent Development",
-       "url": "https://jobs.ashbyhq.com/Sierra/85e1d0f9-e0d5-4a82-9b30-fa4372e32872",
-       "posted": "2026-07-21"
-      },
-      "automation": {
-       "quote": "Build internal tooling with AI: Leverage AI-native tools such as Claude Code, Cursor, and Codex to build lightweight internal systems, automate workflows, and create operational leverage across Agent Dev.",
        "role": "GTM Operations, Agent Development",
        "url": "https://jobs.ashbyhq.com/Sierra/85e1d0f9-e0d5-4a82-9b30-fa4372e32872",
        "posted": "2026-07-21"
@@ -12758,7 +12318,7 @@
    },
    "gtm_roles": 75,
    "open_roles": 200,
-   "evidence_key": "1e0e36123c37",
+   "evidence_key": "db0e0ec0726e",
    "brief": null
   },
   {
@@ -12928,12 +12488,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Build and run your own ANZ territory plan, including pipeline, forecasting, and account strategy",
-       "role": "Account Executive (AU, NZ)",
-       "url": "https://jobs.ashbyhq.com/supabase/da17f206-229f-4789-8f11-78df74e24dda",
-       "posted": "2026-11-10"
-      },
       "expansion": {
        "quote": "Hand off to Customer Success so customers onboard well and expand",
        "role": "Account Executive (AU, NZ)",
@@ -12943,7 +12497,7 @@
      },
      "clay": null,
      "tools": [],
-     "status": "fit"
+     "status": "hiring"
     },
     "partnerships": {
      "roles": [
@@ -12978,7 +12532,7 @@
    },
    "gtm_roles": 25,
    "open_roles": 83,
-   "evidence_key": "9415018c6e96",
+   "evidence_key": "251631490233",
    "brief": null
   },
   {
@@ -13049,16 +12603,10 @@
        "posted": "2024-03-27"
       },
       "targeting": {
-       "quote": "Run the full sales cycle, from cold outreach to close, within your assigned Enterprise territory.",
-       "role": "Enterprise Account Executive",
-       "url": "https://jobs.ashbyhq.com/synthesia/11cac93d-fea6-4f22-add1-d4e3bb904b94",
-       "posted": "2024-03-27"
-      },
-      "research": {
-       "quote": "Own your pipeline while building your account plans and identifying top targets within those accounts.",
-       "role": "Enterprise Account Executive",
-       "url": "https://jobs.ashbyhq.com/synthesia/11cac93d-fea6-4f22-add1-d4e3bb904b94",
-       "posted": "2024-03-27"
+       "quote": "Build your own pipeline through account-based prospecting that creates qualified opportunities across your target accounts.",
+       "role": "Strategic Account Executive",
+       "url": "https://jobs.ashbyhq.com/synthesia/30e9bca5-32ce-4609-8546-47772b6315a1",
+       "posted": "2024-04-04"
       }
      },
      "clay": null,
@@ -13101,23 +12649,11 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "You\u2019re able to automate workflows to ship faster and scale output without sacrificing quality.",
-       "role": "SEO Manager",
-       "url": "https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590",
-       "posted": "2026-06-10"
-      },
       "expansion": {
        "quote": "You've moved the needle \u2013 Real launches that drove sales velocity, customer adoption, expansion, and how the market understood a product category",
        "role": "Principal Product Marketing Manager",
        "url": "https://jobs.ashbyhq.com/synthesia/848ccd2d-a001-436a-953f-452898f49ebe",
        "posted": "2026-06-22"
-      },
-      "targeting": {
-       "quote": "Lifecycle automation: Own the end-to-end implementation of lifecycle programmes, from audience segmentation and behavioural triggers to workflow logic, suppression rules, QA and performance monitoring.",
-       "role": "Senior Lifecycle Manager",
-       "url": "https://jobs.ashbyhq.com/synthesia/8b61e1bc-0125-4ccb-8952-3710e60b2f42",
-       "posted": "2026-11-04"
       },
       "outbound": {
        "quote": "Strong hands-on experience with HubSpot, including complex workflows, list building, segmentation and campaign execution",
@@ -13143,7 +12679,7 @@
    },
    "gtm_roles": 14,
    "open_roles": 21,
-   "evidence_key": "72578e6afba5",
+   "evidence_key": "645067200baf",
    "brief": null
   },
   {
@@ -13191,12 +12727,6 @@
       }
      ],
      "workflows": {
-      "targeting": {
-       "quote": "Design a scalable partner model, including segmentation, tiering, benefits, and incentives that motivate ecosystem partners to promote and support the program.",
-       "role": "Senior Startup Marketing Manager,  Demand Generation",
-       "url": "https://jobs.ashbyhq.com/temporal/848e27dc-9f47-40ea-8608-172885a8a1d9",
-       "posted": "2026-11-18"
-      },
       "expansion": {
        "quote": "Priority campaigns and activation programs meet their agreed business goal, such as qualified pipeline, signup-to-first-value conversion, opportunity progression, new logos, or expansion, and the team uses the results to improve the next investment.",
        "role": "Director, Product Marketing, GTM",
@@ -13208,7 +12738,7 @@
      "tools": [
       "Amplitude"
      ],
-     "status": "fit"
+     "status": "hiring"
     },
     "sales": {
      "roles": [
@@ -13346,18 +12876,6 @@
        "role": "Senior Account Executive, New Logo ",
        "url": "https://jobs.ashbyhq.com/temporal/8d36eacb-61cf-466d-ba9a-d5849d3312eb",
        "posted": "2026-06-17"
-      },
-      "research": {
-       "quote": "Develop and execute strategic account plans to land and expand within large enterprise organizations",
-       "role": "Senior Account Executive, Majors ",
-       "url": "https://jobs.ashbyhq.com/temporal/5858d6cf-1445-4a03-b057-a9c8526f6d48",
-       "posted": "2026-09-14"
-      },
-      "automation": {
-       "quote": "Build tools, automations, and reference implementations that elevate the team around you",
-       "role": "Senior Solutions Architect, Commercial",
-       "url": "https://jobs.ashbyhq.com/temporal/4fb93fe2-4784-4ef9-89bd-eee7d737b2dc",
-       "posted": "2026-11-17"
       }
      },
      "clay": null,
@@ -13396,12 +12914,6 @@
        "url": "https://jobs.ashbyhq.com/temporal/b23916a6-2696-4283-8504-2094c0708401",
        "posted": "2026-11-11"
       },
-      "research": {
-       "quote": "Work hand-in-hand with ASEAN sales to make partners a consistent part of account planning, pipeline creation and deal execution",
-       "role": "ASEAN Partnerships Manager",
-       "url": "https://jobs.ashbyhq.com/temporal/b23916a6-2696-4283-8504-2094c0708401",
-       "posted": "2026-11-11"
-      },
       "expansion": {
        "quote": "You\u2019ll help sales teams use SIs, cloud partners, ISVs, and other ecosystem partners to create new opportunities, advance active deals, and expand Temporal into new workloads.",
        "role": "Americas Partner GTM Manager",
@@ -13416,7 +12928,7 @@
    },
    "gtm_roles": 32,
    "open_roles": 96,
-   "evidence_key": "60165aa6e3ec",
+   "evidence_key": "b0a74d80705a",
    "brief": null
   },
   {
@@ -13571,13 +13083,7 @@
        "posted": "2026-06-25"
       },
       "research": {
-       "quote": "Build account plans and run multi-threaded outreach by phone, email and LinkedIn, using tools you\u2019ll be trained on: Salesforce, ZoomInfo, Nooks, Outreach, LinkedIn Sales Nav, 6Sense and Gong.",
-       "role": "Sales Development Representative, Enterprise",
-       "url": "https://jobs.ashbyhq.com/vanta/c4652ceb-a50d-4dad-ab08-a386617a53f5",
-       "posted": "2026-10-15"
-      },
-      "targeting": {
-       "quote": "Join weekly pipeline meetings with your AE pod and report progress on target accounts.",
+       "quote": "Research accounts to find why-now triggers, such as new frameworks (SOC 2, ISO 27001, HIPAA, FedRAMP, ISO 42001), new security leadership, M&A, funding, audit findings or vendor risk initiatives.",
        "role": "Sales Development Representative, Enterprise",
        "url": "https://jobs.ashbyhq.com/vanta/c4652ceb-a50d-4dad-ab08-a386617a53f5",
        "posted": "2026-10-15"
@@ -13593,6 +13099,12 @@
        "role": "Senior Account Executive, Upmarket - UK&I",
        "url": "https://jobs.ashbyhq.com/vanta/362c9919-80c9-4c54-8f38-205b48000840",
        "posted": "2026-07-07"
+      },
+      "targeting": {
+       "quote": "In this hybrid land-and-expand role, you\u2019ll win net-new logos while growing existing customers through whitespace analysis, cross-selling, executive alignment, and expansion into new products, teams, business units, and use cases.",
+       "role": "Account Executive, Enterprise",
+       "url": "https://jobs.ashbyhq.com/vanta/ef741fff-829e-4a9b-bca3-932f414db957",
+       "posted": "2026-09-21"
       }
      },
      "clay": null,
@@ -13689,7 +13201,7 @@
    },
    "gtm_roles": 34,
    "open_roles": 56,
-   "evidence_key": "74f5997fb0ab",
+   "evidence_key": "18a032b5c1d8",
    "brief": null
   },
   {
@@ -13793,12 +13305,6 @@
        "url": "https://job-boards.greenhouse.io/vercel/jobs/6231864004",
        "posted": "2026-12-02"
       },
-      "research": {
-       "quote": "Success looks like net-new revenue and platform expansion across your named accounts, with hyperscaler, systems integrator, and agency partners in every account plan.",
-       "role": "Account Executive, Majors (APAC)",
-       "url": "https://job-boards.greenhouse.io/vercel/jobs/5841911004",
-       "posted": "2026-11-29"
-      },
       "targeting": {
        "quote": "You\u2019ll be the primary driver of net revenue retention and expansion: finding whitespace, bringing Vercel\u2019s newest products into each account, and embedding Vercel in your customers\u2019 roadmaps for web and AI.",
        "role": "Account Executive, Majors- Install Base (APAC)",
@@ -13812,6 +13318,12 @@
        "posted": "2026-12-02"
       },
       "inbound": {
+       "quote": "You'll research prospects, qualify inbound leads, and build outbound pipeline within our Majors segment, partnering closely with Account Executives to turn conversations into qualified opportunities.",
+       "role": "Business Development Representative, Majors",
+       "url": "https://job-boards.greenhouse.io/vercel/jobs/5039945004",
+       "posted": "2026-11-29"
+      },
+      "research": {
        "quote": "You'll research prospects, qualify inbound leads, and build outbound pipeline within our Majors segment, partnering closely with Account Executives to turn conversations into qualified opportunities.",
        "role": "Business Development Representative, Majors",
        "url": "https://job-boards.greenhouse.io/vercel/jobs/5039945004",
@@ -13842,12 +13354,12 @@
       },
       {
        "title": "Senior Technical Account Manager",
-       "url": "https://job-boards.greenhouse.io/vercel/jobs/6121381004",
+       "url": "https://job-boards.greenhouse.io/vercel/jobs/6112845004",
        "posted": "2026-11-29"
       },
       {
        "title": "Senior Technical Account Manager",
-       "url": "https://job-boards.greenhouse.io/vercel/jobs/6112845004",
+       "url": "https://job-boards.greenhouse.io/vercel/jobs/6121381004",
        "posted": "2026-11-29"
       }
      ],
@@ -13855,7 +13367,7 @@
       "expansion": {
        "quote": "Customers buy this engagement, so success is measured by renewal: your proactive architecture and cost work should be worth more than what the customer pays for it.",
        "role": "Senior Technical Account Manager",
-       "url": "https://job-boards.greenhouse.io/vercel/jobs/6121381004",
+       "url": "https://job-boards.greenhouse.io/vercel/jobs/6112845004",
        "posted": "2026-11-29"
       }
      },
@@ -13945,12 +13457,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "You'll get under the hood, automate manual work, and prototype your own fixes with AI-native tools like v0 and Claude Code.",
-       "role": "Marketing Operations Manager",
-       "url": "https://job-boards.greenhouse.io/vercel/jobs/6280828004",
-       "posted": "2026-12-04"
-      },
       "targeting": {
        "quote": "About the role As the Sales Strategy & Operations Lead for Enterprise, you\u2019ll be the operating partner to Vercel\u2019s Majors and Verticals sales organization in the US, owning the strategy, programs, and cadences that make the segment run: territory design, sales plays, forecasting, QBRs, and pipeline inspection.",
        "role": "Sales Strategy & Operations, Enterprise",
@@ -13965,7 +13471,7 @@
    },
    "gtm_roles": 31,
    "open_roles": 81,
-   "evidence_key": "3cefc0dfb9fd",
+   "evidence_key": "38d6d40b6cc1",
    "brief": null
   },
   {
@@ -14053,17 +13559,12 @@
       },
       {
        "title": "Account Executive, Territory (Mid-Market)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5170485007",
-       "posted": "2026-12-02"
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5027198007",
+       "posted": "2026-11-24"
       },
       {
        "title": "Account Executive, Territory (Mid-Market)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/4087046007",
-       "posted": "2026-11-23"
-      },
-      {
-       "title": "Account Executive, Territory (Mid-Market)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/4103493007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4103490007",
        "posted": "2026-11-23"
       },
       {
@@ -14073,18 +13574,13 @@
       },
       {
        "title": "Account Executive, Territory (Mid-Market)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5027198007",
-       "posted": "2026-11-24"
-      },
-      {
-       "title": "Account Executive, Territory (Mid-Market)",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/4134175007",
        "posted": "2026-11-25"
       },
       {
        "title": "Account Executive, Territory (Mid-Market)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/4087051007",
-       "posted": "2026-11-23"
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5170485007",
+       "posted": "2026-12-02"
       },
       {
        "title": "Account Executive, Territory (Mid-Market)",
@@ -14093,7 +13589,17 @@
       },
       {
        "title": "Account Executive, Territory (Mid-Market)",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/4103490007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4103493007",
+       "posted": "2026-11-23"
+      },
+      {
+       "title": "Account Executive, Territory (Mid-Market)",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4087051007",
+       "posted": "2026-11-23"
+      },
+      {
+       "title": "Account Executive, Territory (Mid-Market)",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4087046007",
        "posted": "2026-11-23"
       },
       {
@@ -14273,22 +13779,22 @@
       },
       {
        "title": "Enterprise Sales Enablement Manager",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/4733685007",
-       "posted": "2026-12-01"
-      },
-      {
-       "title": "Enterprise Sales Enablement Manager",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5035168007",
        "posted": "2026-12-01"
       },
       {
-       "title": "Enterprise Solutions Engineer ",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5236672007",
-       "posted": "2026-11-23"
+       "title": "Enterprise Sales Enablement Manager",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4733685007",
+       "posted": "2026-12-01"
       },
       {
        "title": "Enterprise Solutions Engineer ",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5236678007",
+       "posted": "2026-11-23"
+      },
+      {
+       "title": "Enterprise Solutions Engineer ",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5236672007",
        "posted": "2026-11-23"
       },
       {
@@ -14318,12 +13824,12 @@
       },
       {
        "title": "Enterprise Solutions Engineer, State",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5271481007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5270698007",
        "posted": "2026-12-01"
       },
       {
        "title": "Enterprise Solutions Engineer, State",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5270698007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5271481007",
        "posted": "2026-12-01"
       },
       {
@@ -14498,12 +14004,12 @@
       },
       {
        "title": "Solutions Engineering Manager, Select & Territory",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/4185105007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5238218007",
        "posted": "2026-11-23"
       },
       {
        "title": "Solutions Engineering Manager, Select & Territory",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5238218007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4185105007",
        "posted": "2026-11-23"
       },
       {
@@ -14544,12 +14050,6 @@
        "quote": "Territory Planning and Forecasting: Develop and implement a strategic territory plan to maximize opportunities within the Select segment.",
        "role": "Account Executive, Select, Austin",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/4248001007",
-       "posted": "2026-11-23"
-      },
-      "research": {
-       "quote": "Work alongside Verkada\u2019s Channel team and your existing partner network to identify opportunities, coordinate joint account plans and accelerate partner-supported deals.",
-       "role": "Enterprise Account Executive, Public Sector North - UK",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5297849007",
        "posted": "2026-11-23"
       },
       "inbound": {
@@ -14680,12 +14180,12 @@
       },
       {
        "title": "Senior Regional Field Marketing Manager, East",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5085013007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5082442007",
        "posted": "2026-12-03"
       },
       {
        "title": "Senior Regional Field Marketing Manager, East",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5082442007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5085013007",
        "posted": "2026-12-03"
       },
       {
@@ -14723,14 +14223,14 @@
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5199940007",
        "posted": "2026-11-23"
       },
-      "targeting": {
-       "quote": "What You'll Do Serve as the \u201cCMO\u201d for your territory-owning regional marketing strategy while executing a diversified program mix that includes Verkada-hosted events, regional trade shows, webinars, and other demand-generating initiatives.",
-       "role": "Field Marketing Manager - France",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5205667007",
-       "posted": "2026-11-23"
-      },
       "outbound": {
        "quote": "Overview We\u2019re seeking candidates who bring a combination of strong analytical skills, creativity, and experience in building scalable systems for outbound marketing campaigns.",
+       "role": "Growth Manager",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5068617007",
+       "posted": "2026-12-01"
+      },
+      "targeting": {
+       "quote": "You\u2019ll build and execute account-based marketing (ABM) programs and work closely with sales leadership to shape and scale our go-to-market strategy.",
        "role": "Growth Manager",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5068617007",
        "posted": "2026-12-01"
@@ -14792,12 +14292,12 @@
       },
       {
        "title": "Channel Sales Manager, Ohio Valley",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5106588007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5106586007",
        "posted": "2026-11-23"
       },
       {
        "title": "Channel Sales Manager, Ohio Valley",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5106586007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5106588007",
        "posted": "2026-11-23"
       },
       {
@@ -14822,6 +14322,11 @@
       },
       {
        "title": "Channel Solutions Engineer",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5271734007",
+       "posted": "2026-11-23"
+      },
+      {
+       "title": "Channel Solutions Engineer",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5271742007",
        "posted": "2026-11-23"
       },
@@ -14832,17 +14337,12 @@
       },
       {
        "title": "Channel Solutions Engineer",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5271734007",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/5272647007",
        "posted": "2026-11-23"
       },
       {
        "title": "Channel Solutions Engineer",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5273275007",
-       "posted": "2026-11-23"
-      },
-      {
-       "title": "Channel Solutions Engineer",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5272647007",
        "posted": "2026-11-23"
       },
       {
@@ -14863,17 +14363,17 @@
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5294459007",
        "posted": "2026-12-01"
       },
-      "targeting": {
-       "quote": "A demonstrated track record of building a partner program or territory from the ground up, not solely managing an existing one.",
-       "role": "Channel Development Manager, State Government - East",
-       "url": "https://job-boards.greenhouse.io/verkada/jobs/5294459007",
-       "posted": "2026-12-01"
-      },
       "outbound": {
        "quote": "Here\u2019s what you\u2019ll own: Drive Net New Pipeline: Proactively identify and generate pipeline with net new end-user customers through strategic reseller partners.",
        "role": "Channel Sales Manager, Colombia",
        "url": "https://job-boards.greenhouse.io/verkada/jobs/5291606007",
        "posted": "2026-11-23"
+      },
+      "targeting": {
+       "quote": "Joint Account Mapping & Field Execution: Drive structured joint-mapping sessions between partner sales teams and Verkada Enterprise AEs, executing targeted account-based marketing (ABM) campaigns and regional partner events across NSW.",
+       "role": "Channel Sales Manager, Sydney (NSW)",
+       "url": "https://job-boards.greenhouse.io/verkada/jobs/4140391007",
+       "posted": "2026-12-02"
       }
      },
      "clay": null,
@@ -15076,7 +14576,7 @@
    },
    "gtm_roles": 179,
    "open_roles": 341,
-   "evidence_key": "09dc1957244c",
+   "evidence_key": "bbee25ec8e38",
    "brief": null
   },
   {
@@ -15138,12 +14638,6 @@
       },
       "targeting": {
        "quote": "Engage deeply with potential customers to uncover pain points, assess needs, and help to refine our ideal customer profile primarily in Germany & Central Europe",
-       "role": "Account Executive, EMEA (Germany)",
-       "url": "https://jobs.ashbyhq.com/webflow/4c5e75cc-3733-4f8b-ae76-d6a52fef5861",
-       "posted": "2026-08-05"
-      },
-      "research": {
-       "quote": "Create and drive outbound opportunities through strategic account planning, compelling points of view (POVs), and effective collaboration between Sales Development and Marketing teams",
        "role": "Account Executive, EMEA (Germany)",
        "url": "https://jobs.ashbyhq.com/webflow/4c5e75cc-3733-4f8b-ae76-d6a52fef5861",
        "posted": "2026-08-05"
@@ -15222,12 +14716,6 @@
        "role": "Senior Revenue Operations Manager, Pipeline & Ecosystem",
        "url": "https://jobs.ashbyhq.com/webflow/932dd6a9-4d91-4471-885d-4651b9b12f95",
        "posted": "2026-12-03"
-      },
-      "targeting": {
-       "quote": "Own the partner territory model, partnering with GTME on partner scoring and prioritization.",
-       "role": "Senior Revenue Operations Manager, Pipeline & Ecosystem",
-       "url": "https://jobs.ashbyhq.com/webflow/932dd6a9-4d91-4471-885d-4651b9b12f95",
-       "posted": "2026-12-03"
       }
      },
      "clay": null,
@@ -15238,12 +14726,12 @@
       "Clari",
       "Tableau"
      ],
-     "status": "fit"
+     "status": "hiring"
     }
    },
    "gtm_roles": 13,
    "open_roles": 31,
-   "evidence_key": "9826b67cba8f",
+   "evidence_key": "db08d27d3864",
    "brief": null
   },
   {
@@ -15271,12 +14759,6 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "We\u2019re looking for a new Sales-Assist Representative to join the Sales-Assist Motion at Zapier.",
-       "role": "Sales Assist Representative",
-       "url": "https://jobs.ashbyhq.com/zapier/6adee270-03bf-4b1b-915b-eba5fb56d1b6",
-       "posted": "2026-06-08"
-      },
       "inbound": {
        "quote": "Success here is measured by our ability to qualify leads for other teams and convert customers yourself.",
        "role": "Sales Assist Representative",
@@ -15291,12 +14773,6 @@
       },
       "expansion": {
        "quote": "Own mid-market accounts end-to-end: prospecting, discovery, negotiation, close, and expansion",
-       "role": "Account Executive, Mid Market",
-       "url": "https://jobs.ashbyhq.com/zapier/d4576c10-a27e-47fa-a056-30c898b9e672",
-       "posted": "2026-08-26"
-      },
-      "targeting": {
-       "quote": "You\u2019re coming from a large enterprise org and need a defined territory, established SDR/BDR support, and fully built enablement to be successful",
        "role": "Account Executive, Mid Market",
        "url": "https://jobs.ashbyhq.com/zapier/d4576c10-a27e-47fa-a056-30c898b9e672",
        "posted": "2026-08-26"
@@ -15318,19 +14794,7 @@
       }
      ],
      "workflows": {
-      "automation": {
-       "quote": "Zapier\u2019s mission is to make automation work for everyone, helping people eliminate repetitive work and focus on what matters most.",
-       "role": "Sr. Technical Account Manager",
-       "url": "https://jobs.ashbyhq.com/zapier/eaf4ef36-116b-4aa1-b874-7474b16851e6",
-       "posted": "2026-08-31"
-      },
       "targeting": {
-       "quote": "Customers typically receive an average allocation of approximately six dedicated TAM hours, which you\u2019ll use for architecture, hands-on building, technical enablement, and proactive account planning.",
-       "role": "Sr. Technical Account Manager",
-       "url": "https://jobs.ashbyhq.com/zapier/eaf4ef36-116b-4aa1-b874-7474b16851e6",
-       "posted": "2026-08-31"
-      },
-      "research": {
        "quote": "Customers typically receive an average allocation of approximately six dedicated TAM hours, which you\u2019ll use for architecture, hands-on building, technical enablement, and proactive account planning.",
        "role": "Sr. Technical Account Manager",
        "url": "https://jobs.ashbyhq.com/zapier/eaf4ef36-116b-4aa1-b874-7474b16851e6",
@@ -15352,9 +14816,9 @@
    },
    "gtm_roles": 3,
    "open_roles": 6,
-   "evidence_key": "8c555650173f",
+   "evidence_key": "24ae46b2afe1",
    "brief": null
   }
  ],
- "runtime_s": 33
+ "runtime_s": 29
 }
