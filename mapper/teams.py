@@ -18,7 +18,7 @@ _TEAM_RX = [
     ("gtm_ops", r"rev(enue)?\s*op|sales\s*op|marketing\s*op|\bgtm\b.*\b(op|operations|engineer|systems|strategy)|"
                 r"go[- ]to[- ]market\b.*\b(op|operations|engineer|systems|strategy)|business systems|sales systems|"
                 r"\bcrm\b|deal desk|growth engineer|revenue strategy|sales strategy|marketing (technology|systems)|"
-                r"revenue (systems|analyst|analytics)|sales analyst|growth analyst|marketing analyst"),
+                r"revenue (systems|analyst|analytics)|sales analyst|growth analyst|marketing analyst|business operations|\bbizops\b"),
     ("partnerships", r"partner|alliance|channel"),
     ("cs", r"customer success|account manag|customer experience|\bcx\b|support|renewal|implementation|onboarding|"
            r"customer (operations|engagement)|technical account"),
@@ -64,10 +64,11 @@ WORKFLOWS = {
                  r"\boutbound\b|\bprospect(ing|s)?\b|list[- ]build|pipeline generation|generate pipeline|cold (email|outreach|call)|"
                  r"book(ing)? meetings|sequences?\b"),
     "targeting": ("TAM, ICP and ABM",
-                  r"\bABM\b|account[- ]based|\bTAM\b|total addressable|\bICP\b|ideal customer profile|whitespace|white space|"
-                  r"territor(y|ies) (planning|design|carving|carve)|account (tiering|segmentation|scoring|prioritization)"),
+                  r"\bABM\b|account[- ]based (marketing|plays?|programs?|strategy)|total addressable|ideal customer profile|"
+                  r"\bICP (definition|scoring|model|fit|accounts?|lists?)|(define|build|refine|validate|score)\w* (our |the |an |each )?ICP\b|"
+                  r"whitespace|white space|territor(y|ies) (planning|design|carving|carve)|account (tiering|segmentation|scoring|prioritization)"),
     "expansion": ("Expansion and renewals",
-                  r"\bexpansion\b|\bexpand\b|upsell|cross[- ]sell|net (revenue|dollar) retention|\bNRR\b|\bNDR\b|\bchurn\b|"
+                  r"\bexpansion\b|upsell|cross[- ]sell|net (revenue|dollar) retention|\bNRR\b|\bNDR\b|\bchurn\b|"
                   r"renewals?|health scor"),
     "research": ("Account research",
                  r"account research|research (target )?(accounts|prospects|companies|buyers)|pre[- ]call research|"

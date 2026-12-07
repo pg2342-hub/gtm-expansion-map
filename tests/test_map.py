@@ -76,7 +76,7 @@ def test_check_catches_problems():
     a = _acct()
     p, ids = prompt_for(a)
     assert any("unknown evidence" in x for x in check(_brief(evidence_ids=["cs.made_up"]), p, ids, a))
-    assert any("already name Clay" in x for x in check(_brief(next_team="gtm_ops", evidence_ids=["gtm_ops.clay"]), p, ids, a))
+    assert any("describe data or tooling work" in x for x in check(_brief(next_team="gtm_ops", evidence_ids=["gtm_ops.clay"]), p, ids, a))
     assert any("no open roles" in x for x in check(_brief(next_team="marketing", evidence_ids=["cs.expansion"]), p, ids, a))
     bad = _brief(why_next="They grew 40% last year according to HubSpot data.")
     probs = check(bad, p, ids, a)

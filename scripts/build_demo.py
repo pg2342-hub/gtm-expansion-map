@@ -18,7 +18,22 @@ from mapper.teams import TEAM_LABEL, TEAMS, WORKFLOWS  # noqa: E402
 REPO = "gtm-expansion-map"
 
 
+def nd(x):
+    """No em or en dashes in visible text, including quoted job posts and role titles."""
+    if isinstance(x, str):
+        return x.replace(" \u2014 ", ", ").replace("\u2014", ", ").replace(" \u2013 ", ", ").replace("\u2013", "-")
+    if isinstance(x, list):
+        return [nd(v) for v in x]
+    if isinstance(x, dict):
+        return {k: nd(v) for k, v in x.items()}
+    return x
+
+
 def slim(a: dict) -> dict:
+    return nd(_slim(a))
+
+
+def _slim(a: dict) -> dict:
     b = a.get("brief") or None
     if b and b.get("dropped"):
         b = {"dropped": b["dropped"]}
@@ -85,6 +100,12 @@ def main():
     else:
         cost_html = '<p class="point">No brief run yet in this data.</p>'
 
+    hist = [f"run {i + 1} wrote {r.get('briefs_written', 0)} and dropped {len(r.get('dropped') or [])}"
+            + (f" ({', '.join(r['dropped'])})" if r.get("dropped") else "") for i, r in enumerate(runs)]
+    history_html = (f'<p class="cap">Brief runs so far: {"; ".join(hist)}. A dropped brief is rerun after the cause is fixed. '
+                    'The ElevenLabs drop in run 1 was a false flag: the check read the verb "Segment" at the start of a step as the tool, '
+                    'so the check now ignores such words at the start of a sentence.</p>') if runs else ""
+
     point = (f'<b>{len(clay_any)}</b> of {n} accounts have an open post that names Clay. '
              f'In <b>{len(clay_and_fit)}</b> of those, another team is hiring for work Clay covers and its posts do not name it. '
              f'<b>{len(no_clay_fit)}</b> more accounts describe that work with no post naming Clay at all.')
@@ -110,6 +131,7 @@ def main():
         "__BARS__": team_bars(c["by_team"], n),
         "__WF__": wf_rows,
         "__COST__": cost_html,
+        "__HISTORY__": history_html,
     }.items():
         page = page.replace(k, v)
     Path("docs").mkdir(exist_ok=True)
@@ -249,7 +271,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 
 <div class="head">
 <h1>GTM expansion map</h1>
-<p class="lead">Reads the open job posts of __N__ fast-growing software companies, sorts them into go-to-market teams, and shows which teams' posts already name Clay and which are hiring for work Clay covers without naming it. For each account, Claude picks the team to bring in next and drafts that team's first Clay table, citing the posts it used.</p>
+<p class="lead">Reads the open job posts of __N__ fast-growing software companies, sorts them into go-to-market teams, and shows which teams' posts already name Clay and which are hiring for work Clay covers without naming it. For each account, Claude picks the team to bring in next and drafts a first table for that team from Clay's public building blocks, citing the posts it used.</p>
 </div>
 
 <section class="map" aria-labelledby="map-h">
@@ -269,7 +291,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
     <span><i class="cell fit"></i>Hiring for work Clay covers, no post names it</span>
     <span><i class="cell hiring"></i>Hiring, no such work described</span>
     <span><i class="cell none"></i>No open roles</span>
-    <span><i class="cell fit next"></i>Team to bring in next</span>
+    <span><i class="cell fit next"></i>Suggested next team</span>
   </div>
 </section>
 
@@ -284,14 +306,15 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
   <p class="point">Code finds each company's public job board, keeps the sales, GTM ops, marketing, customer success and partnerships roles, and reads every sentence. A post "names Clay" when the word appears as the product (a capitalized whole word or the domain, and not a person's name). It also looks for the workflows Clay's own site lists, and keeps the first sentence for each, with its role, date and link:</p>
   <ul class="wfl">__WF__</ul>
   <p class="point" style="margin-top:14px">Nearly every sales and success post mentions prospecting, territories or renewals, so those alone do not mark a team. A team counts as hiring for work Clay covers when its posts describe at least one data or tooling workflow: enrichment, inbound scoring and routing, signals, account research, TAM and ABM targeting, or GTM automation. Sentences repeated across many of a company's posts (its about-us text or customer list) are skipped.</p>
-  <p class="point">A post that names Clay shows a team uses it. A team that is hiring for the work without naming it may use something else, or nothing yet, so the map treats it as a question for the account team, not a gap.</p>
+  <p class="point">A post that names Clay shows a team uses it. A team that is hiring for the work without naming it may use something else, or nothing yet, so the map treats it as a question to ask the account team. This kind of work shows up at most accounts, so the map is a list to check against usage data and does not rank accounts.</p>
 
   <h2 id="checks">How a brief is checked</h2>
   <p class="point">Claude reads only one account's teams, roles, tools and quoted sentences. Code checks every brief before it is shown.</p>
   <div class="checks">
-    <div><b>__BRIEFED__</b><span>briefs passed every check</span></div>
+    <div><b>__BRIEFED__</b><span>briefs on this page passed every check</span></div>
     <div><b>__DROPPED__</b><span>briefs dropped for failing one</span></div>
   </div>
+  __HISTORY__
   <ul class="checklist">
     <li>Every cited quote exists for that account, and at least one comes from the team it picks.</li>
     <li>The team it picks has open roles, and its posts do not already name Clay while another team's could.</li>
@@ -325,7 +348,7 @@ const SETS={all:D,clay:D.filter(hasClay),none:D.filter(a=>!hasClay(a))};
 const fmt=d=>d?new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"}):"date not shown";
 let state="all",sel=null;
 function cellCls(a,tm){const t=a.teams[tm];let c=t?t.status:"none";if(ok(a)&&a.brief.next_team===tm)c+=" next";return c}
-function cellLabel(a,tm){const t=a.teams[tm];const base=!t?"no open roles":t.status==="clay"?"a post names Clay":t.status==="fit"?"hiring for work Clay covers, no post names it":"hiring, no such work described";return `${L[tm]}: ${base}${ok(a)&&a.brief.next_team===tm?", team to bring in next":""}`}
+function cellLabel(a,tm){const t=a.teams[tm];const base=!t?"no open roles":t.status==="clay"?"a post names Clay":t.status==="fit"?"hiring for work Clay covers, no post names it":"hiring, no such work described";return `${L[tm]}: ${base}${ok(a)&&a.brief.next_team===tm?", suggested next team":""}`}
 function summary(){
  const s=SETS[state];
  const fit=s.filter(a=>Object.values(a.teams).some(t=>t.status==="fit")).length;
@@ -355,7 +378,7 @@ function show(i,scroll=true){
  if(ok(a)){
   h+=`<div class="brief">
    <div class="wide"><h4>WHERE CLAY SHOWS UP TODAY</h4><p>${esc(b.footprint)}</p></div>
-   <div class="wide"><h4>BRING IN NEXT</h4><p><span class="nextb">${esc(L[b.next_team].toUpperCase())}</span></p><p style="margin-top:8px">${esc(b.why_next)}</p></div>
+   <div class="wide"><h4>SUGGESTED NEXT TEAM</h4><p><span class="nextb">${esc(L[b.next_team].toUpperCase())}</span></p><p style="margin-top:8px">${esc(b.why_next)}</p></div>
    <div class="wide"><h4>FIRST TABLE: ${esc(b.first_table.name.toUpperCase())}</h4>
     <ol class="steps">${b.first_table.steps.map(s=>`<li><b>${esc(s.block)}</b><span>${esc(s.does)}</span></li>`).join('')}</ol>
     <p class="lands">Lands in <b>${esc(b.first_table.lands_in)}</b></p></div>

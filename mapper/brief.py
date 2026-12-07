@@ -23,11 +23,11 @@ SYSTEM = f"""You help an enterprise growth strategist plan where a GTM data plat
 
 The platform is Clay. Its public building blocks are: {", ".join(BLOCKS)}. Teams use it for CRM enrichment, TAM sourcing, territory planning, outbound, automated inbound, ABM, account research, and acting on signals such as job changes or product usage. It writes results back to the CRM and other tools the team already runs.
 
-For one company you get its one-line description and, for each go-to-market team that has open roles, the role titles, the GTM tools its posts name, and evidence items. Each evidence item has an id, the exact sentence from a public job post, the role, and the posting date. An id ending in ".clay" means that post names Clay. Use only that input. Do not add facts about the company from memory: no customers, funding, headcount, tools or products that are not in the input. Do not claim more than a quote says. A team hiring for a workflow does not prove it lacks a tool for it, so say what the posts show, not what the company is missing.
+For one company you get its one-line description and, for each go-to-market team that has open roles, the role titles, the GTM tools its posts name, and evidence items. Each evidence item has an id, the exact sentence from a public job post, the role, and the posting date. An id ending in ".clay" means that post names Clay. Use only that input. Do not add facts about the company from memory: no customers, funding, headcount, tools or products that are not in the input. Do not claim more than a quote says, do not say a tool the company uses falls short or leaves gaps, and do not call a fit "direct" or "exact". A team hiring for a workflow does not prove it lacks a tool for it, so say what the posts show, not what the company is missing.
 
 Return:
 - footprint: one plain sentence on where Clay shows up in the posts today, naming the team, or saying no open post names it. At most 30 words.
-- next_team: the team to bring in next. Pick a team that has evidence and whose posts do not already name Clay, unless every team with evidence already names it. Prefer the team whose quoted work Clay covers most directly.
+- next_team: the team to bring in next. Each team is marked "describes data or tooling work" or "hiring only". Pick a team marked "describes data or tooling work" whose posts do not already name Clay; only if there is none, pick the team whose quotes come closest. Prefer the team whose quoted work Clay covers most clearly.
 - why_next: one or two plain sentences on why that team, citing what its posts say. At most 45 words. No hype words, no exclamation marks.
 - first_table: the first table that team would run.
   - name: a plain name, at most 8 words.
@@ -76,7 +76,8 @@ def prompt_for(acct: dict) -> tuple[str, set[str]]:
         if not t:
             continue
         titles = sorted({r["title"] for r in t["roles"]})
-        lines.append(f"Team: {team} ({TEAM_LABEL[team]}), {len(t['roles'])} open roles")
+        mark = {"clay": "a post names Clay", "fit": "describes data or tooling work", "hiring": "hiring only"}[t["status"]]
+        lines.append(f"Team: {team} ({TEAM_LABEL[team]}), {len(t['roles'])} open roles, {mark}")
         lines.append("Roles: " + "; ".join(titles[:10]) + (" and more" if len(titles) > 10 else ""))
         lines.append("Tools named in its posts: " + (", ".join(t["tools"]) or "none"))
         items = ([("clay", t["clay"])] if t["clay"] else []) + list(t["workflows"].items())
@@ -106,9 +107,9 @@ def check(brief: dict, prompt: str, ids: set[str], acct: dict) -> list[str]:
     if not t:
         problems.append(f"picks {team}, which has no open roles")
     else:
-        others = [x for x in acct["teams"].values() if x["workflows"] and not x["clay"]]
-        if t["clay"] and others:
-            problems.append(f"picks {team}, whose posts already name Clay, while other teams do not")
+        fits = [k for k, x in acct["teams"].items() if x["status"] == "fit"]
+        if fits and team not in fits:
+            problems.append(f"picks {team} ({t['status']}) while {', '.join(fits)} describe data or tooling work")
     table = brief.get("first_table") or {}
     steps = table.get("steps") or []
     if not 3 <= len(steps) <= 5:
@@ -186,5 +187,5 @@ def run_batch(accounts: list[dict], client=None, poll: int = 20) -> dict:
         out[name] = {"dropped": probs, "raw": brief} if probs else brief
     # Batch price is half the list price ($4 in / $20 out per million on claude-opus-5-5).
     cost = (usage["input"] * 4 + usage["output"] * 20 + usage["cache_read"] * 0.2 + usage["cache_write"] * 5) / 1e6 / 2
-    out["_usage"] = {**usage, "batch_id": batch.id, "cost_usd": round(cost, 4), "model": MODEL}
+    out["_usage"] = {**usage, "dropped": sorted(n for n, b in out.items() if isinstance(b, dict) and b.get("dropped")), "batch_id": batch.id, "cost_usd": round(cost, 4), "model": MODEL}
     return out
