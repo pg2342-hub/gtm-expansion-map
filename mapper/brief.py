@@ -63,6 +63,8 @@ SCHEMA = {
     "additionalProperties": False,
 }
 
+COMMON_WORD_TOOLS = {"Segment", "Outreach", "Census", "Unify", "Instantly", "Apollo", "Pylon"}
+
 LIMITS = {"footprint": 34, "why_next": 50, "first_question": 32}
 
 
@@ -113,13 +115,20 @@ def check(brief: dict, prompt: str, ids: set[str], acct: dict) -> list[str]:
         problems.append(f"table has {len(steps)} steps")
     out_parts = [brief.get("footprint", ""), brief.get("why_next", ""), brief.get("first_question", ""),
                  table.get("name", ""), table.get("lands_in", "")] + [s.get("does", "") for s in steps]
-    out_text = " ".join(map(str, out_parts))
+    out_text = ". ".join(map(str, out_parts))
     for num in re.findall(r"\d[\d,.]*", out_text):
         if num.strip(".,") not in prompt:
             problems.append(f"number {num} not in input")
     for tool in TOOLS:
-        if re.search(rf"(?<![\w-]){re.escape(tool)}(?![\w-])", out_text) and tool not in prompt:
+        if tool in prompt:
+            continue
+        for m in re.finditer(rf"(?<![\w-]){re.escape(tool)}(?![\w-])", out_text):
+            # Tools that are also English words ("Segment accounts...") count only mid-sentence.
+            start = out_text[:m.start()].rstrip()
+            if tool in COMMON_WORD_TOOLS and (not start or start[-1] in ".:;!?"):
+                continue
             problems.append(f"names {tool}, which is not in the input")
+            break
     for k, limit in LIMITS.items():
         if _words(brief.get(k, "")) > limit:
             problems.append(f"{k} too long")

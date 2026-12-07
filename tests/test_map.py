@@ -81,3 +81,13 @@ def test_check_catches_problems():
     bad = _brief(why_next="They grew 40% last year according to HubSpot data.")
     probs = check(bad, p, ids, a)
     assert any("number 40" in x for x in probs) and any("HubSpot" in x for x in probs)
+
+
+def test_common_word_tool_at_sentence_start():
+    a = _acct()
+    p, ids = prompt_for(a)
+    b = _brief()
+    b["first_table"]["steps"][0]["does"] = "Segment accounts by usage tier."
+    assert check(b, p, ids, a) == []
+    b["first_table"]["steps"][0]["does"] = "Pull events from Segment for each account."
+    assert any("Segment" in x for x in check(b, p, ids, a))
