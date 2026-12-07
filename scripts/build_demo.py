@@ -74,15 +74,14 @@ def main():
     next_counts = {tm: sum(1 for a in briefed if a["brief"]["next_team"] == tm) for tm in TEAMS}
     top_next = max(TEAMS, key=lambda t: next_counts[t]) if briefed else None
 
-    cost = u.get("cost_usd")
-    if cost is not None:
-        written = u.get("briefs_written", len(briefed) + len(dropped))
-        reused = len(briefed) + len(dropped) - written
-        cost_html = (f'<p class="point">The last brief run wrote {written} briefs in one Message Batch on {u.get("model", "Claude")} for '
-                     f'<b>${cost:.2f}</b> in total, about ${cost / max(1, written):.3f} per account ({u.get("input", 0):,} input and '
-                     f'{u.get("output", 0):,} output tokens, {u.get("cache_read", 0):,} read from the prompt cache). '
-                     + (f"The other {reused} briefs were reused because their input had not changed. " if reused > 0 else "")
-                     + "Finding boards and reading posts is code and costs nothing.</p>")
+    runs = d.get("brief_runs") or ([u] if u else [])
+    if runs:
+        tot = {k: sum(r.get(k, 0) for r in runs) for k in ("cost_usd", "input", "output", "cache_read", "briefs_written")}
+        cost_html = (f'<p class="point">Writing the {len(briefed)} briefs on this page took {len(runs)} Message Batch run{"s" if len(runs) != 1 else ""} on '
+                     f'{runs[-1].get("model", "Claude")} and cost <b>${tot["cost_usd"]:.2f}</b> in total, about ${tot["cost_usd"] / max(1, tot["briefs_written"]):.3f} per brief '
+                     f'({tot["input"]:,} input and {tot["output"]:,} output tokens, {tot["cache_read"]:,} read from the prompt cache). '
+                     "A brief is reused until its input changes, so a rerun only pays for accounts whose posts changed. "
+                     "Finding boards and reading posts is code and costs nothing.</p>")
     else:
         cost_html = '<p class="point">No brief run yet in this data.</p>'
 

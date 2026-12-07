@@ -16346,5 +16346,29 @@
    }
   }
  ],
- "runtime_s": 142
+ "runtime_s": 142,
+ "brief_runs": [
+  {
+   "input": 57814,
+   "output": 34178,
+   "cache_read": 62264,
+   "cache_write": 1448,
+   "batch_id": "msgbatch_016iydritFTDoZvUUREhC1dq",
+   "cost_usd": 0.4673,
+   "model": "claude-opus-5-5",
+   "briefs_written": 44,
+   "run_date": "2026-12-07"
+  },
+  {
+   "input": 1491,
+   "output": 731,
+   "cache_read": 1448,
+   "cache_write": 0,
+   "batch_id": "msgbatch_01DP1jhYutPoj9HRuE7hBpxg",
+   "cost_usd": 0.0104,
+   "model": "claude-opus-5-5",
+   "briefs_written": 1,
+   "run_date": "2026-12-07"
+  }
+ ]
 }

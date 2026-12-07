@@ -61,6 +61,7 @@ def main():
 
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     briefs, usage = {}, old.get("brief_usage")
+    runs = old.get("brief_runs") or ([usage] if usage else [])
     # A brief is kept until its input (or the prompt) changes, so a rerun only pays for changed accounts.
     for a in old.get("accounts", []):
         if a.get("brief") and not a["brief"].get("dropped") and a.get("evidence_key"):
@@ -76,6 +77,7 @@ def main():
         from mapper.brief import run_batch
         fresh = run_batch(todo)
         usage = {**fresh.pop("_usage"), "briefs_written": len(todo), "run_date": time.strftime("%Y-%m-%d")}
+        runs = runs + [usage]
 
     for a in with_board:
         if a["name"] in fresh:
@@ -105,6 +107,7 @@ def main():
             "by_team": team_counts,
         },
         "brief_usage": usage,
+        "brief_runs": runs,
         "accounts": sorted(with_board, key=lambda a: a["name"].lower()),
         "runtime_s": round(time.time() - t0),
     }
