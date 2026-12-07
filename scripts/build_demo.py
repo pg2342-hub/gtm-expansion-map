@@ -102,7 +102,7 @@ def main():
 
     hist = [f"run {i + 1} wrote {r.get('briefs_written', 0)} and dropped {len(r.get('dropped') or [])}"
             + (f" ({', '.join(r['dropped'])})" if r.get("dropped") else "") for i, r in enumerate(runs)]
-    history_html = (f'<p class="cap">Brief runs so far: {"; ".join(hist)}. A dropped brief is rerun after the cause is fixed. '
+    history_html = (f'<p class="cap">Brief runs so far: {"; ".join(hist)}. A dropped brief is rerun after the cause is fixed, and run 3 rewrote every brief after a review tightened the patterns and the prompt. '
                     'The ElevenLabs drop in run 1 was a false flag: the check read the verb "Segment" at the start of a step as the tool, '
                     'so the check now ignores such words at the start of a sentence.</p>') if runs else ""
 
@@ -317,7 +317,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
   __HISTORY__
   <ul class="checklist">
     <li>Every cited quote exists for that account, and at least one comes from the team it picks.</li>
-    <li>The team it picks has open roles, and its posts do not already name Clay while another team's could.</li>
+    <li>The team it picks has open roles and, when any team describes data or tooling work without naming Clay, is one of those teams.</li>
     <li>Every number in digits and every GTM tool it names appears in its input.</li>
     <li>The table uses only Clay's public building blocks, has 3 to 5 steps, and every field stays inside its word limit.</li>
   </ul>
